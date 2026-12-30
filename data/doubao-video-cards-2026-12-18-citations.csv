@@ -1,0 +1,579 @@
+run_id,prompt_id,engine,repeat,industry,intent,position,title,url,domain,is_video_card,is_douyin
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,1,Best SaaS integration platforms for business automation in 2026,https://cdn.zoho.com/flow/saas-integration-platform.html,cdn.zoho.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,2,Workflow Automation Software: Our 2026 Shortlist,https://ones.com/blog/ones-solutions/workflow-automation-software-our-2026-shortlist/,ones.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,3,What is Azure Logic Apps? - Azure Logic Apps | Microsoft Learn,https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview,learn.microsoft.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,4,The 7 best low-code automation platforms in 2026 | Zapier,https://zapier.com/blog/best-low-code-automation-platforms/,zapier.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,5,15 best workflow automation platforms for SaaS in 2026 - Guideflow Blog,https://www.guideflow.com/et-ee/blog/workflow-automation-platforms,www.guideflow.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,6,No Code Workflow Automation Software: Top Tools | Kissflow,https://kissflow.com/no-code/the-no-code-workflow-automation-platform-built-for-enterprise/,kissflow.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,7,Zapier vs. Competitors: Compare Automation Platforms | Zapier,https://zapier.com/compare,zapier.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,8,Top n8n alternatives: AI automation platforms compared – n8n Blog,https://blog.n8n.io/n8n-alternatives/,blog.n8n.io,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,9,12 Best AI Workflow Automation Software & Tools in 2026,https://www.taskade.com/blog/best-ai-automation-tools,www.taskade.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,10,9 Best No-Code Data Integration Platforms | Airbyte,https://airbyte.com/data-engineering-resources/best-no-code-data-integration-platforms,airbyte.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,11,Top 8 Workflow Automation Platforms Compared for 2026,https://ones.com/blog/ones-solutions/top-8-workflow-automation-platforms-compared-for-2026-3/,ones.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,12,12 Best AI Workflow Automation Tools 2026 | keinsaas,https://www.keinsaas.com/blog/best-ai-workflow-automation-tools-2026,www.keinsaas.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,13,TeamDynamix Data Integration and Automation (iPaaS) | Microsoft Marketplace,https://marketplace.microsoft.com/en-us/product/teamdynamixsolutionsllc1753726642638.tdx-ipaas,marketplace.microsoft.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,14,OutSystems FAQs: All your questions answered | OutSystems,https://www.outsystems.com/ja-jp/company/faqs/?utm_expid=x27f,www.outsystems.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,15,iPaaS Platform by elastic.io | The only low-code iPaaS you'll need,https://www.elastic.io/?gad=1,www.elastic.io,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,16,Enterprise Integration Platform: Low-Code + Pro-Code | IntelliPaaS,https://www.intellipaas.io/platform,www.intellipaas.io,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,17,The SnapLogic OEM Program,https://www.snaplogic.com/wp-content/uploads/2021/06/SnapLogic-OEM-Program.pdf,www.snaplogic.com,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,18,"iPaaS Selection Guide: 12 Integration Platforms for Enterprise APIs, SaaS Automation, Ecommerce Operations, and AI Workflows",https://tajo.io/blog/the-12-best-integration-platforms-ipaas/,tajo.io,no,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,19,使用AI，必备的四个工具！ #人工智能,https://www.iesdouyin.com/share/video/7699067146957016329,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,20,T3code和orca该选哪个？一个视频给你讲透！ #AI新星计划 #抖音前沿科技首发计划 #orca #t3code,https://www.iesdouyin.com/share/video/7719122051797208356,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,21,"全网第一王炸Skill，400万人用过 Vibe Coding 如何用 AI 做出更专业的项目？
+今天实测超强 Skill Find-Skills，同样的需求、同一个 Coding Agent，用 Skill 和不用 Skill，开发效果竟然差这么多！
+从 UI 设计、代码结构到 Bug 测试，揭秘 AI 编程提效技巧。
+无论你是 AI 编程新手、程序员，还是想用 AI 提升工作效率的职场人，这个实用工具都值得收藏！#VibeCoding #FindSkills #AI编程 #人工智能 #效率工具 #AI工具推荐",https://www.iesdouyin.com/share/video/7699801300464045375,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,22,"本周GitHub最实用的10个开源神器 这周 GitHub 趋势榜上，挑了 10 个和日常生活最贴近的开源项目，全部免费。 
+ 10 程序员做饭指南：菜谱用料精确到克
+ 9 MusicFree：无广告、插件化的音乐播放器
+ 8 云析 YunX：安卓网盘链接解析下载
+ 7 optimizerDuck：Windows 优化，每项都能一键撤销
+ 6 PhotoSuite：复刻经典 PS 的开源修图软件
+ 5 FluxDown：免费开源的 IDM 替代下载器
+ 4 Kazumi：规则驱动的追番 App，支持弹幕
+ 3 Vorssaint：一个图标顶十几个 Mac 小工具
+ 2 OpenCut：开源版剪映，网页里就能剪视频
+ 1 openGym：自托管健身记录，本周涨了 6000+ 星 
+ 你最想先装哪一个？项目名在 GitHub 搜索即可找到。 
+ #开源 #GitHub #效率工具 #宝藏软件",https://www.iesdouyin.com/share/video/7694660992010023080,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,23,主打高效又轻松#真实日常 #职场 #girlstalk #干货分享 @抖音小助手 @DOU+小助手,https://www.iesdouyin.com/share/video/7690541848315031529,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,24,"大学别瞎卷了！！TraeWork点燃你的焚决
+#TRAE #TraeWork#大学 #学习",https://www.iesdouyin.com/share/video/7672281657692733105,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,25,【谷云科技iPaaS】低代码、RPA、iPaaS一个视频讲清楚三者之间区别#iPaaS  #API  #低代码  #谷云科技  #集成,https://www.iesdouyin.com/share/video/7488262793813069119,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,26,"一个人用AI，从0到1开发一套商业SaaS系统。 这次分享一个可商用的灵活用工SaaS项目，从客户需求分析、UI设计、技术架构，到Java服务端、PC管理后台、微信小程序开发，整个过程都有AI深度参与。
+技术架构采用 Spring Boot + MySQL 单体架构，支持多商户、角色权限管理，以及招聘、报名、排班、考勤、工时确认、工资结算等核心业务。
+实际开发下来发现，AI确实能大幅提升开发效率，但复杂的商业系统，绝不是一句提示词就能搞定的。
+需求理解、业务逻辑、架构设计、功能测试和迭代优化，依然需要程序员不断把控。
+AI负责执行，人负责把控。真正有价值的不是写了多少代码，而是能不能解决实际业务问题。
+兄弟们，你们觉得现在用AI开发商业项目，到底靠不靠谱？欢迎评论区交流！
+#vibecoding #ai落地 #独立开发者",https://www.iesdouyin.com/share/video/7703854674767629618,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,27,"为什么说 AI Agent 比 SaaS 的市场大 10 倍 💡 30 天启动计划：
+Day 1：选一个""漏活就亏钱""的行业
+Day 2：采访 10 个从业者，让他们录屏给你看
+Day 3：确定一个高频、痛点强、有软件支撑的工作流
+Day 4：写 Agent 规格书
+Day 5：先用 Claude/ChatGPT 手动跑一遍
+Day 6：搭最小可用版本
+Day 7：用 50 个真实案例做测试集
+Week 2：在同行业卖 2 个试点客户
+Week 3：加上产品外壳（日志、审批、设置）
+Week 4：发内容、做对比视频、投广告 
+#AI创业 #AgentSaaS #AI赚钱 #副业 #SaaS #AI工具",https://www.iesdouyin.com/share/video/7657750094338395443,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,28,IPA具备的5项核心技术@ #科技 #软件自动化,https://www.iesdouyin.com/share/video/7148222119493520670,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,29,iPaaS 不只是数据连接！它能将集成地基转化为可运营业务闭环，靠契约治理、事件一致性、AI 增强等能力绑定业务 KPI，实现可观测、强合规，帮企业降本提效，让集成从成本中心变业务引擎 #iPaaS #数据集成 #事件驱动,https://www.iesdouyin.com/share/video/7580631108891512102,www.iesdouyin.com,yes,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,30,iPaaS和业务中台的关系 #iPaaS #业务中台 #数字化转型 #干货分享 #数据集成,https://www.iesdouyin.com/share/video/7472319915232349494,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,1,8 Best Financial Dashboard Tools for Finance Teams | Plotly,https://plotly.com/blog/financial-dashboard-tools/,plotly.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,2,Tableau 中的 AI 功能 - Tableau,https://help.tableau.com/current/tableau/zh-cn/tableau_gai_solutions.htm,help.tableau.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,3,"Tableau AI Guide 2026: Features, Pricing & Power BI",https://www.jitendrazaa.com/blog/salesforce/tableau-ai-complete-guide-features-pricing-power-bilooker/,www.jitendrazaa.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,4,Best Data Visualization Tools in 2026: Top 10 Ranked,https://www.lister.ai/saas/top-10-data-visualization-tools,www.lister.ai,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,5,Visão geral das visualizações no Power BI - Power BI | Microsoft Learn,https://learn.microsoft.com/pt-br/power-bi/visuals/power-bi-visualizations-overview,learn.microsoft.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,6,"Power BI Alternatives (2026): 12 Tools Compared by Use Case, Price and Switching Effort",https://algoscale.com/blog/power-bi-alternatives/,algoscale.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,7,Convince Your Boss Power BI Is Best for Your Business,https://download.microsoft.com/download/A/6/3/A6315BEA-9EC5-41F5-9B4A-B5E4549827F0/PBI%20Convince%20your%20boss-2.pdf,download.microsoft.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,8,Power BI vs Tableau: Which is The Better Business Intelligence Tool in 2026? | DataCamp,https://www.datacamp.com/ko/blog/power-bi-vs-tableau-which-one-should-you-choose,www.datacamp.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,9,"Microsoft Power BI Review 2026: 7.9/10, Free to Start",https://makerstack.co/reviews/power-bi-review/,makerstack.co,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,10,Power BI vs Tableau vs Looker: Key Differences (2026),https://diffstudy.com/power-bi-vs-tableau-vs-looker/,diffstudy.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,11,"Power BI Review 2026: Features, Pricing, Pros and Cons",https://www.flozic.ai/blog/reviews/power-bi-review,www.flozic.ai,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,12,Exploración de Power BI - Training | Microsoft Learn,https://learn.microsoft.com/es-es/training/modules/develop-monitor-status-dashboards/5-explore-power-bi,learn.microsoft.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,13,Power BI vs Tableau: Which is The Better Business Intelligence Tool in 2026? | DataCamp,https://www.datacamp.com/pl/blog/power-bi-vs-tableau-which-one-should-you-choose,www.datacamp.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,14,Power BI vs Tableau vs Looker: Best BI Tool (2026),https://aibuzz.blog/power-bi-vs-tableau-vs-looker/,aibuzz.blog,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,15,A Comparative Analysis of Tableau and Power BI: Choosing the Right Tool for Your Business Intelligence Strategy,https://ijsret.com/wp-content/uploads/IJSRET_V2_issue6_137.pdf,ijsret.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,16,Power BI vs Tableau: Which BI Platform Fits Your Team in 2027?,https://resources.rework.com/tools/analytics-bi/power-bi-vs-tableau,resources.rework.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,17,"Looker vs Tableau in 2026: Pricing, Governance and Team Fit",https://www.domo.com/fr/learn/article/looker-vs-tableau,www.domo.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,18,Looker and Looker Studio in Google Cloud: Turning Data Into Answers Everyone Can Trust,https://gauravsinghtech.com/looker-and-looker-studio-in-google-cloud-turning-data-into-answers-everyone-can-trust/,gauravsinghtech.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,19,clariBI vs. Looker: when each tool is the better choice | clariBI,https://claribi.com/blog/post/claribi-vs-looker-when-each-wins/,claribi.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,20,"Enterprise BI Platforms Compared: Looker, Tableau, Power BI | Modern DataTools",https://www.modern-datatools.com/compare/looker-vs-tableau-vs-power-bi,www.modern-datatools.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,21,Looker Review: Google Cloud's enterprise business intelligence and…,https://listicler.com/tools/looker,listicler.com,no,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,22,Power  BI 和 Tableau 有什么不一样？ #青年创作者成长计划 #Powerbi #tableau #BI #Excel,https://www.iesdouyin.com/share/video/7572501071790473210,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,23,Power BI各功能板块介绍~ #powerbi #数据分析 #财务分析 #数据可视化 #财务bp,https://www.iesdouyin.com/share/video/7666294918826020150,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,24,EXCEL透视表 vs Tableau ,https://www.iesdouyin.com/share/video/7703752235984932134,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,25,Powerbi or excel？数据看板性能测试 #Powerbi #数据分析,https://www.iesdouyin.com/share/video/7695672273121905955,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,26,十五分钟学会Tableau #tableau #数据可视化 #数据分析 #BI #商业智能,https://www.iesdouyin.com/share/video/7534531525405052170,www.iesdouyin.com,yes,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,27,Tableau也终于免费了 #tableau #数据分析 #powerbi #BI,https://www.iesdouyin.com/share/video/7686795181638667529,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,1,"Tokyo Preowned Hermès Shopping Guide: Best Stores, Prices & Tips - BagUSeek",https://baguseek.com/preowned-hermes-shopping-tokyo-guide,baguseek.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,2,Where to Find Authentic Second-Hand Luxury in Japan: A Buyer's Guide,https://findluxuryjapan.com/blog/where-to-find-authentic-second-hand-luxury-in-japan-a-buyers-guide,findluxuryjapan.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,3,东京二手爱马仕购物指南 2026:门店、价格、免税与路线 - BagUSeek,https://baguseek.com/zh/%E4%B8%9C%E4%BA%AC%E4%BA%8C%E6%89%8B%E7%88%B1%E9%A9%AC%E4%BB%95%E8%B4%AD%E7%89%A9%E6%8C%87%E5%8D%97,baguseek.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,4,"Our Services | Limited Edition, Vintage Hermès | Authoritative Appraisal | Ginza Xiaoma",https://ginzaxiaoma.com/visitus,ginzaxiaoma.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,5,Learn More About ZenLuxe Marketplace & How It Works | ZenLuxe,https://shop.zenluxe.jp/about,shop.zenluxe.jp,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,6,GINZA XIAOMA|エルメス正规品専门店|贩売・买取・委托贩売(新品・中古),https://ginzaxiaoma.com/ja,ginzaxiaoma.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,7,Premier Luxury at Wholesale Prices Since 2011 | J-Ports,https://j-ports.com/,j-ports.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,8,About us - GINZA XIAOMA | Hermès Boutique Tokyo | Buy Sell Consign,https://ginzaxiaoma.com/about-us,ginzaxiaoma.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,9,Request for Information | KOMEHYOオークション,https://biz.komehyo-auction.com/request-document-en/?wovn=en,biz.komehyo-auction.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,10,Products - Authentication - FAQ | Hermès UK,https://www.hermes.com/uk/en/faq/products/authentication/,www.hermes.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,11,"GINZA XIAOMA | Authentic Hermès Boutique | Buy, Sell & Consign New & Pre-Owned Bags",https://ginzaxiaoma.com/?srsltid=AfmBOorKP78R0JWen2qw-aZOwiXU4TXpdr_Rzk69ZL1pyjmCV3tBLDX6,ginzaxiaoma.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,12,AFTER-SALES TERMS AND CONDITIONS | Hermès - エルメス-公式サイト,https://www.hermes.com/jp/ja/legal/401427-after-sales-terms-and-conditions-en/,www.hermes.com,no,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,13,在#东京  买一只#爱马仕  究竟要花多少钱？#挑战  #奢侈品包包  #新年快乐,https://www.iesdouyin.com/share/video/7332369444108307723,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,14,从颜色尺寸内外缝，身高风格到皮质的详解! #小竹子奢名品 #小竹子云逛店 ﻿﻿#二奢 ﻿﻿#birkin ﻿﻿#kelly,https://www.iesdouyin.com/share/video/7474446243154988325,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,15,"爱马仕陷阱？购入9只 Birkin 微距对比，2真5假2怪物 hermes Birkin 真假对比 | 爱马仕 Birkin 真假鉴定 | Birkin 30 微距对比 | 爱马仕陷阱 
+爱马仕陷阱，中招了？这次我购入 9只hermes Birkin有Bk30和bk25 同场对比：2真、5假、2怪物.....全程微距镜头实拍，不靠感觉，只靠证据。 
+你会看到我逐一把每一只爱马仕包放大检查：烫印字母 R 的刻度与边缘、Hermès Paris 烫印的深浅和对齐、皮纹颗粒与走线密度、五金抛光和边角磨损，还有电子秤称重对比。9只包其中的两只“怪物”乍看都和真品没区别，这个故意烫金的小片皮样，是故意炫技还是！！！上微距镜头放大五金烫字400倍才发现的细节——连店员都可能看走眼。 
+如果你也在找 hermes birkin authentic vs fake、birkin bag 真假辨别、爱马仕包包鉴定方法，这支视频会把我判断的依据一条条拆给你看。拿不准手里的包？评论区发图，我帮你看看。 
+🔔 订阅怼到兔DisBunny，下一期继续扒真假。 
+#hermes #birkin #birkinbag #爱马仕 #爱马仕Birkin #真假对比 #奢侈品鉴定 #二手奢侈品 #二奢 #爱马仕配 #Bk30 #爱马仕包",https://www.iesdouyin.com/share/video/7710201591088827699,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,16,Hermes🐎｜在日本🇯🇵买爱马仕的真实配比？2025年的的第一支爱马仕包包#爱马仕 #爱马仕包包 #日本购物 #购物分享 #记录真实生活,https://www.iesdouyin.com/share/video/7493498242638826752,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,17,爱马仕怎么鉴定真伪 #阿古叔叔 #爱马仕 #二奢 #鉴定 #真假,https://www.iesdouyin.com/share/video/7581356125040250155,www.iesdouyin.com,yes,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,18,"日本中古店|00后也能Get到爱🏇仕 店里刚上班的00后小姐姐也都人手爱马仕哦
+除了birkin，kelly，康康之外，马家也有平易近人的单品。
+ #brandoff  #我最爱的中古包   #宝藏中古店  #爱马仕购买攻略 #日本中古店",https://www.iesdouyin.com/share/video/7415062707226905897,www.iesdouyin.com,yes,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,1,卡地亚5款经典手镯 优缺点测评 #大牌首饰 #卡地亚 #卡地亚手镯 #卡地亚clash #卡地亚猎豹,https://www.iesdouyin.com/share/video/7687534348313410537,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,2,Cartier手镯怎么选？钉子手镯和love手镯应该买哪个？#卡地亚 #手镯 #奢侈品 #珠宝首饰,https://www.iesdouyin.com/share/video/6934297541747936520,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,3,"#LOVE# bracelet, classic model",https://www.cartier.com/en-ca/jewelry/bracelets/love-bracelet-classic-model-B6067617.html,www.cartier.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,4,✨最值的买的白金手镯！。#奢侈品#奢侈品首饰#首饰#奢侈品回收 #奢侈品鉴定,https://www.iesdouyin.com/share/video/7399546428265139493,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,5,Sites-CartierCA-Site,https://www.cartier.com/fr-ca/haute-joaillerie/a-decouvrir-en-boutique/sixieme-sens-par-cartier-1/,www.cartier.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,6,手镯尺寸指南 PDF,https://www.cartier.com/on/demandware.static/-/Sites-CartierTWN-Library/default/dwcb18c64f/services/sizing-guide/bracelet-sizer-pdf/Findyoursize_bracelet_zh-tw.pdf,www.cartier.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,7,这条视频，纯干货！ #卡地亚 #奢侈品 #首饰 #手镯 #同城优选,https://www.iesdouyin.com/share/video/7470833636313484582,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,8,Cartier首饰大合集&搭配指南🧭。💎【四大品类科普】  1️⃣ 手镯类  ▪️Love系列：1970年诞生，螺丝刀设计象征永恒羁绊  ▪️Juste un Clou：工业风钉子造型，18K金有/无,https://www.iesdouyin.com/share/video/7530749361035660563,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,9,18K Rose Gold LOVE Bracelet | Cartier US,https://www.cartier.com/en-us/be-inspired/jewellery-must-haves/love-bracelet-classic-model-CRB6067417.html,www.cartier.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,10,淡人首饰✨大牌长期主义！请把钱花在刀刃上 #首饰 #首饰分享 #大牌首饰 #长期主义 #项链,https://www.iesdouyin.com/share/video/7684220127970030207,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,11,#卡地亚love手镯 #奢侈品 520的礼物都选好了吗？,https://www.iesdouyin.com/share/video/7096509708583882020,www.iesdouyin.com,no,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,12,Cartier BRACELET SIZE GUIDE,https://www.cartier.com/on/demandware.static/-/Library-Sites-CartierSharedLibraryAESA-BGTJ/default/dw397f047f/services/sizing-guide/bracelet-sizer-pdf/Findyoursize_bracelet_en-in.pdf,www.cartier.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,13,CRB6048217 - Juste un Clou 手镯，经典款 - 18K黄金 - Cartier,https://www.cartier.hk/zh-hk/%E7%B3%BB%E5%88%97/%E7%A6%AE%E5%93%81/%E7%A6%AE%E7%89%A9/%E8%AE%93%E6%82%A8%E7%9A%84%E9%A2%A8%E6%A0%BC%E6%9B%B4%E9%A1%AF%E7%9F%9A%E7%9B%AE%E8%BF%B7%E4%BA%BA/b6048217-juste-un-clou-%E6%89%8B%E9%90%B2.html,www.cartier.hk,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,14,Cartier Juste un Clou Bracelet & Ring | Dubai | Konesseur,https://konesseur.com/collections/juste-un-clou,konesseur.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,15,juste un clou bracelet,https://luxuryevermore.com/blogs/article/juste-un-clou-bracelet?srsltid=AfmBOoprtS_fPZiK80AgwYCoZOHJe_-gmWKTI1eOIYCOp8-OSnMiWMEJ,luxuryevermore.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,16,Juste un Clou Bracelet Review — Cartier — Jewel Meter,https://jewelmeter.com/brands/cartier/juste-un-clou-bracelet/,jewelmeter.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,17,Cartier Love Bracelet vs Juste un Clou: Buying Guide UAE 2026,https://www.libascollective.com/thecrypt/cartier-love-bracelet-vs-juste-un-clou-buying-guide-dubai-2026/,www.libascollective.com,no,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,18,卡地亚Love手镯一代二代三代四代五代六代怎么区分？不同腕围怎么选择尺码？点赞收藏#卡地亚love #新月 #vlog #深圳,https://www.iesdouyin.com/share/video/7557706865438772521,www.iesdouyin.com,yes,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,19,一招教会你选对卡地亚手镯尺寸！#卡地亚love手镯#卡地亚钉子手镯#卡地亚手镯尺寸选择#二手奢侈品#二手奢侈品首饰,https://www.iesdouyin.com/share/video/7251121701449223456,www.iesdouyin.com,yes,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,20,#卡地亚 #卡地亚手镯 #卡地亚手镯尺寸 #卡地亚手镯系列,https://www.iesdouyin.com/share/video/7084964624151383332,www.iesdouyin.com,yes,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,21,你学废了吗。学废了欢迎咨询我,https://www.iesdouyin.com/share/video/7236402538126363964,www.iesdouyin.com,yes,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,22,"别再被坑了！卡地亚钉子手镯鉴定干货
+老林总结这4处鉴定点，帮你识破假货！
+#干货分享 #奢侈品鉴定 #珠宝鉴定 #卡地亚 #卡地亚手镯 ",https://www.iesdouyin.com/share/video/7146969729612205320,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,1,SAINT LOUIS 大号包 - Maison Goyard,https://www.goyard.cn/cn_zh/sac-saint-louis-croc-gm.html,www.goyard.cn,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,2,Ultimate Guide to Goyard Tote Bag Styles: Saint Louis and More | Handbags & Fashion | Sotheby’s,https://www.sothebys.com/en/articles/ultimate-guide-to-goyard-tote-styles-saint-louis-and-more?locale=de,www.sothebys.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,3,Goyard Saint Louis GM Tote Bag Multicoloured Limited Edition,https://sands-uae.com/en-int/products/goyard-saint-louis-gm-bag-multicoloured-limited-edition,sands-uae.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,4,Goyard Saint Louis GM Reversible Tote Bag | Bennett & Grant,https://www.bennettandgrant.com/products/goyard-saint-louis-gm-reversible-tote-bag,www.bennettandgrant.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,5,"Goyard St. Louis Tote Guide: PM vs GM Sizes, Dimensions, Price - BagUSeek",https://baguseek.com/knowledge-base/designers/goyard/models/st-louis-tote,baguseek.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,6,Neverfull MM Monogram Empreinte Leather - Handbags | LOUIS VUITTON,https://eu.louisvuitton.com/eng-e1/products/neverfull-mm-monogram-empreinte-nvprod3990033v/M58907,eu.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,7,Neverfull MM Mid Size Two Color Tote | LOUIS VUITTON ®,https://us.louisvuitton.com/eng-us/products/neverfull-mm-monogram-empreinte-nvprod3990033v/M58907,us.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,8,Neverfull MM Pelle Monogram Empreinte - Borse da Donna M58907 | LOUIS VUITTON,https://it.louisvuitton.com/ita-it/prodotti/neverfull-mm-monogram-empreinte-nvprod3990033v/M58907,it.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,9,Bolso Neverfull MM Piel Monogram Empreinte - Bolsos | LOUIS VUITTON,https://es.louisvuitton.com/esp-es/productos/bolso-neverfull-mm-nvprod2790031v/M45685,es.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,10,Neverfull MM Mid Size Leather Tote | LOUIS VUITTON ®,https://us.louisvuitton.com/eng-us/products/neverfull-empr-mm-nvprod2790031v/M46676,us.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,11,Neverfull MM Taille Moyenne Sac Fourre-Tout | LOUIS VUITTON®,https://ca.louisvuitton.com/fra-ca/produits/Neverfull-Empr-MM-nvprod2790031v/M45685,ca.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,12,Neverfull MM - Luxury All Handbags - Handbags | Women | LOUIS VUITTON,https://me.louisvuitton.com/eng-ae/products/neverfull-mm-tote-bag-nvprod2790031v/M46676,me.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,13,Neverfull MM Monogram Empreinte Leather - Women Bags | LOUIS VUITTON,https://eu.louisvuitton.com/eng-e1/products/neverfull-mm-monogram-empreinte-nvprod7570046v/M28527,eu.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,14,Neverfull MM Epi Leather - Women Bags | LOUIS VUITTON,https://eu.louisvuitton.com/eng-e1/products/neverfull-mm-epi-nvprod5770170v/M25540,eu.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,15,Neverfull MM Taille Moyenne Sac Fourre-Tout | LOUIS VUITTON®,https://ca.louisvuitton.com/fra-ca/produits/neverfull-empr-mm-nvprod2790031v/M45686,ca.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,16,Neverfull MM Bag - Luxury Monogram Empreinte Leather Black | LOUIS VUITTON,https://uk.louisvuitton.com/eng-gb/products/neverfull-mm-tote-bag-nvprod3990033v/M58907,uk.louisvuitton.com,no,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,17,1条视频分清狗牙3款蕞经典的托特包 #goyard戈雅 #托特包推荐 #大容量包包 #男包one哲睿 #二手奢侈品,https://www.iesdouyin.com/share/video/7484220394656861477,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,18,戈雅托特Never full极限二选一#包包推荐 #戈雅托特 #包包种草 #LVneverfull #美包分享,https://www.iesdouyin.com/share/video/7578839725722282979,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,19,LVspeedy/neverfull大对比!谁才是托特包之王 #包包推荐#转转大牌包#二奢,https://www.iesdouyin.com/share/video/7567281984847154432,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,20,能装下宇宙的通勤王者！never full🆚狗牙tote，到底选谁？#奢侈品 #包包 #测评,https://www.iesdouyin.com/share/video/6980326340218211588,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,21,"Goyard通勤包怎么选？四只热门款一次讲清👜 中产打工人的通勤爱用包——Goyard，轻便能装还耐造，低调老钱保值率在线！
+托特包型四只热门款 Saint Louis、Artois、Bohème Hobo、Anjou，怎么选，今天一次性讲清楚👇
+#goyard #通勤包 #通勤大包 #包包种草推荐 #狗牙包",https://www.iesdouyin.com/share/video/7712361624383786282,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,22,LV never full的12种背法get#包包推荐 #包包改造教程 #LVneverfull #lvneverfull子母包改造 #Lv,https://www.iesdouyin.com/share/video/7497940588550458634,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,23,不怕不怕，学会这三招自己鉴别 #真假辨别 #包包 #冷知识 #二奢 #奢侈品,https://www.iesdouyin.com/share/video/7594677064234585370,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,24,LV 在它的法国老家有多“廉价”？你肯定想不到 #路易威登#法国采购#名牌包包#奢侈品,https://www.iesdouyin.com/share/video/7457123265580944690,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,25,"lv的Speedy，Never full到底应该怎么选?@廷姐奢品日记 
+视频内容为记录分享工作日常，无任何消费类提示
+出镜包包、手表、首饰等皆为二手#二手奢侈品 #lv #包包种草 #包包 #奢侈品包包",https://www.iesdouyin.com/share/video/7422976300178066740,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,26,"到底是谁还不知道neverfull中号4种背法啊⁉️ lv neverfull使用了一年多的心得感受来了~它容量是真的大，很适合当妈咪包和旅行出差包
+相信很多姐妹都吐槽过neverfull的细肩带，不仅细很勒肩，而且高个子还会溜肩，冬天也会卡腋下！！
+【宽肩带改造】
+✅ 早早就给包包换了一根加宽加长的肩带👌
+肩带是植鞣革材质的～不易褪色磨花色泽饱满和原包很相像🉑
+挂在包包上也不易松动脱落的情况，安装简单，有手就行
+        
+【子包改造】
+❌子包只能闲置在家里，真的非常可惜，而且隔层不多，形状也总是扁扁的💔
+✅加根肩带轻松实现上身背🤩怒省1w，获得了一个麻将零钱包！！
+想要休闲出片的姐妹可以搭配装饰链和挂件~真嘟好好用！！😝
+——————————————————
+亲测超实用的小配件分享给宝子们！希望对你们有帮助~~❤❤
+#neverfull   #neverfull中号   #neverfull改造   #lvneverfull  #neverfull肩带改造",https://www.iesdouyin.com/share/video/7530536763467599145,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,27,"99只值得买的包，Goyard托特包St.Louis！
+#goyard #大包 #托特包 #包包 #时尚 #种草",https://www.iesdouyin.com/share/video/7182471078541790519,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,28,一般不买logo包，goyard是例外 #goyard #fashion,https://www.iesdouyin.com/share/video/7703430800225772261,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,29,GOYARD托特就那么回事儿？ #goyard #托特包 #louis #男包 #男包one哲睿,https://www.iesdouyin.com/share/video/7566226448488546790,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,30,全英｜What’s in my bag?!Goyard St Louis大号能装啥（200%全程无广!!!#翻包 #全英vlog #翻包分享,https://www.iesdouyin.com/share/video/7676364711956343226,www.iesdouyin.com,yes,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,31,"戈雅这三款托特，背到退休都不过时
+#包包 #戈雅 #goyard #戈雅托特 #rouette @董董包不少 @时悦包包上新号",https://www.iesdouyin.com/share/video/7696114195867709666,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,1,What Is CSPX? UCITS S& P 500 ETF Guide for Singapore [2026] | StashAway Singapore,https://www.stashaway.sg/r/cspx-ucits-sp500-etf-singapore,www.stashaway.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,2,Guide to investing in the S& P 500 in Singapore | Endowus SG,https://endowus.com/insights/how-invest-s-p-500-index-singapore,endowus.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,3,CSPX vs VOO 2026 — Best S& P 500 ETF for Singapore,https://thekopinotes.com/articles/etfs/cspx-vs-voo-singapore/,thekopinotes.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,4,How to buy S& P 500 from Singapore in 2026 (step-by-step),https://investingintheweb.com/education/how-to-buy-sp500-singapore/,investingintheweb.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,5,How to Buy and Invest in S& P 500 ETFs in Singapore: A Complete Guide to Index Funds | StashAway Singapore,https://www.stashaway.sg/r/how-to-buy-invest-snp500-etfs-singapore,www.stashaway.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,6,CSPX vs VUAA vs SPYL vs VUSA in Singapore | StashAway Singapore,https://www.stashaway.sg/r/cspx-vs-vuaa-vs-spyl-vs-vusa-singapore,www.stashaway.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,7,What are the charges applicable to my Brokerage orders? – Syfe,https://help.syfe.com/hc/en-us/articles/48110538720025-What-are-the-charges-applicable-to-my-Brokerage-orders?promoCode=SRPSFHL9S,help.syfe.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,8,Moomoo Singapore 帮助中心-美国股票、ETFs与碎股,https://www.moomoo.com/sg/hans/support/topic5_370,www.moomoo.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,9,交易费用 | 超低平台手续费 - 老虎证券,https://www.itiger.com/sg/hans/commissions,www.itiger.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,10,Top Online Brokers for US Stocks 2026 – Singapore Review & Comparison,https://www.moneysmart.sg/investments/us-stocks?_sp=57fa1bd4-d504-4cb0-b444-373e60b6750a,www.moneysmart.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,11,How much does Syfe charge for management fees? – Syfe,https://help.syfe.com/hc/en-us/articles/48109841433113-How-much-does-Syfe-charge-for-management-fees,help.syfe.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,12,StashAway’s Robo-Advisor Technology | StashAway Singapore,https://www.stashaway.sg/r/stashaways-robo-advisor-technology-how-it-helps-investors-make-better-decisions,www.stashaway.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,13,"UOB Asset Management launches mobile robo-adviser, UOBAM Invest, for retail investors to invest in personalised, dynamic portfolios with ease",https://www.uobam.com.sg/web-resources/uobam/pdf/uobam/about-us/media-releases/uobam-launches-mobile-robo-adviser.pdf,www.uobam.com.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,14,Smart Investment Platform - Best Robo Advisor | StashAway Singapore,https://stashaway.app.link/,stashaway.app.link,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,15,UOBAM Robo-invest | Singapore’s First Mobile Robo-Advisory from Singtel Dash,https://dash.com.sg/uobam-roboinvest,dash.com.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,16,I Have $100k to Invest in Singapore – Here Are Your Best Options | StashAway Singapore,https://www.stashaway.sg/r/options-for-100k-sgd-investment-singapore,www.stashaway.sg,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,17,S27: SPDR® S& P 500® ETF Trust | SSGA,https://www.ssga.com/sg/en/individual/etfs/spdr-sp-500-etf-trust-s27,www.ssga.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,18,"How to Invest in Singapore: Tax on Dividends, ETFs & Capital Gains (2026 Guide) - The Kopi Notes",https://thekopinotes.com/articles/investing/invest-singapore-tax-guide-2026/,thekopinotes.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,19,Index Fund Fees in Singapore: The Hidden Costs (2026),https://www.syfe.com/magazine/not-all-index-funds-charge-low-fees/,www.syfe.com,no,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,20,海外非美国地区如何买标普500 人在中国香港、新加坡、日本、英国、加拿、澳大利亚抄作业清单#标普500    #美股投资  #海外投资  #定投,https://www.iesdouyin.com/share/video/7709491305012890922,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,21,SPY / VOO / IVV 3个标普500 ETF怎么选 ,https://www.iesdouyin.com/share/video/7710260714199338294,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,22,"#股票 #美股 #理财 
+你有买过海外的标普500吗？",https://www.iesdouyin.com/share/video/7587810137999183146,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,23,标普500全系列ETF 连三倍杠杆一次性讲透 #标普500 #ETF #指数 #指数基金 #资产配置,https://www.iesdouyin.com/share/video/7681705910149909803,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,24,想买的标普500限购了？教你换个方式正常定投 #标普500 #指数基金 #基金理财 #纳指 #小白理财,https://www.iesdouyin.com/share/video/7669375983828763762,www.iesdouyin.com,yes,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,25,"SPMO:S&P 500动量指数ETF跑赢SPY 回撤更小！这值ETF让你安心躺赢？
+#财富种植园 #spmo #spy #qqq",https://www.iesdouyin.com/share/video/7523616207271726396,www.iesdouyin.com,yes,yes
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,1,证券产品,https://www.hkex.com.hk/global/exchange/faq/products/securities,www.hkex.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,2,富途证券(香港)帮助中心-港股新股申购,https://www.futuhk.com/cn/hant/support/topic2_1152,www.futuhk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,3,IPO Stocks Subscription | Hang Seng Bank,https://www.hangseng.com/en-hk/personal/investment/securities-services/ipo-stocks-subscription/,www.hangseng.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,4,产品,https://www.hkex.com.hk/Global/Exchange/FAQ/Products?sc_lang=zh-HK,www.hkex.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,5,Introduction of the Securities Markets in Hong Kong and the Mainland of China,https://www.bochk.com/images/upload/retail/pdf/sectips/sec_tips_en.pdf,www.bochk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,6,FAQ - IPO Subscription - Longbridge (HK) - Help Center,https://support.longbridgehk.com/topics/iposubscription/1lii2n0?locale=en,support.longbridgehk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,7,IPO Stocks Subscription | Hang Seng Bank,https://www.hangseng.com/personal/investment/securities-services/ipo-stocks-subscription/,www.hangseng.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,8,IPO Shares Subscription and IPO Financing | Investment | Bank of China (Hong Kong) Limited,https://www.bochk.com/en/investment/securities/iposhares.html,www.bochk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,9,Circular to licensed corporations on IPO subscription and financing services | Securities & Futures Commission of Hong Kong,https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=25EC18,apps.sfc.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,10,3.3 Electronic Application of New Issue Shares,"https://www.hkex.com.hk/-/media/HKEX-Market/Services/Settlement-and-Depository/Overview/Investor-Account-Service/Operating-Guide-for-Investor-Participants/3,-d-,3,-d-,1-Electronic-Initial-Public-Offering-(EIPO)/08eipo.pdf",www.hkex.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,11,香港IPO | Interactive Brokers Hong Kong Limited(盈透证券香港有限公司),https://www.interactivebrokers.co.uk/cn/trading/hk-ipo.php,www.interactivebrokers.co.uk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,12,Hong Kong caps IPO margin loans amid heated retail demand,https://www.chinadailyhk.com/hk/article/607427,www.chinadailyhk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,13,IPO Stocks - Know more about IPO,https://www.hangseng.com/en-hk/e-services/e-ipo-service/ipo-stocks/know-more-about-ipo/,www.hangseng.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,14,Top Questions,https://www.hkex.com.hk/Global/Exchange/FAQ/Top-Questions?sc_lang=en,www.hkex.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,15,"LCQ12: Initial public offering settlement platform ""FINI""",http://www.info.gov.hk/gia/general/202311/15/P2023111500230.htm,www.info.gov.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,16,"Hong Kong IPO Subscription Guide: Process, Allotment and Grey Market | Magic Compass Securities",https://www.magiccompasssec.com/en/article-hk-ipo,www.magiccompasssec.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,17,HK IPO Application Fees 2026: How Much Does It Really Cost to Subscribe? | TradeSmart Blog,https://www.lowrisktradesmart.org/en/blog/hk-ipo-application-fees-2026,www.lowrisktradesmart.org,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,18,申万宏源(香港)有限公司 - FAQ,https://www.swhyhk.com/en/faq,www.swhyhk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,19,IPO Shares Subscription and IPO Financing – Nanyang Commercial Bank,https://www.ncb.com.hk/nanyang_bank/eng/html/121045.html,www.ncb.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,20,IPO Listing & Subscription | IPO Stocks & Bonds - HSBC HK,https://www.hsbc.com.hk/investments/products/ipo/,www.hsbc.com.hk,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,21,Bank of China,https://its.bochk.com/webchat/ibs_webchat_faq_securities_e.html,its.bochk.com,no,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,22,致香港發售股份投資者的重要提示 全電子化申請程序 PDF,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0205/12015008/2026020500151_c.pdf,www1.hkexnews.hk,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,1,SUMMARY OF THE SINGAPORE DEPOSITORY RECEIPTS PROGRAMME,https://links.sgx.com/FileOpen/SDR%20-%20Programme%20Disclosure_(exe)%20_26-03-2024_GULF%20ENERGY%20TH%20SDR.ashx?App=Prospectus&FileID=61700,links.sgx.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,2,How to Buy Your First Stock in Singapore: 2026 Step-by-Step Guide | StashAway Singapore,https://www.stashaway.sg/r/how-to-buy-stock-in-singapore,www.stashaway.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,3,A Guide to Understanding CDP Securities Account & Broker Custody Account | Securities Investors Association (Singapore),https://sias.org.sg/a-guide-to-understanding-cdp-securities-account-broker-custody-account/,sias.org.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,4,WHICH WHICH BROKER BROKER SHOULD YOU SHOULD YOU CHOOSE? CHOOSE? SPECIAL FREE REPORT WHICH BROKER SHOULD YOU CHOOSE?,https://thesmartinvestor.com.sg/wp-content/uploads/2021/08/The-Smart-Investor_Brokerage-SFR.pdf,thesmartinvestor.com.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,5,Singapore Depository Receipts Programme issuance of Singapore Depository Receipts representing Non-Voting Depository Receipts in turn representing shares in companies listed on the Stock Exchange of T,https://links.sgx.com/FileOpen/SDR%20-%20Programme%20Disclosure%20-%20BDMS%20TH%20SDR%201TO2.ashx?App=Prospectus&FileID=66492,links.sgx.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,6,Best Online Brokers for SGX Stocks Singapore 2026 – Fees & Comparison,https://www.moneysmart.sg/investments/sgx-stocks?category_slug=sgx-stocks&provider_slugs%5B%5D=-1&sort_by=recommended,www.moneysmart.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,7,CDP Depository Rules | Rulebooks,https://rulebook.sgx.com/rulebook/cdp-depository-rules,rulebook.sgx.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,8,Guide to shares: How to invest | MoneySense,https://www.moneysense.gov.sg/investments/guide-to-shares-how-to-invest/,www.moneysense.gov.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,9,"[REDACTED], REGISTRATION, DEALINGS AND SETTLEMENT",https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1229/a13524/elhn-20171208-28.pdf,www1.hkexnews.hk,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,10,A step-by-step guide to start trading | MoneySense,https://www.moneysense.gov.sg/investments/a-step-by-step-guide-to-start-trading/,www.moneysense.gov.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,11,MIB Securities (Hong Kong) Limited(“MIBHK”) 馬銀證券(香港)有限公司 Fee and Commission Schedule 服務收費表 PDF,https://www.maybank.com/iwov-resources/mibg/files/MIB_Securities_HK_Fee_and_Commission_Schedule_NOV2025.pdf,www.maybank.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,12,Singapore Brokerage Account - Online Trading Account | Citibank Singapore,https://www.citibank.com.sg/investments/investment-products/brokerage/?dclid=CJLOq_e4joIDFaaKrAIdloEC_Q,www.citibank.com.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,13,Nominee Account Singapore - The Kopi Notes,https://thekopinotes.com/glossary/nominee-account-singapore/,thekopinotes.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,14,海外股票代理人及其他收費 Nominees Services & Other Charges for Global Equities PDF,https://www.chinastock.com.hk/uploads/20210915054737_607946.pdf,www.chinastock.com.hk,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,15,6.8 Facilitation of Sub-Account Holders’ Shareholder Rights | Rulebooks,https://rulebook.sgx.com/rulebook/68-facilitation-sub-account-holders-shareholder-rights,rulebook.sgx.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,16,6 Duties and Obligations of Depository Agents in respect of Sub-Accounts | Rulebooks,https://rulebook.sgx.com/rulebook/6-duties-depository-agents,rulebook.sgx.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,17,avpt20250916_424b5.htm,https://www.sec.gov/Archives/edgar/data/1777921/000143774925029136/avpt20250916_424b5.htm,www.sec.gov,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,18,Commentary – Custody reform at SGX: Investors should be given all relevant information before deciding | Securities Investors Association (Singapore),https://sias.org.sg/latest-updates/commentary-custody-reform-at-sgx-investors-should-be-given-all-relevant-information-before-deciding/,sias.org.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,19,Beneficial Owner vs Legal Owner (Shares) - The Kopi Notes,https://thekopinotes.com/glossary/beneficial-owner-vs-legal-owner-shares-singapore/,thekopinotes.com,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,20,IRAS文章,https://www.iras.gov.sg/media/docs/default-source/e-tax/e-taxguide_income-tax-treatment-of-reits-and-approved-sub-trusts.pdf?sfvrsn=69897e04_39,www.iras.gov.sg,no,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,21,How to Invest in US Stocks From Singapore: Tax and ETFs | Sonic Wallet,https://www.sonicwallet.com/learn/invest-from-abroad/invest-in-us-stocks-from-singapore,www.sonicwallet.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,1,TravelSurance | Travel Insurance - HSBC HK,https://www.hsbc.com.hk/insurance/products/travel/,www.hsbc.com.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,2,AIG旅游保险 - 全年计划 | 优惠随选 | AIG香港,https://www.aig.com.hk/zh/personal/annual-travel-insurance,www.aig.com.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,3,Asia Travel Insurance | AXA Travel Protection,https://www.axatravelinsurance.com/en-GB/destination/asia,www.axatravelinsurance.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,4,QBE Travel Prestige,https://www.qbe.com/media/qbe/asia/singapore/files/personal-insurance/travel/jan2026/qbe-travel-prestige_final_compressed.pdf?rev=563f057ee40e4a3791c34cf4dd0ce3c2,www.qbe.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,5,AIA Around The World Plus (II),https://www.aia.com.sg/content/dam/sg/en/docs/product_brochures/travel-and-lifestyle/aia-around-the-world-plus-ii.pdf,www.aia.com.sg,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,6,Get “Z” Go Travel Insurance Plan,https://gi.zurich.com.hk/resources/generic/TravelResources/en/us/Get_Z_Go_leaflet_revamp_EN.pdf,gi.zurich.com.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,7,60% off Singtel Travel Protect - Single Trip Plans,https://www.singtel.com/personal/products-services/lifestyle-services/travel-insurance,www.singtel.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,8,DirectAsia Travel Insurance FAQs & Coverage Guide,https://www.directasia.com/travel-insurance/frequently-asked-questions,www.directasia.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,9,AIA Singapore文章,https://www.aia.com.sg/content/dam/sg-wise/en/docs/our-products/en/aia-around-the-world-plus-ii.pdf,www.aia.com.sg,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,10,QBE Travel Prestige,https://www.qbe.com/media/qbe/asia/singapore/files/personal-insurance/travel/qbe-travel-prestige---insight-form-200923.pdf,www.qbe.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,11,TravelEasy® Policy,https://www.msig.com.sg/sites/msig_sg/files/2024-09/MSIG_TravelEasy%20Insurance%20Factsheet.pdf,www.msig.com.sg,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,12,Travel Pro® Enhanced. Factsheet. Singapore. Published 11/2025,https://www.chubb.com/content/dam/chubb-sites/chubb/sg-en/documents/web-hosting/travel/travel-pro-enhanced/factsheet.pdf,www.chubb.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,13,日本韩国港澳旅行险怎么选：3家对比 2026年去日韩或港澳玩，境外旅行保险怎么挑最划算？这篇按目的地和实际玩法一次讲清： 一、去日本旅游买什么旅行保险（看病自费、台风大雪延误、滑雪） 在日本看急诊全额,https://www.iesdouyin.com/share/video/7710461782913661626,www.iesdouyin.com,no,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,14,#香港 #旅游#出国旅游,https://www.iesdouyin.com/share/video/7518018129907191100,www.iesdouyin.com,no,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,15,Annual TravelSurance 4.0 The Perfect Single & Family Plans for Business or Leisure Travellers,https://www.msig.com.hk/sites/msig_hk/files/H457_Annual%20TravelSurance%204.0_0.pdf,www.msig.com.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,16,Annual Trip Travel Insurance| Allianz|Official Website Offer,https://www.allianz-travel.com.hk/en_HK/products/annual-trip.html,www.allianz-travel.com.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,17,亞洲卓越 旅遊保 ASIA SUPERIOR TRAVEL INSURANCE,https://www.asiainsurance.hk/_files/ugd/41a1da_9da9eb21bfdf4dc8ba26098c3146b0b8.pdf,www.asiainsurance.hk,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,18,Annual Travel Insurance 全年旅遊保險,https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/travel/annual-travel-brochure_022025_mil.pdf,www.qbe.com,no,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,19,谁再说“随便买个旅行险就行”我把这条视频甩他脸上 不买=赌命，买错=白花钱，四条干货给大家，收藏这条，出国前复习一下。#真实生活分享计划  ps，经过大家的指点，妹妹用了三四天剪好了这条视频，是不是比之前好很多，感谢我的电子网友们，有你们，自媒体这碗饭离我还远吗？#海外 #出国旅游 #泰国 @DOU+小助手,https://www.iesdouyin.com/share/video/7647392597397757519,www.iesdouyin.com,yes,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,20,国外出差保险怎么买（一）：先看懂这 4 项核心保障 #意外险  #外贸人  #国外出差   #企业保险 #商务出行,https://www.iesdouyin.com/share/video/7703167361804799259,www.iesdouyin.com,yes,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,21,2025出国旅行境外旅行险大PK #出国旅行 #境外旅行险 #出国必备 #旅行保险 #出国攻略,https://www.iesdouyin.com/share/video/7462264587719609619,www.iesdouyin.com,yes,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,22,旅行险避坑 90%人乱买！3步选对不踩雷 旅行险避坑 90%人乱买！3步选对不踩雷#旅行险#避坑,https://www.iesdouyin.com/share/video/7662721139827041723,www.iesdouyin.com,yes,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,23,"出国后身体不舒服看病，想申请旅行险理赔，该怎么做？
+#旅行险 #保险理赔 #旅行险理赔 #出国旅游 #境外旅行险",https://www.iesdouyin.com/share/video/7659367660686730618,www.iesdouyin.com,yes,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,24,申根签证旅游保险怎么买#申根签证 #旅游保险 #西班牙,https://www.iesdouyin.com/share/video/7612754608247077775,www.iesdouyin.com,yes,yes
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,1,"Senator… Senator,i’m singaporean😂#英语口语 #英语听力 #英语没那么难",https://www.iesdouyin.com/share/video/7706449036659818874,www.iesdouyin.com,no,yes
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,2,一个视频带你了解新加坡如何逆袭成为经济强国 #新加坡 #新加坡历史 #世界历史 #地理知识,https://www.iesdouyin.com/share/video/7606625940873006371,www.iesdouyin.com,no,yes
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,3,A comprehensive Integrated Shield Plan that protects you through preventive care and recovery.,https://www.aia.com.sg/content/dam/sg-wise/en/docs/our-products/en/aia-healthshield-gold-max-english-brochure.pdf,www.aia.com.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,4,Integrated Shield Plans for Private Hospitals,https://isomer-user-content.by.gov.sg/3/d81f31f8-66af-44d3-af98-297be8ccbee8/Comparison%20of%20Private%20Hospital%20IPs%20(Jun%202026).pdf,isomer-user-content.by.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,5,1.48亿世界第一？明明我们不爱吃甜，为啥糖尿病还这么多？ #控糖 #饮食 #新加坡控糖广告 #科普 #壹财经,https://www.iesdouyin.com/share/video/7713147969964461338,www.iesdouyin.com,no,yes
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,6,Comparison of Integrated Shield Plans | Ministry of Health,https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/integrated-shield-plans/comparision-of-integrated-shield-plans/,www.moh.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,7,AIA HEALTHSHIELD GOLD MAX AND AIA MAX VITALHEALTH PROTECTION,https://wwwuat.aia.com.sg/content/dam/sg-wise/en/docs/our-products/en/aia-health-shield-gold-max-english-brochure.pdf,wwwuat.aia.com.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,8,AIA HealthShield Gold Max,https://www.aia.com.my/content/dam/sg/en/docs/product_brochures/medical-protection/hsg-maxessential-brochure-w-foreigners.pdf,www.aia.com.my,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,9,Updates & FAQs | AIA Singapore,https://www.aia.com.sg/en/help-support/faq/aia-healthshield-gold-max/updates-faqs,www.aia.com.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,10,"AIA HealthShield Gold Max: Complete 2026 Review (Plan A, B, Premiums & New Rider Rules) - The Kopi Notes",https://thekopinotes.com/articles/integrated-shield-plans/aia-healthshield-gold-max-singapore-guide/,thekopinotes.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,11,AIA HealthShield Gold Max | Medical Insurance | AIA Singapore,https://www.aia.com.sg/en/our-products/health/medical-insurance/aia-healthshield-gold-max,www.aia.com.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,12,PRUShield Plan + PRUExtra Supplementary Plan for MediShield Life (National Health Insurance Plan),https://assets-global.website-files.com/5e99b5b75101bda182a89f02/643bcc4af4cbec810e33bbc2_OzM3O45Vouw0UuZgVT4Mskx6a2m843UftqLh0YAncyQ.pdf,assets-global.website-files.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,13,PRUShield Policy Document,https://isomer-user-content.by.gov.sg/3/a3986bc4-5532-41fb-bcfa-2c4434492b73/PRUShield%20V2%20-%20Apr2026.pdf,isomer-user-content.by.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,14,"PRUShield Rider 2026: The New PRUExtra Care Series Explained (Premiums, Benefits & Should You Switch) - The Kopi Notes",https://thekopinotes.com/articles/integrated-shield-plans/prushield-rider-2026-pruextra-care/,thekopinotes.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,15,PRU Shield (with A and B plan),https://isomer-user-content.by.gov.sg/3/5def4ad4-bdb0-43f8-ac20-11578b593b78/prushield-a-and-b.pdf,isomer-user-content.by.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,16,INTEGRATED SHIELD PLAN RIDER FRAMEWORK | Ministry of Health,https://www.moh.gov.sg/newsroom/integrated-shield-plan-rider-framework/,www.moh.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,17,GREAT SupremeHealth 和 GREAT TotalCare 2 利益表与保费率,https://www.greateasternlife.com/content/dam/corp-site/great-eastern/sg/gels-ftrp-imc-cm/health-insurance-/great-supremehealth/april-2026/gels-pdt-pd-gsh-gtc-tob-zh.pdf,www.greateasternlife.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,18,GREAT SupremeHealth 全方位医疗保障，守护人生每个阶段,https://www.greateasternlife.com/content/dam/corp-site/great-eastern/sg/gels-ftrp-imc-cm/health-insurance-/great-supremehealth/april-2026/gels-pdt-pd-gsh-zh-brochure.pdf,www.greateasternlife.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,19,GREAT SupremeHealth + GREAT TotalCare Benefit Schedule & Premium Rates,https://uploads-ssl.webflow.com/5e99b5b75101bda182a89f02/643bcc3b2581cf0745399375_A-hA2fO022uRSPsvaOqTOKo6MLkl1xiegIFpifyN3Yw.pdf,uploads-ssl.webflow.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,20,GREAT SupremeHealth Comprehensive healthcare coverage for every life stage,https://www.greateasternlife.com/content/dam/corp-site/great-eastern/sg/gels-ftrp-imc-cm/health-insurance-/great-supremehealth/april-2026/gels-pdt-pd-gsh-eng-brochure.pdf,www.greateasternlife.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,21,GREAT SupremeHealth,https://www.greateasternlife.com/content/dam/corp-site/great-eastern/sg/gels-ftrp-imc-cm/health-insurance-/great-supremehealth/april-2026/gels-pdt-pd-gsh-eng-brochure.pdf?ge_contact_me=true&ge_product=GREAT+SupremeHealth&lang=en%252Fhow-to-apply%252Fpolicies-and-guidance-disabled-applicants,www.greateasternlife.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,22,SUPREME HEALTH STANDARD PLAN,https://www.greateasternlife.com/content/dam/great-eastern/sg/homepage/personal-insurance/find-the-right-plan/protect-yourself-and-your-family/health-protection/supreme-health-standard-plan/supreme-health-standard-plan-brochure.pdf,www.greateasternlife.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,23,About Integrated Shield Plan | Ministry of Health,https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/integrated-shield-plans/about-integrated-shield-plans/,www.moh.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,24,Integrated Shield Plan Singapore: Complete 2026 Guide - The Kopi Notes,https://thekopinotes.com/articles/integrated-shield-plans/integrated-shield-plan-singapore-guide/,thekopinotes.com,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,25,NEW REQUIREMENTS FOR INTEGRATED SHIELD PLAN RIDERS TO STRENGTHEN SUSTAINABILITY OF PRIVATE HEALTH INSURANCE AND ADDRESS RISING HEALTHCARE COSTS | Ministry of Health,https://www.moh.gov.sg/newsroom/new-requirements-for-integrated-shield-plan-riders-to-strengthen-sustainability-of-private-health-insurance-and-address-rising-healthcare-costs/,www.moh.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,26,CPFB | Integrated Shield Plan info page,https://www.cpf.gov.sg/member/healthcare-financing/getting-supplementary-coverage/integrated-shield-plan,www.cpf.gov.sg,no,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,27,Integrated Shield Plans for Private Hospitals,https://isomer-user-content.by.gov.sg/3/bbc1316b-67bd-4ec6-8cbc-e1ca88248ef6/Comparison%20of%20IPs%20(Jan%202025)(Private%20hospital%20IP).pdf,isomer-user-content.by.gov.sg,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,1,"新加坡红眼航班✈️樟宜机场休息攻略。红眼航班落地新加坡，短暂停留或长时间转机？
+✈️樟宜机场附近有超多方便又舒适的酒店/贵宾室🏨
+-
+1️⃣YOTELAIR Singapore Changi Airp",https://www.iesdouyin.com/share/video/7621789395414191369,www.iesdouyin.com,no,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,2,国内机场直连国际酒店大搜罗。想找机场里步行直达的酒店？整理了一波航站楼直连酒店清单，这类酒店比想象中稀缺太多！ 🔍 直连酒店的「高门槛」 不是随便建建就行！想和航站楼直连，得满足两大条件：      ,https://www.iesdouyin.com/share/video/7519057418627337532,www.iesdouyin.com,no,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,3,"新加坡樟宜机场过夜攻略｜皇冠&STAS.新加坡樟宜机场连续12年被评为全球🌍最美机场，名不虚传！
+做为大型国际枢纽机场，配备自是非常齐全；
+同时做为全球治安最好的国家，且是亚洲最干净的国家，可以放心在",https://www.iesdouyin.com/share/video/7368408530711235876,www.iesdouyin.com,no,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,4,Bangkok Airport Hotels · Bangkok Up,https://bangkokup.com/airport-hotels-bangkok,bangkokup.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,5,About Regala Skycity Hotel | Regala Hotels,https://www.regala-hotels.com/en/about,www.regala-hotels.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,6,4 Best Hotels Near Hong Kong Airport (HKG) for 2026 — TopOfHotel,https://topofhotel.com/en/top4-hotels-hongkong-airport/,topofhotel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,7,Crowne Plaza Changi Airport Singapore - World's Best Airport Hotel - Hotel in Changi Airport,https://changiairport.crowneplaza.com/about-us,changiairport.crowneplaza.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,8,Crowne Plaza Changi Airport - Connected to Terminal 3,https://www.singaporeairporthotel.com/crowne-plaza-hotel-changi-airport/,www.singaporeairporthotel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,9,"Crowne Plaza 新加坡樟宜机场皇冠假日酒店 - 新加坡, 新加坡",https://www.ihg.com.cn/crowneplaza/hotels/cn/zh/singapore/sincp/hoteldetail?qshbrc=cp,www.ihg.com.cn,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,10,Crowne Plaza Changi Airport Singapore - World's Best Airport Hotel‎ - Singapore Airport Hotel - Hotels in Changi,https://www.changiairport.crowneplaza.com/,www.changiairport.crowneplaza.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,11,クラウン プラザ チャンギ エアポート by IHGの口コミ2475件と评価 - 宿泊者の声 | Trip.com,https://jp.trip.com/hotels/singapore-hotel-detail-1438301/crowne-plaza-changi-airport/review.html,jp.trip.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,12,Changi Airport Transit Hotels - Singapore Airport Stays,https://www.changiairport.com/en/at-changi/facilities-and-services-directory/transit-hotels.html,www.changiairport.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,13,About Us | Regal Hotels,https://www.regalhotel.com/en/regal-airport-hotel/About?fid=9899,www.regalhotel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,14,香港富豪机场酒店 - 2026 步行2分钟直达1号客运大楼 | Trip.com,https://hk.trip.com/hotels/hong-kong-hotel-detail-436519/regal-airport-hotel/,hk.trip.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,15,香港国际空港周辺おすすめホテル3选|立地・设备・アクセスで彻底比较 | Klookブログ,https://www.klook.com/ja/blog/best-hotels-near-hong-kong-airport/,www.klook.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,16,"Regal Airport Hotel, Hong Kong, Hong Kong - www.trivago.com.ph",https://www.trivago.com.ph/en-PH/oar/regal-airport-hotel-hong-kong?search=100-99422%3B101-53,www.trivago.com.ph,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,17,航站楼间移动 | 交通路线 | 羽田机场航站楼,https://tokyo-haneda.com/zh-CHS/access/travel_between_terminals/index.html,tokyo-haneda.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,18,Haneda Airport Airport Access | Airport Access | Plan | Travel Japan - Japan National Tourism Organization (Official Site),https://www.japan.travel/en/plan/airport-access/haneda-airport/,www.japan.travel,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,19,羽田空港で前泊!直结から格安まで失败なしのおすすめホテルを绍介,https://jp.trip.com/guide/stay/haneda-airport-pre-flight-hotel.html,jp.trip.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,20,Haneda Airport - Japan Airlines,https://zhcn.jal.japantravel.com/places/tokyo/haneda-airport/80,zhcn.jal.japantravel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,21,Where to Sleep at Haneda or Narita Airport After Midnight: Late Arrivals and Early Flights · Glos Travel,https://glostravel.com/en/article/where-to-stay-narita-haneda-airport-2026,glostravel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,22,Narita vs Haneda Airport Hotels: 37 Min vs 60+ to Shinjuku,https://www.nipponstays.com/narita-vs-haneda-airport-hotel/,www.nipponstays.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,23,Frequently Asked Questions,https://www.airport.kr/ap_en/1542/subview.do,www.airport.kr,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,24,Incheon Airport Transit Hotel,https://www.walkerhill.com/transithotel/m/cn/Index.jsp,www.walkerhill.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,25,"Incheon Airport Transit Hotel Terminal 1, Incheon - Website",https://incheontransithotelterminal1.southkrhotel.com/ms/,incheontransithotelterminal1.southkrhotel.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,26,"Grand Hyatt Incheon, Korea REVIEW - MASTER THREAD - Page 27 - FlyerTalk Forums",https://www.flyertalk.com/forum/hyatt-world-hyatt/135180-grand-hyatt-incheon-korea-review-master-thread-27.html,www.flyertalk.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,27,仁川空港の乗り継ぎ・早朝便はどこに泊まる?宿の3択 | ソウルイン(SEOULIN),https://jandkfoods.com/incheon-airport-hotel-transit/,jandkfoods.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,28,ICN - Incheon International Airport | AirportsNow,https://airportsnow.com/airport/icn,airportsnow.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,29,"Crowne Plaza Changi Airport - Singapore, Singapore",https://www.crowneplaza.com/hotels/us/en/singapore/sincp/hoteldetail?dp=true,www.crowneplaza.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,30,Home - Sama Sama Hotels,https://www.samasamahotels.com/,www.samasamahotels.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,31,Where to stay near NAIA: A hotel for every terminal - Klook Travel Blog,https://www.klook.com/en-PH/blog/hotels-naia-airport-philippines/,www.klook.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,32,"10 Best Sepang Hotels, Malaysia (from $19) | Trip.com",https://us.trip.com/hotels/sepang-hotels-list-35949/,us.trip.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,33,HANEDA GLOBAL WINGS | Enjoy Haneda Airport Haneda Airport | Haneda Airport Passenger Terminal,https://tokyo-haneda.com/en/enjoy/haneda_global_wings/index.html,tokyo-haneda.com,no,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,34,#深圳机场酒店 #深圳机场 #深圳机场凯悦酒店 #深圳机场酒店 #深圳酒店,https://www.iesdouyin.com/share/video/7580406761153923579,www.iesdouyin.com,yes,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,35,"实景英语之机场指示牌 在国外机场看到这样子的牌子，知道该怎么走吗？
+#澳洲生活 #真实生活分享计划 #青年创作者成长计划 #生活英语 #万粉扶持计划",https://www.iesdouyin.com/share/video/7628829503813689466,www.iesdouyin.com,yes,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,36,广州白云机场酒店推荐·含接送机 真实测评·广州白云机场T2航站楼·澳斯特精选酒店·2天1晚才两百多#广州白云机场酒店 #机场酒店#酒店推荐官#广州酒店 #内容过于真实,https://www.iesdouyin.com/share/video/7717961018332537320,www.iesdouyin.com,yes,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,37,广州白云机场“穷人”生活攻略来啦~可以免费过夜和洗澡 #白云机场 #巴士管家 #机场攻略 #出行,https://www.iesdouyin.com/share/video/7719842411203169587,www.iesdouyin.com,yes,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,38,"红眼航班落地曼谷🇹🇭夜宵➕过夜码住这些！
+凌晨落地曼谷不用慌！整理了廊曼（DMK）和素万那普（BKK）两大机场的夜宵+过夜终极攻略，省钱舒服两不误～
+✈️ 廊曼机场（DMK）｜性价比之王首选
+🍜 夜宵补给站
+Magic Food Park美食街：T2航站楼2楼的员工食堂平替，100泰铢内就能搞定一餐！711便利店：航站楼内随处可见
+💤 过夜栖息地
+免费休息区：T2出发层有超多无扶手长椅；Sleeping Box睡眠舱：T2 4楼的独立舱位，带淋浴、空调和WiFi；犯困的猫头鹰青旅
+✈️ 素万那普机场（BKK）｜设施更完善
+🍜 夜宵补给站：B层24小时美食广场：地下一层的员工食堂，人均50-200泰铢；24小时便利店：3号门附近的711、2号门的罗森，零食饮料齐全，还能加热食物。
+💤 过夜栖息地
+免费休息区：行李转盘11-12号附近有可移动长椅；航站楼内的Boxtel胶囊酒店
+第二天平安到达酒店后或者平常逛累了都可以📱enjoy instantly预约泰式spa，按摩师准时到指定位置，按完缓解疲劳超舒服，旅行必备神器！预约输入7288还有U惠哦！
+#泰国 #曼谷 #曼谷旅游 #曼谷攻略 #素万那普机场",https://www.iesdouyin.com/share/video/7555518865908878592,www.iesdouyin.com,yes,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,39,躺在大床看飞机起降 这家机场酒店太会了#鸿蒙二合一#一切全搞定#华为MatePadEdge#鸿蒙越用越香#飞行,https://www.iesdouyin.com/share/video/7579121909674085647,www.iesdouyin.com,yes,yes
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,1,Key Considerations for Business Account Opening,https://www.dbs.com.sg/sme/businessclass/articles/finance-and-operations/opening-a-business-bank-account-read-this-first,www.dbs.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,2,Flexibiz Account,https://www.maybank2u.com.sg/en/business/global-banking/accounts/current/flexibiz.page,www.maybank2u.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,3,CIMB Bank Accounts for SMEs: SME Account vs BusinessGo,https://www.cimb.com.sg/en/business/cimb-insights/scale-up/is-cimb-businessgo-the-best-business-bank-account-for-your-company.html,www.cimb.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,4,8 Best Free Business Bank Accounts in Singapore (2026),https://www.airwallex.com/en-sg/blog/best-free-business-account,www.airwallex.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,5,Best SME business bank accounts in Singapore | OCBC Business Banking Singapore,https://www.ocbc.com/business-banking/articles/best-smes-accounts,www.ocbc.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,6,Best company bank accounts in Singapore | WorldFirst SG,https://www.worldfirst.com/sg/blog/international-transactions/best-company-bank-accounts-in-singapore/,www.worldfirst.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,7,Pricing Guide Deposit Accounts & Services for Small Medium Enterprise (SME),https://www.dbs.com.sg/documents/276102/282855/pricing-guide.pdf,www.dbs.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,8,Business Banking Pricing Guide | OCBC Business Banking SG,https://www.ocbc.com/business-banking/help-and-support/accounts-and-services/business-pricing-guide,www.ocbc.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,9,Open an Account | Maybank Singapore,https://www.maybank2u.com.sg/en/business/local-enterprise/sme/manage-day-to-day/deposits/open-account.page?trk=test,www.maybank2u.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,10,"6 traditional banks in Singapore: Fees, pros and cons | WorldFirst SG",https://www.worldfirst.com/sg/blog/latest-happenings/best-sme-bank-accounts-singapore/,www.worldfirst.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,11,Best sole proprietorship business accounts in Singapore - Wise,https://wise.com/sg/blog/sole-proprietorship-bank-account-singapore,wise.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,12,"DBS Live more, Bank less Pricing Guide Deposit Accounts & Services for Small Medium Enterprise (SME)",https://www.dbs.com.sg/sme/pdf/foreign-owned-company/Account-Opening-Information-for-Foreign-Companies.pdf,www.dbs.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,13,Guide to opening a startup business bank account in Singapore | OCBC SG,https://www.ocbc.com/business-banking/articles/open-startup-business-account-guide,www.ocbc.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,14,4 Virtual Bank Accounts in Singapore (2026) + Fintechs | Airwallex SG,https://www.airwallex.com/sg/blog/virtual-bank-account-singapore-guide,www.airwallex.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,15,7 best business bank accounts in Singapore | Aspire Singapore,https://aspireapp.com/en-sg/blog/comparing-the-best-business-bank-accounts-in-singapore,aspireapp.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,16,Best digital business bank accounts in Singapore | WorldFirst SG,https://www.worldfirst.com/sg/blog/international-transactions/digital-business-account-singapore/,www.worldfirst.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,17,Business Banking for SMEs in Singapore | GXS Bank,https://www.business.gxs.com.sg/,www.business.gxs.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,18,HSBC Commercial Bank Tariffs 2025 (Updated 1 July 2025),https://www.business.hsbc.com.sg/-/media/media/singapore/pdfs/commercial-bank-tariff.pdf,www.business.hsbc.com.sg,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,19,8 Best Free Business Bank Accounts in Singapore (2026),https://www.airwallex.com/sg/blog/best-free-business-account,www.airwallex.com,no,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,20,"Best SME bank accounts in Singapore: Fees, pros and cons | WorldFirst SG",https://www.worldfirst.com/sg/blog/business-banking-insights/best-sme-bank-accounts-singapore/,www.worldfirst.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,1,"Cajeros automáticos (ATM) de autoservicio: Accesibilidad, límites y características",https://www.bankofamerica.com/deposits/self-service-atms/es/,www.bankofamerica.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,2,Rates for Individuals - NBU,https://nbu.uz/en/for-individuals-tariffs?PAGEN_2=43&PAGEN_6=17&page=42,nbu.uz,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,3,Using ATMs abroad: How to avoid unfair exchange rates and hidden fees - Wise,https://wise.com/gb/blog/atms-abroad-avoid-bad-exchange-rate,wise.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,4,Pemberitahuan Nasabah Fitur Access Fee,https://www.bankmandiri.co.id/en/pemberitahuan-nasabah-fitur-access-fee,www.bankmandiri.co.id,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,5,Application of Regulation (EC) 924/2009 of the European Parliament and the Council on Cross-Border Payments in the Community to ATM Withdrawals,https://finance.ec.europa.eu/document/download/a7f8543c-2e54-480f-aeb9-b92a3fbcb9b7_en?filename=note-application-cross-border-atm_en.pdf,finance.ec.europa.eu,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,6,马来西亚_银联卡在全球_银联国际,https://www.unionpayintl.com/cardholderServ/globalCard/cn/global_3/10060371?type=3,www.unionpayintl.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,7,The World Bank文章,https://documents1.worldbank.org/curated/en/185191578649355563/txt/Brazil-Interoperability-of-ATMs.txt,documents1.worldbank.org,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,8,OCBC ATM and Debit Cards - Fees & charges | Payments & Transactions | Help & Support,https://www.ocbc.com/personal-banking/help-and-support/payments-and-transactions/fees-and-charges,www.ocbc.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,9,ECC-Spain informs about the fees that can be charged for withdrawing cash abroad | Centro Europeo del Consumidor en España - Ministerio de Consumo,https://portal-cec.consumo.gob.es/en/comunicacion/noticias/2024/ecc-spain-informs-about-fees-can-be-charged-withdrawing-cash-abroad,portal-cec.consumo.gob.es,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,10,Global UnionPay Card,https://www.unionpayintl.com/cardholderServ/globalCard/ae/global_3/10050302?type=1,www.unionpayintl.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,11,Overseas Withdrawal Charges | DBS Singapore,https://www.dbs.com/personal/support/bank-atm-debit-card-charges-overseas-withdrawal.html,www.dbs.com,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,12,上海商業銀行有限公司文章,https://www.shacombank.com.hk/eng/personal/other/atm/guide/images/atm_user_guide.pdf,www.shacombank.com.hk,no,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,13,"ATMs in Sydney: Zero-Fee Big Four, Westpac BoA Alliance & Cuscal Traps",https://travelcurrencyguide.com/guides/atm/sydney/,travelcurrencyguide.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,1,"OCBC Credit Cards Singapore | Cashback, Rewards, Miles & More",https://www.ocbc.com/personal-banking/cards/credit-card,www.ocbc.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,2,Top Dining Credit Cards Singapore 2026 – Compare Cashback & Perks,https://www.moneysmart.sg/credit-cards?category_slug=dining&provider_slugs%5B%5D=uob&sort_by=recommended,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,3,Best Credit Card in Singapore for Young Adults (2026 Guide) - The Kopi Notes,https://thekopinotes.com/articles/digital-banks/best-credit-card-young-adults-singapore/,thekopinotes.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,4,No Annual Fee Credit Cards Singapore | S$400 Cash Reward,https://www.moneysmart.sg/credit-cards/no-annual-fee?_sp=57fa1bd4-d504-4cb0-b444-373e60b6750a&sort_by=recommended,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,5,DBS Credit Card Annual Fee | POSB Singapore,https://www.posb.com.sg/personal/support/card-charges-and-fees-annual-fee.html,www.posb.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,6,"DBS Bank Cards - Credit Cards, Debit Cards and More! | DBS Singapore",https://www.dbs.com.sg/personal/cards/cards-comparator.page,www.dbs.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,7,CIMB Visa Signature | Up to 10% Highest Cashback Credit Card,https://www.cimb.com.sg/en/personal/banking-with-us/cards/credit-cards/cimb-visa-signature.html,www.cimb.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,8,Best Credit Cards in Singapore | Up to S$420 Cash,https://www.moneysmart.sg/credit-cards?category_slug=best-credit-cards&provider_slugs%5B%5D=-1&sort_by=recommended,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,9,CIMB AWSM Card | Unlimited Cashback Credit Cards | CIMB SG,https://www.cimb.com.sg/en/personal/banking-with-us/cards/credit-cards/cimb-awsm-card.html,www.cimb.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,10,Cards | Help & Support | OCBC Singapore,https://www.ocbc.com/personal-banking/help-and-support/cards/general#cc-check-card-balance-and-available-credit,www.ocbc.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,11,No Annual Fee Credit Cards Singapore | S$400 Cash Reward,https://www.moneysmart.sg/credit-cards/no-annual-fee?_sp=57fa1bd4-d504-4cb0-b444-373e60b6750a&category_slug=no-annual-fee&provider_slugs%5B%5D=-1&sort_by=recommended,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,12,SG Credit Card Annual Fee Waiver 2026: Callscript Guide | ShopBack Blog,https://www.shopback.sg/blog/finance/sg-annual-fee-waiver-2026-dbs-uob-citi-hsbc-scb-negotiation-guide,www.shopback.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,13,"OCBC Credit Cards Singapore | Cashback, Rewards, Miles & More",https://www.ocbc.com/personal-banking/cards/credit-card?wdo_cid=72e0d5a9-7c74-4992-9792-29654358ece3,www.ocbc.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,14,Credit Card Annual Fee Waivers Singapore 2026,https://banksinsg.com/blog/annual-fee-waivers-what-works-with-each-bank/,banksinsg.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,15,HSBC Revolution Credit Card | Rewards Credit Card - HSBC SG,https://www.hsbc.com.sg/credit-cards/products/revolution/?promo=AFF1200165,www.hsbc.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,16,Frequently Asked Questions | Credit Cards - HSBC SG,https://www.hsbc.com.sg/credit-cards/faq/,www.hsbc.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,17,"Best No Annual Fee Credit Cards Singapore (2026): MariBank, Trust Bank, HSBC & More - The Kopi Notes",https://thekopinotes.com/articles/digital-banks/no-annual-fee-credit-card-singapore/,thekopinotes.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,18,Flash Sales Promotion | Credit Cards Partner - HSBC SG,https://www.hsbc.com.sg/credit-cards/partners/flash-sales/,www.hsbc.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,19,Trust Freedom Credit Card - Zero FX Fee & 1.3 miles per dollar,https://trustbank.sg/freedom-credit-card/miles/,trustbank.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,20,Cashback Credit Card by Trust: Up to 21% Savings,https://www.moneysmart.sg/credit-cards/cashback-credit-card-by-trust?affiliate_category=credit-cards&category_slug=best-credit-cards&channel=credit-cards&product_slug=dbs-vantage-visa-infinite-card&provider_slugs%5B%5D=-1&sort_by=recommended&widget_type=inline-widget,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,21,Trust Bank Singapore Review 2026: Is It Worth Signing Up? - The Kopi Notes,https://thekopinotes.com/articles/digital-banks/trust-bank-singapore-review-2026-2/,thekopinotes.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,22,Best Trust Bank Credit Cards in Singapore 2026 - SingSaver,https://www.singsaver.com.sg/credit-card/trust,www.singsaver.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,23,"Trust card review [2027]: Features, fees and more | WorldFirst SG",https://www.worldfirst.com/sg/blog/business-banking-insights/trust-card-review/,www.worldfirst.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,24,Legal - Terms and Conditions | Trust Bank Singapore,https://trustbank.sg/legal/key-facts-sheet-credit-card/,trustbank.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,25,"Best UOB Credit Card 2026 – Cashback, Rewards & Application Guide",https://www.moneysmart.sg/credit-cards/uob?affiliate_id=33,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,26,"Credit Card Annual Fee Waiver Singapore 2026: Amex, DBS, OCBC",https://divedeals.sg/blog/credit-card-annual-fee-waiver-singapore,divedeals.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,27,欢迎光临中国工商银行新加坡网站,http://singapore.icbc.com.cn/cn/column/1438058474352558220.html,singapore.icbc.com.cn,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,28,CIMB Visa Infinite | Best Travel Credit Card for Oversea Spending,https://www.cimb.com.sg/en/personal/banking-with-us/cards/credit-cards/cimb-visa-infinite.html,www.cimb.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,29,No Annual Fee Credit Cards Singapore | S$400 Cash Reward,https://www.moneysmart.sg/credit-cards/no-annual-fee?gad_source=1&gbraid=0AAAAADwe3OWCAyEEJKcSCWJPeiVZQNLYY,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,30,Journey Credit Card and Bonus$aver Account — Standard Chartered Singapore,https://www.sc.com/sg/credit-cards/journey-credit-card/,www.sc.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,31,Standard Chartered Journey Credit Card Review 2026,https://sgfi.app/miles/cards/sc-journey,sgfi.app,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,32,Standard Chartered Journey Credit Card (Annual Fee Waiver) + Bonu$aver Account Bundle - SingSaver,https://www.singsaver.com.sg/credit-card/products/journey-waiver-bonusaver-bundle,www.singsaver.com.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,33,No Annual Fee Credit Cards Singapore | S$400 Cash Reward,https://www.moneysmart.sg/credit-cards?category_slug=no-annual-fee&provider_slugs%5B%5D=-1&sort_by=recommended,www.moneysmart.sg,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,34,April 2025 to September 2026 – Standard Chartered Journey Credit Card 30K Miles Promotion Terms and Conditions,https://www.sc.com/sg/terms-and-conditions/journey-cc-miles-promo-tc/,www.sc.com,no,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,35,Part 1 - Standard Chartered Journey Credit Card (“SCJ”) Terms & Conditions,https://av.sc.com/sg/content/docs/sg-journey-credit-card-terms-and-conditions.pdf?referId=FCA4F,av.sc.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,1,携带宠物│ASIANA AIRLINES,https://m.flyasiana.com/C/TW/ZH/contents/traveling-with-pets,m.flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,2,FurPAL,https://www.philippineairlines.com/sg/en/inflight-experience/furpal.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,3,厦航推出宠物进客舱服务 首期覆盖超270条航线_央广网,http://xm.cnr.cn/wlhz/20260423/t20260423_527596232.shtml,xm.cnr.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,4,携宠同飞不再难!厦航“爱萌飞 PawPaw Go”上线-中国民航网,http://www.caacnews.com.cn/2/6/202604/t20260422_1394583.html,www.caacnews.com.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,5,ペットをお连れのお客样│ASIANA AIRLINES,https://m.flyasiana.com/C/JP/JA/contents/traveling-with-pets,m.flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,6,Reisen mit Haustieren│ASIANA AIRLINES,https://m.flyasiana.com/C/DE/DE/contents/traveling-with-pets,m.flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,7,반려동물 동반│아시아나항공,https://flyasiana.com/C/KR/KO/contents/traveling-with-pets,flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,8,Путешествие с домашними животными│ASIANA AIRLINES,https://m.flyasiana.com/C/KZ/RU/contents/traveling-with-pets,m.flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,9,Viajar con mascotas│ASIANA AIRLINES,https://m.flyasiana.com/C/ES/ES/contents/traveling-with-pets,m.flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,10,Pet Travel Malaysia: Airline Rules and Permits | Trip.com,https://my.trip.com/guide/info/flying-with-pets-malaysia.html,my.trip.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,11,Traveling with Pets│ASIANA AIRLINES,https://flyasiana.com/C/US/EN/contents/traveling-with-pets,flyasiana.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,12,与宠物同行,https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets?hl=zh-hk,www.koreanair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,13,Psychiatric Service Dog/Emotional Support Dog Application,https://www.ana.co.jp/share/assist/pdf/supportdog_applicationsheet.pdf,www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,14,반려동물과 여행 | 싱가포르항공,https://www.singaporeair.com/ko_KR/kr/travel-info/special-assistance/travelling-with-pets/,www.singaporeair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,15,CONDITIONS OF CARRIAGE INTERNATIONAL PASSENGERS AND BAGGAGE,https://www.jal.co.jp/cnl/zhcn/carriage/pdf/carriage01_2022.pdf,www.jal.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,16,携带宠物旅行 | 大韩航空,https://www.koreanair.com.cn/contents/plan-your-travel/special-assistance/travel-with-pets/guide,www.koreanair.com.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,17,Jet-setting pets: Cathay Pacific’s pet policy | Cathay US,https://www.cathaypacific.com/cx/en_US/inspiration/cathay-stories/jet-setting-pets-policy.html,www.cathaypacific.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,18,"海航宠物进客舱春运特辑，集中答疑🧐 搜集整理了一下最近被问得最多的问题，集中输出一期春运特辑·答疑篇。春节回家，秋水君祝大家一路平安哦。关于一些具体的实操细节，可翻阅“柯基坐灰机”系列的往期视频。
+如果还有什么其他问题，欢迎在评论区留言讨论，主包看到了都会尽力解答。
+#柯基 #带着狗狗去旅行 #宠物进客舱 #海航宠物进客舱 #春运",https://www.iesdouyin.com/share/video/7600768311681277157,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,19,"人！🐶我坐飞机了！
+小狗进客舱全流程vlog🐾
+#宠物进客舱 #带宠物旅行 
+#西班牙旅行 #带狗坐飞机",https://www.iesdouyin.com/share/video/7633431934253834853,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,20,海南航空：宠物不仅能进客舱，而且拥有自己的专属位置啦！ #宠物进客舱 #宠物坐飞机 #宠物空运 #宠物上飞机 #宠物托运,https://www.iesdouyin.com/share/video/7493850081313967375,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,21,"🇰🇷🇨🇳宠物进客舱往返全攻略✅看这一篇‼️ 
+带宝贝经历了从🇰🇷-🇨🇳-🇰🇷
+期间也吃了不少亏💢
+想带宝贝们韩中之间坐飞机进客舱的姐妹们
+看我这一篇足够⚠️
+把所有需要材料 怎么办理 费用多少 注意事项
+全部讲清楚✅✅✅
+一定提前两个月就开始行动哈❗️
+点赞收藏 你一定会用到❤️
+#宠物进客舱 #宠物进客舱流程 #宠物回国 #宠物回国攻略 #宠物出国",https://www.iesdouyin.com/share/video/7602231251823881571,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,22,"你家宠物，可以搭飞机了！🐶🐱✨ 
+由 The Asian Pawrent 创立的 Singapaw Air 🐾  
+#Runnerkita #apabolehbantukitamestibantu #宠物 #宠物航班 #飞机",https://www.iesdouyin.com/share/video/7611392367623719138,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,23,贴贴VLOG——国内猫咪进客舱体验+1（猫猫机长上海飞昆明） #宠物进客舱  #这也能开播   #猫咪  #宠物 #青年创作者成长计划,https://www.iesdouyin.com/share/video/7658460659499257126,www.iesdouyin.com,yes,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,24,Traveling with Pets | Special Assistance | Travel Information | ANA,https://www.ana.co.jp/en/ph/travel-information/pet-policy/,www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,25,携带宠物的旅客 | 需要帮助的乘客 | 旅行准备 | ANA,https://cad.www.ana.co.jp/zh/cn/travel-information/pet-policy/,cad.www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,26,For passengers traveling with pets (International Flights)|ANA,https://www.ana.co.jp/en/jp/guide/reservation/support/international/pets/,www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,27,Viajando con mascotas | Asistencia especial | Información del viaje | ANA,https://www.ana.co.jp/es/mx/travel-information/pet-policy/,www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,28,ANAでペットは飞行机に乗れる?料金・预け方・利用ルールをわかりやすく解说,https://jp.trip.com/guide/info/ana-pet-travel.html,jp.trip.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,29,Passengers Traveling with Pets (Japan Domestic Flights)|ANA,https://www.ana.co.jp/en/jp/guide/reservation/support/domestic/pets/,www.ana.co.jp,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,30,Flying with pets,https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en,www.koreanair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,31,Korean Air | нормы багажа | ручной клади | провоз животных,https://korean-air.com.ru/bagazh/,korean-air.com.ru,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,32,Korean Air Baggage Allowance 2026: Fees & Limits | Trip.com,https://www.trip.com/ask/questions/korean-air-baggage-allowance.html,www.trip.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,33,Korean Air Pet Travel | Paws On Board,https://www.pawsonboard.com/airlines/korean-air,www.pawsonboard.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,34,Pet travel award,https://www.koreanair.com/contents/skypass/use-miles/additional-service/pet?hl=en,www.koreanair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,35,海南航空控股股份有限公司国际客舱宠物运输（猫、狗）协议书,https://pcm.hnair.com/go/image/INPT/Agreement%20for%20Shipping%20a%20Pet1121.pdf,pcm.hnair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,36,Hainan Airlines文章,https://www.hainanairlines.com/go/DOCS/pet.pdf,www.hainanairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,37,PET TRANSPORTATION AGREEMENT OF HAINAN AIRLINES,https://www.hainanairlines.com/go/image/TWAM/PET%20TRANSPORTATION_EN20260113.pdf,www.hainanairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,38,携带小动物出行旅客,https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?LANGUAGE=TW&COUNTRY_SITE=AT&SITE=CBHZCBHZ&PAGE=TWAM,www.hainanairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,39,Remarque sur le service du transport des animaux domestiques de HAINAN AIRLINES,https://www.hainanairlines.com/go/DOCS/pets%20fr.pdf,www.hainanairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,40,General Conditions of International Passenger and Baggage Transportation,https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?LANGUAGE=JP&COUNTRY_SITE=RS&SITE=CBHZCBHZ&PAGE=GCIC,www.hainanairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,41,FurPAL,https://www.philippineairlines.com/kr/en/inflight-experience/furpal.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,42,Philippine airlines general conditions of carriage full version,https://www.philippineairlines.com/us/en/about-us/legal-notices/general-conditions-of-carriage/pal-passenger-and-gcoc-full-version.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,43,FurPAL,https://www.philippineairlines.com/us/en/inflight-experience/furpal.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,44,菲律宾航空运输总条件,https://www.philippineairlines.com/cn/zh_cn/about-us/legal-notices/general-conditions-of-carriage/pal-passenger-and-gcoc.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,45,FurPAL,https://www.philippineairlines.com/jp/ja/inflight-experience/furpal.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,46,Travelling with Pets,https://www.philippineairlines.com/au/en/before-you-fly/baggage-information/special-baggage/pets.html,www.philippineairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,47,Vietnam Airlines | Vận chuyển thú cưng,https://www.vietnamairlines.com/es/vi/travel-information/special-services/traveling-with-pet,www.vietnamairlines.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,48,Terms and Conditions of Carriage for QZ Flights | AirAsia MOVE,https://www.airasia.com/aa/about-us/en/gb/terms-and-conditions-qz.html,www.airasia.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,49,亚航D7航班航运条款与条件| 亚洲航空,https://www.airasia.cn/aa/about-us/zh/cn/terms-and-conditions-d7.html,www.airasia.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,50,Terms and Conditions of Carriage for AK Flights | AirAsia MOVE,https://www.airasia.com/aa/about-us/en/gb/terms-and-conditions-ak.html,www.airasia.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,51,Terms and Conditions of Carriage for XJ Flights | AirAsia MOVE,https://www.airasia.com/aa/about-us/en/gb/terms-and-conditions-xj.html,www.airasia.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,52,厦门航空有限公司客舱宠物运输规则,https://www.xiamenair.com/brandnew_CN/raw-content-page/98427.html,www.xiamenair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,53,特殊旅客服务,https://www.xiamenair.cn/brandnew_CN/passenger-service/special-transport.html,www.xiamenair.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,54,Xiamen Airlines,https://www.xiamenair.com/fr-eu/article-detail?articleLink=/cms-i18n-ow/cms-fr-eu/channels/11863.json,www.xiamenair.com,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,55,特殊旅客服务指南,https://rescms.xiamenair.cn/brandnew_CN/passenger-service/special-transport.html,rescms.xiamenair.cn,no,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,56,Xiamen Airlines,https://www.xiamenair.com/en-us/article-detail?articleLink=/cms-i18n-ow/cms-en-us/channels/10648.json,www.xiamenair.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,1,SilverKris Lounges Around the World | Singapore Airlines,https://www.singaporeair.com/en_UK/hk/flying-withus/before-the-flight/lounges/silverkris/,www.singaporeair.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,2,美国博主对比中美机场，直言香港机场这配置简直太惊艳，200美元商务舱居然能享受这么多服务！  #美国人在中国 #这就是中国 #中国印象 #香港机场 #英语听力,https://www.iesdouyin.com/share/video/7579885716039282402,www.iesdouyin.com,no,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,3,【香港机场开了个新VIP休息室】香港机场建设并运营的一个新VIP休息室已经悄然开始运营。 新休息室与香港政府贵宾休息室比邻而居，为出发和到达旅客提供具私密性的一站式服务，包括值机、安检、出入境、海关等,https://www.iesdouyin.com/share/video/7263292788739951933,www.iesdouyin.com,no,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,4,"How to Get Hong Kong Airport Lounge: Access, Locations & Reviews | Trip.com",https://www.trip.com/guide/info/hong-kong-airport-lounge.html,www.trip.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,5,GIA香港政府信息站文章,https://gia.info.gov.hk/general/202505/14/P2025051400361_495067_1_1751437205162.pdf,gia.info.gov.hk,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,6,Pay-Per-Use Lounges,https://www.changiairport.com/id/en/at-changi/facilities-and-services-directory/pay-per-use-lounges.html,www.changiairport.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,7,"TERMS AND CONDITIONS FOR ENTRY INTO CHANGI LOUNGE (""T&Cs"")",https://www.changiairport.com/content/dam/cag/footer/changi-lounge-TCs.pdf,www.changiairport.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,8,Changi Lounge | Jewel Changi Airport,https://www.changiairport.com/id/id/at-changi/facilities-and-services-directory/changi-lounge.html,www.changiairport.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,9,"Changi Airport Lounge: Access, Price, Best Lounges & Travel Tips | Trip.com",https://www.trip.com/guide/info/changi-airport-lounge.html,www.trip.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,10,付费贵宾室,https://www.changiairport.com/content/changiairport/sg/zh/airport/at-changi/facilities-and-services-directory/pay-per-use-lounges.html,www.changiairport.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,11,Transit Lounge Terminal 2 & 3 | Harilela Hospitality,https://www.harilelahospitality.com/transit-lounge-terminal-2,www.harilelahospitality.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,12,"Hong Kong Airport Lounges: Locations, Facilities & Access",https://uk.trip.com/guide/info/hong-kong-airport-lounges.html,uk.trip.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,13,【香港机场贵宾室2026】12大贵宾室设施、位置及收费一览(附信用卡免费入lounge攻略) - Klook旅游网志,https://www.klook.com/zh-HK/blog/airport-lounge-hk/,www.klook.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,14,"Hong Kong International Airport (HKG) Ultimate Guide: Transport, Lounges, Layovers & Local Tips - Kowloon Vibes",https://en.kowloonvibes.com/hkg-airport/,en.kowloonvibes.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,15,Hong Kong International Airport (HKG) - Airport Guide,https://airports.guide/HKG,airports.guide,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,16,"VIP lounges, facilities and services at Hong Kong airport (HKG)",https://www.airportsdata.net/airport-HKG-services/,www.airportsdata.net,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,17,Transiting Through Hong Kong During the Middle East Crisis: What Passengers Need to Know - Wego Travel Blog,https://blog.wego.com/transiting-through-hong-kong-during-the-middle-east-crisis/,blog.wego.com,no,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,18,机场人均几十休息充电吃饭洗澡一站式攻略qvq #宝藏经验分享计划 #新加坡旅游 #樟宜机场 #新加坡攻略 #机场候机,https://www.iesdouyin.com/share/video/7711235031275949350,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,19,"🇸🇬 新加坡航空大本营樟宜机场休息室
+#新加坡航空 #silverkris #新航商务舱 #贵宾休息室 #樟宜机场",https://www.iesdouyin.com/share/video/7612656974265781858,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,20,"🇸🇬樟宜机场T3航站楼好去处‼️还不快快码住🫵 🆓的遛娃胜地以及🆓的电影院千万不要错过！
+#新加坡 #樟宜机场 #玩转樟宜机场 #樟宜机场好去处#新加坡生活",https://www.iesdouyin.com/share/video/7671360768562434747,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,21,"香港机场贵宾室对比｜百夫长vsKyra，健身人士看这篇 香港机场 Amex 白金卡双贵宾室早餐对比：想吃热肉咖啡选百夫长，想安静人少就去 Kyra。 
+#香港机场百夫长休息室 #香港机场Kyra贵宾室 #香港机场 #香港机场贵宾室 #香港转机",https://www.iesdouyin.com/share/video/7716504568821009674,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,22,"香港机场环亚35号休息室 香港机场35号登机口的环亚休息室（Plaza Premium Lounge）里有叻沙和炒饭等热食，酒水区配有两台Sapporo三宝乐生啤机，喜欢喝日啤的朋友一定要来这家机场休息室喝上一杯新鲜的三宝乐生啤🍻。
+#酒蒙子的日常 #日本啤酒 #三宝乐啤酒 #香港机场 #真实生活分享计划",https://www.iesdouyin.com/share/video/7675582271688524499,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,23,新加坡樟宜机场 连续18年被评为 “全球最好睡机场” #新加坡 #樟宜机场 #最好睡机场 #机场排行榜,https://www.iesdouyin.com/share/video/7319778936563469604,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,24,"新加坡SATS休息室 新加坡樟宜机场每个航站楼各有一间SATS贵宾休息室，整体环境都很不错，支持淋浴服务，能洗去旅途的疲惫。餐食有自煮叻沙、面饭等热食，啤酒提供的是虎牌（Tiger）。
+#酒蒙子的日常 #新加坡 #樟宜机场 #喝酒 #微醺时刻",https://www.iesdouyin.com/share/video/7641186555612673444,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,25,"🇸🇬新加坡红眼航班过夜攻略‼️近期要来新加坡旅游/回家，可以收藏这份T1免费睡觉💤攻略地儿～
+机场内很多休息地都人性化👍
+作为@机场浪子”，含泪整理，欢迎收藏关注！#新加坡旅游 #新加坡留学 #樟宜机场 #在坡小法师 #一个人出国旅游",https://www.iesdouyin.com/share/video/7661966638698939471,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,26,新加坡航空商务舱休息室 新加坡樟宜机场T3 #新加坡航空 #商务舱休息室 #商务舱 #樟宜机场 #新航商务舱,https://www.iesdouyin.com/share/video/7515058558560472335,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,27,"因为我的Trip🖤com等级升级到了Diamond💎
+所以有2张免费的贵宾室 access权限❤️‍🔥❤️‍🔥❤️‍🔥
+刚好有在香港机场转机4个小时
+所以果断兑换啦～
+.
+阿Ann说句实话：整体体验还是不错的awhhhh🤩😎是下次还会再来的feel～
+性价比扛扛，可以直冲！
+.
+我是那个爱玩的阿Ann，也爱分享攻略的阿Ann💞分享我的旅游✈️美食🍩购物🛍小日记
+.
+.
+#国泰航空 #香港贵宾室 #香港机场贵宾室 #香港机场 #香港机场转机",https://www.iesdouyin.com/share/video/7630316652572769012,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,28,香港机场最强过夜攻略，免费洗澡浴室吃饭的休息室#香港机场#旅行攻略#香港中转,https://www.iesdouyin.com/share/video/7692554453496625147,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,29,"POV:FirstTimeTryinga POV: First Time Trying an Airport Lounge 😳✈️✨
+#AirportLounge #HongKongAirport #TravelTok #POV #hongkonglounge",https://www.iesdouyin.com/share/video/7685617748429254326,www.iesdouyin.com,yes,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,30,国泰 玉衡堂 #国泰航空 更正视频里的头等为公务舱,https://www.iesdouyin.com/share/video/7682011974342945179,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,1,"Singapore to Bali Batik Air Flights, Fare, Status & Time Schedule | MakeMyTrip INTL Flight",https://www.makemytrip.com/international-flights/singapore-denpasar_bali-batik_air-tickets.html,www.makemytrip.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,2,S$ 115 CHEAP FLIGHTS from Singapore to Bali | KAYAK,https://www.kayak.sg/flight-routes/Singapore-Changi-SIN/Bali-IDBA,www.kayak.sg,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,3,C$ 127 CHEAP FLIGHTS from Singapore to Denpasar (SIN - DPS) | KAYAK,https://www.ca.kayak.com/flight-routes/Singapore-Changi-SIN/Denpasar-Bali-Ngurah-Rai-DPS,www.ca.kayak.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,4,Singapore to Bali (SIN-DPS) Cheap Flights from S$ 92 - Compare airlines for best fares & fastest options! | Trip.com,https://sg.trip.com/flights/singapore-to-bali/airfares-sin-dps,sg.trip.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,5,Scoot vs AirAsia vs Jetstar | Which Budget Airline is Best,https://www.travomint.com.sg/blog/scoot-vs-airasia-vs-jetstar-comparison,www.travomint.com.sg,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,6,$135 Cheap Flights from Singapore to Denpasar in 2026/27 | momondo,https://www.momondo.com.au/flights/singapore-city/denpasar-bali,www.momondo.com.au,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,7,Scoot TR288 Flugstatus | Trip.com,https://de.trip.com/flights/status-tr288/,de.trip.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,8,Jetstar GDS guide | Jetstar,https://www.jetstar.com/us/en/travel-agents/gds-guide,www.jetstar.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,9,SINGAPORE to BALI flight from $77 (€67) with Malaysia Airlines (SIN to DPS) - Omio,https://www.omio.com/flights/singapore/bali-13h5l,www.omio.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,10,Seats | AirAsia MOVE,https://www.airasia.com/aa/about-us/en/gb/seats.html,www.airasia.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,11,Jetstar Seat Map: How to Choose Your Seat on Trip.com | Trip.com,https://au.trip.com/guide/info/jetstar-seat-map.html,au.trip.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,12,AirAsia A320 Seat Map & Best Seats (2026),https://seatcompare.ai/insights/airasia-a320-seat-selection-guide-2026,seatcompare.ai,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,13,Air Asia Flights - Tickets and Online Bookings | Webjet AU,https://www.webjet.com.au/airlines/air-asia/,www.webjet.com.au,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,14,Jetstar vs AirAsia: One route-who comes out on top? | Airline Ratings,https://www.airlineratings.com/articles/jetstar-vs-airasia-one-route-who-comes-out-on-top,www.airlineratings.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,15,酷航費用表,https://cdn.flyscoot.com/prod/docs/default-source/fee-chart/scoot_fees_chart_tw.pdf?sfvrsn=9ae35e36_8,cdn.flyscoot.com,no,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,16,每次坐到心仪座位的巧思 当然是提前付费选座啦😉 #亚航 #亚洲航空 #选座技巧 #飞机选座攻略 #一直陪你飞世界,https://www.iesdouyin.com/share/video/7704968873725083112,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,17,661要什么自行车？亚航A330香爆了，简直打工人友好航班 #飞行体验 #旅游攻略 #旅行vlog #起飞🛫 #亚洲航空 周五下班只花一晚快捷酒店的价格就能让你在周六一早开启在吉隆坡的美好周末。廉航之王亚洲航空的当家旗舰宽体A330真的太香了。好坐又好睡，就是不好吃。今天我要搭乘亚航X的航班，从北京大兴飞往吉隆坡。今天内容比较多，系好安全带，我们这就出发。,https://www.iesdouyin.com/share/video/7520919148851989794,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,18,🇲🇾 最近Fly with AirAsia的请注意啦⚠️ #马来西亚,https://www.iesdouyin.com/share/video/7410722243187166479,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,19,你会选择哪一个呢？ #出游 #创作灵感 #马来西亚 #亚航 #airasia,https://www.iesdouyin.com/share/video/7598894663463212361,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,20,亚航AirAsia乘搭攻略🤓全部手提行李不能过7kg‼️ 吉隆坡机场查的很严😂大家好之为之… #vlog旅行记 #亚航 #旅行 #创作者中心 #飞机,https://www.iesdouyin.com/share/video/7543231260186971402,www.iesdouyin.com,yes,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,21,新加坡酷航SCOOT贵阳首航vlog 终于开航啦！！ 新航季贵阳到新加坡这条航线，SCOOT每周一、三、五运营三班，航班号TR144/5。作为新加坡航空旗下的低成本航司，对普通旅客来说票价非常友好。而且酷航的随身行李政策很良心：可以带上一个20寸以内、重量不超过10千克的登机箱，对比很多其他廉航，这个政策宽松不少。这条贵阳直飞新加坡航线开通之后，贵州旅客飞到新加坡后，还可以衔接酷航覆盖整个东南亚、澳洲的航线网络，给我们的国际出行，又多了一个高性价比的新选择！  #新加坡酷航 #民航 #新加坡樟宜机场 #贵阳龙洞堡国际机场 #飞行日记,https://www.iesdouyin.com/share/video/7702126415059160355,www.iesdouyin.com,yes,yes

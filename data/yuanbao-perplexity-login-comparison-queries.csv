@@ -1,0 +1,2 @@
+run_id,prompt_id,engine,login_state,repeat,industry,intent,query_index,query_text,query_language,has_site_operator
+P01-perplexity-in-r1,P01,perplexity,logged_in,1,Tech Software,Buying_Intent,1,[withheld: identical to the benchmark prompt],English,no

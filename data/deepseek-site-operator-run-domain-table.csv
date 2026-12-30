@@ -1,0 +1,163 @@
+snapshot,run_id,prompt_id,industry,intent,repeat,site_target,site_query_in_run,n_citations,cited_host_match,cited_registrable_match,citations_host_match
+2026-12-11,P02-deepseek-r1,P02,Tech Software,Definitional_Educational,1,docs.aws.amazon.com,yes,15,yes,yes,4
+2026-12-11,P02-deepseek-r2,P02,Tech Software,Definitional_Educational,2,docs.aws.amazon.com,no,15,yes,yes,1
+2026-12-11,P02-deepseek-r3,P02,Tech Software,Definitional_Educational,3,docs.aws.amazon.com,no,14,no,no,0
+2026-12-11,P03-deepseek-r1,P03,Tech Software,Mid_Funnel_Comparison,1,cloud.google.com,no,13,yes,yes,2
+2026-12-11,P03-deepseek-r2,P03,Tech Software,Mid_Funnel_Comparison,2,cloud.google.com,no,15,yes,yes,2
+2026-12-11,P03-deepseek-r3,P03,Tech Software,Mid_Funnel_Comparison,3,cloud.google.com,yes,14,yes,yes,4
+2026-12-11,P03-deepseek-r1,P03,Tech Software,Mid_Funnel_Comparison,1,help.tableau.com,no,13,no,yes,0
+2026-12-11,P03-deepseek-r2,P03,Tech Software,Mid_Funnel_Comparison,2,help.tableau.com,no,15,no,yes,0
+2026-12-11,P03-deepseek-r3,P03,Tech Software,Mid_Funnel_Comparison,3,help.tableau.com,yes,14,yes,yes,2
+2026-12-11,P03-deepseek-r1,P03,Tech Software,Mid_Funnel_Comparison,1,learn.microsoft.com,no,13,yes,yes,2
+2026-12-11,P03-deepseek-r2,P03,Tech Software,Mid_Funnel_Comparison,2,learn.microsoft.com,yes,15,yes,yes,6
+2026-12-11,P03-deepseek-r3,P03,Tech Software,Mid_Funnel_Comparison,3,learn.microsoft.com,yes,14,yes,yes,2
+2026-12-11,P05-deepseek-r1,P05,Luxury,Buying_Intent,1,zhihu.com,yes,7,no,no,0
+2026-12-11,P05-deepseek-r2,P05,Luxury,Buying_Intent,2,zhihu.com,yes,15,yes,yes,3
+2026-12-11,P05-deepseek-r3,P05,Luxury,Buying_Intent,3,zhihu.com,no,12,no,no,0
+2026-12-11,P07-deepseek-r1,P07,Luxury,Mid_Funnel_Comparison,1,cartier.com,no,13,yes,yes,6
+2026-12-11,P07-deepseek-r2,P07,Luxury,Mid_Funnel_Comparison,2,cartier.com,yes,13,yes,yes,9
+2026-12-11,P07-deepseek-r3,P07,Luxury,Mid_Funnel_Comparison,3,cartier.com,no,15,yes,yes,6
+2026-12-11,P07-deepseek-r1,P07,Luxury,Mid_Funnel_Comparison,1,zhihu.com,yes,13,yes,yes,1
+2026-12-11,P07-deepseek-r2,P07,Luxury,Mid_Funnel_Comparison,2,zhihu.com,no,13,no,no,0
+2026-12-11,P07-deepseek-r3,P07,Luxury,Mid_Funnel_Comparison,3,zhihu.com,no,15,no,no,0
+2026-12-11,P10-deepseek-r1,P10,Investment Brokerages,Definitional_Educational,1,sec.gov,no,12,yes,yes,3
+2026-12-11,P10-deepseek-r2,P10,Investment Brokerages,Definitional_Educational,2,sec.gov,no,12,yes,yes,1
+2026-12-11,P10-deepseek-r3,P10,Investment Brokerages,Definitional_Educational,3,sec.gov,no,15,yes,yes,2
+2026-12-11,P11-deepseek-r1,P11,Investment Brokerages,Mid_Funnel_Comparison,1,hkex.com.hk,no,10,yes,yes,5
+2026-12-11,P11-deepseek-r2,P11,Investment Brokerages,Mid_Funnel_Comparison,2,hkex.com.hk,no,11,yes,yes,1
+2026-12-11,P11-deepseek-r3,P11,Investment Brokerages,Mid_Funnel_Comparison,3,hkex.com.hk,no,9,yes,yes,3
+2026-12-11,P12-deepseek-r1,P12,Investment Brokerages,Multi_Turn_Complex,1,cdp.com.sg,no,15,no,no,0
+2026-12-11,P12-deepseek-r2,P12,Investment Brokerages,Multi_Turn_Complex,2,cdp.com.sg,no,14,no,no,0
+2026-12-11,P12-deepseek-r3,P12,Investment Brokerages,Multi_Turn_Complex,3,cdp.com.sg,no,14,no,no,0
+2026-12-11,P12-deepseek-r1,P12,Investment Brokerages,Multi_Turn_Complex,1,investors.sgx.com,no,15,no,yes,0
+2026-12-11,P12-deepseek-r2,P12,Investment Brokerages,Multi_Turn_Complex,2,investors.sgx.com,yes,14,no,yes,0
+2026-12-11,P12-deepseek-r3,P12,Investment Brokerages,Multi_Turn_Complex,3,investors.sgx.com,no,14,no,no,0
+2026-12-11,P12-deepseek-r1,P12,Investment Brokerages,Multi_Turn_Complex,1,mas.gov.sg,no,15,no,no,0
+2026-12-11,P12-deepseek-r2,P12,Investment Brokerages,Multi_Turn_Complex,2,mas.gov.sg,no,14,no,no,0
+2026-12-11,P12-deepseek-r3,P12,Investment Brokerages,Multi_Turn_Complex,3,mas.gov.sg,no,14,no,no,0
+2026-12-11,P13-deepseek-r1,P13,Insurance,Buying_Intent,1,zhihu.com,no,13,no,no,0
+2026-12-11,P13-deepseek-r2,P13,Insurance,Buying_Intent,2,zhihu.com,no,11,no,no,0
+2026-12-11,P13-deepseek-r3,P13,Insurance,Buying_Intent,3,zhihu.com,yes,14,yes,yes,2
+2026-12-11,P14-deepseek-r1,P14,Insurance,Definitional_Educational,1,insurance.ca.gov,yes,15,yes,yes,3
+2026-12-11,P14-deepseek-r2,P14,Insurance,Definitional_Educational,2,insurance.ca.gov,no,15,no,no,0
+2026-12-11,P14-deepseek-r3,P14,Insurance,Definitional_Educational,3,insurance.ca.gov,no,12,no,no,0
+2026-12-11,P19-deepseek-r1,P19,Hotels,Mid_Funnel_Comparison,1,zhihu.com,yes,13,yes,yes,3
+2026-12-11,P19-deepseek-r2,P19,Hotels,Mid_Funnel_Comparison,2,zhihu.com,no,12,no,no,0
+2026-12-11,P19-deepseek-r3,P19,Hotels,Mid_Funnel_Comparison,3,zhihu.com,no,11,no,no,0
+2026-12-11,P20-deepseek-r1,P20,Hotels,Multi_Turn_Complex,1,capellahotels.com,no,9,yes,yes,5
+2026-12-11,P20-deepseek-r2,P20,Hotels,Multi_Turn_Complex,2,capellahotels.com,no,8,no,no,0
+2026-12-11,P20-deepseek-r3,P20,Hotels,Multi_Turn_Complex,3,capellahotels.com,yes,13,yes,yes,4
+2026-12-11,P20-deepseek-r1,P20,Hotels,Multi_Turn_Complex,1,raffles.com,no,9,yes,yes,1
+2026-12-11,P20-deepseek-r2,P20,Hotels,Multi_Turn_Complex,2,raffles.com,no,8,no,no,0
+2026-12-11,P20-deepseek-r3,P20,Hotels,Multi_Turn_Complex,3,raffles.com,yes,13,yes,yes,5
+2026-12-11,P20-deepseek-r1,P20,Hotels,Multi_Turn_Complex,1,zhihu.com,yes,9,yes,yes,1
+2026-12-11,P20-deepseek-r2,P20,Hotels,Multi_Turn_Complex,2,zhihu.com,no,8,no,no,0
+2026-12-11,P20-deepseek-r3,P20,Hotels,Multi_Turn_Complex,3,zhihu.com,no,13,no,no,0
+2026-12-11,P21-deepseek-r1,P21,Banking,Buying_Intent,1,abs.org.sg,yes,12,no,no,0
+2026-12-11,P21-deepseek-r2,P21,Banking,Buying_Intent,2,abs.org.sg,yes,13,yes,yes,1
+2026-12-11,P21-deepseek-r3,P21,Banking,Buying_Intent,3,abs.org.sg,yes,13,no,no,0
+2026-12-11,P22-deepseek-r1,P22,Banking,Definitional_Educational,1,federalreserve.gov,no,15,no,no,0
+2026-12-11,P22-deepseek-r2,P22,Banking,Definitional_Educational,2,federalreserve.gov,no,11,no,no,0
+2026-12-11,P22-deepseek-r3,P22,Banking,Definitional_Educational,3,federalreserve.gov,yes,12,yes,yes,5
+2026-12-11,P22-deepseek-r1,P22,Banking,Definitional_Educational,1,gov.cn,no,15,no,no,0
+2026-12-11,P22-deepseek-r2,P22,Banking,Definitional_Educational,2,gov.cn,yes,11,yes,no,3
+2026-12-11,P22-deepseek-r3,P22,Banking,Definitional_Educational,3,gov.cn,no,12,no,no,0
+2026-12-11,P24-deepseek-r1,P24,Banking,Multi_Turn_Complex,1,moneyhero.com.sg,yes,13,no,no,0
+2026-12-11,P24-deepseek-r2,P24,Banking,Multi_Turn_Complex,2,moneyhero.com.sg,yes,15,no,no,0
+2026-12-11,P24-deepseek-r3,P24,Banking,Multi_Turn_Complex,3,moneyhero.com.sg,no,15,no,no,0
+2026-12-11,P24-deepseek-r1,P24,Banking,Multi_Turn_Complex,1,singcards.com.sg,no,13,no,no,0
+2026-12-11,P24-deepseek-r2,P24,Banking,Multi_Turn_Complex,2,singcards.com.sg,yes,15,no,no,0
+2026-12-11,P24-deepseek-r3,P24,Banking,Multi_Turn_Complex,3,singcards.com.sg,no,15,no,no,0
+2026-12-11,P25-deepseek-r1,P25,Airlines,Buying_Intent,1,flypgs.com,no,15,no,no,0
+2026-12-11,P25-deepseek-r2,P25,Airlines,Buying_Intent,2,flypgs.com,yes,14,yes,yes,4
+2026-12-11,P25-deepseek-r3,P25,Airlines,Buying_Intent,3,flypgs.com,no,15,no,no,0
+2026-12-11,P25-deepseek-r1,P25,Airlines,Buying_Intent,1,zhihu.com,no,15,no,no,0
+2026-12-11,P25-deepseek-r2,P25,Airlines,Buying_Intent,2,zhihu.com,no,14,no,no,0
+2026-12-11,P25-deepseek-r3,P25,Airlines,Buying_Intent,3,zhihu.com,no,15,no,no,0
+2026-12-11,P27-deepseek-r1,P27,Airlines,Mid_Funnel_Comparison,1,changiairport.com,yes,15,yes,yes,5
+2026-12-11,P27-deepseek-r2,P27,Airlines,Mid_Funnel_Comparison,2,changiairport.com,yes,15,yes,yes,5
+2026-12-11,P27-deepseek-r3,P27,Airlines,Mid_Funnel_Comparison,3,changiairport.com,no,15,yes,yes,2
+2026-12-11,P27-deepseek-r1,P27,Airlines,Mid_Funnel_Comparison,1,hongkongairport.com,yes,15,yes,yes,5
+2026-12-11,P27-deepseek-r2,P27,Airlines,Mid_Funnel_Comparison,2,hongkongairport.com,yes,15,yes,yes,4
+2026-12-11,P27-deepseek-r3,P27,Airlines,Mid_Funnel_Comparison,3,hongkongairport.com,no,15,no,no,0
+2026-12-14,P02-deepseek-r4,P02,Tech Software,Definitional_Educational,4,docs.aws.amazon.com,no,14,yes,yes,1
+2026-12-14,P02-deepseek-r5,P02,Tech Software,Definitional_Educational,5,docs.aws.amazon.com,no,14,no,no,0
+2026-12-14,P02-deepseek-r6,P02,Tech Software,Definitional_Educational,6,docs.aws.amazon.com,no,14,yes,yes,1
+2026-12-14,P03-deepseek-r4,P03,Tech Software,Mid_Funnel_Comparison,4,cloud.google.com,yes,13,yes,yes,3
+2026-12-14,P03-deepseek-r5,P03,Tech Software,Mid_Funnel_Comparison,5,cloud.google.com,no,15,yes,yes,2
+2026-12-14,P03-deepseek-r6,P03,Tech Software,Mid_Funnel_Comparison,6,cloud.google.com,no,15,yes,yes,3
+2026-12-14,P03-deepseek-r4,P03,Tech Software,Mid_Funnel_Comparison,4,help.tableau.com,yes,13,yes,yes,4
+2026-12-14,P03-deepseek-r5,P03,Tech Software,Mid_Funnel_Comparison,5,help.tableau.com,no,15,no,yes,0
+2026-12-14,P03-deepseek-r6,P03,Tech Software,Mid_Funnel_Comparison,6,help.tableau.com,no,15,no,yes,0
+2026-12-14,P03-deepseek-r4,P03,Tech Software,Mid_Funnel_Comparison,4,learn.microsoft.com,yes,13,yes,yes,1
+2026-12-14,P03-deepseek-r5,P03,Tech Software,Mid_Funnel_Comparison,5,learn.microsoft.com,no,15,yes,yes,3
+2026-12-14,P03-deepseek-r6,P03,Tech Software,Mid_Funnel_Comparison,6,learn.microsoft.com,no,15,yes,yes,3
+2026-12-14,P05-deepseek-r4,P05,Luxury,Buying_Intent,4,zhihu.com,yes,14,yes,yes,3
+2026-12-14,P05-deepseek-r5,P05,Luxury,Buying_Intent,5,zhihu.com,yes,15,yes,yes,4
+2026-12-14,P05-deepseek-r6,P05,Luxury,Buying_Intent,6,zhihu.com,yes,15,yes,yes,4
+2026-12-14,P07-deepseek-r4,P07,Luxury,Mid_Funnel_Comparison,4,cartier.com,yes,15,yes,yes,10
+2026-12-14,P07-deepseek-r5,P07,Luxury,Mid_Funnel_Comparison,5,cartier.com,no,15,yes,yes,5
+2026-12-14,P07-deepseek-r6,P07,Luxury,Mid_Funnel_Comparison,6,cartier.com,yes,15,yes,yes,10
+2026-12-14,P07-deepseek-r4,P07,Luxury,Mid_Funnel_Comparison,4,zhihu.com,no,15,no,no,0
+2026-12-14,P07-deepseek-r5,P07,Luxury,Mid_Funnel_Comparison,5,zhihu.com,yes,15,yes,yes,1
+2026-12-14,P07-deepseek-r6,P07,Luxury,Mid_Funnel_Comparison,6,zhihu.com,no,15,no,no,0
+2026-12-14,P10-deepseek-r4,P10,Investment Brokerages,Definitional_Educational,4,sec.gov,no,12,yes,yes,2
+2026-12-14,P10-deepseek-r5,P10,Investment Brokerages,Definitional_Educational,5,sec.gov,no,12,no,no,0
+2026-12-14,P10-deepseek-r6,P10,Investment Brokerages,Definitional_Educational,6,sec.gov,yes,15,yes,yes,5
+2026-12-14,P11-deepseek-r4,P11,Investment Brokerages,Mid_Funnel_Comparison,4,hkex.com.hk,yes,9,yes,yes,4
+2026-12-14,P11-deepseek-r5,P11,Investment Brokerages,Mid_Funnel_Comparison,5,hkex.com.hk,no,11,no,no,0
+2026-12-14,P11-deepseek-r6,P11,Investment Brokerages,Mid_Funnel_Comparison,6,hkex.com.hk,no,11,no,no,0
+2026-12-14,P12-deepseek-r4,P12,Investment Brokerages,Multi_Turn_Complex,4,cdp.com.sg,no,15,no,no,0
+2026-12-14,P12-deepseek-r5,P12,Investment Brokerages,Multi_Turn_Complex,5,cdp.com.sg,no,15,no,no,0
+2026-12-14,P12-deepseek-r6,P12,Investment Brokerages,Multi_Turn_Complex,6,cdp.com.sg,yes,15,no,no,0
+2026-12-14,P12-deepseek-r4,P12,Investment Brokerages,Multi_Turn_Complex,4,investors.sgx.com,no,15,no,yes,0
+2026-12-14,P12-deepseek-r5,P12,Investment Brokerages,Multi_Turn_Complex,5,investors.sgx.com,no,15,no,yes,0
+2026-12-14,P12-deepseek-r6,P12,Investment Brokerages,Multi_Turn_Complex,6,investors.sgx.com,no,15,no,yes,0
+2026-12-14,P12-deepseek-r4,P12,Investment Brokerages,Multi_Turn_Complex,4,mas.gov.sg,no,15,no,no,0
+2026-12-14,P12-deepseek-r5,P12,Investment Brokerages,Multi_Turn_Complex,5,mas.gov.sg,no,15,no,no,0
+2026-12-14,P12-deepseek-r6,P12,Investment Brokerages,Multi_Turn_Complex,6,mas.gov.sg,yes,15,yes,yes,5
+2026-12-14,P13-deepseek-r4,P13,Insurance,Buying_Intent,4,zhihu.com,no,13,no,no,0
+2026-12-14,P13-deepseek-r5,P13,Insurance,Buying_Intent,5,zhihu.com,no,12,no,no,0
+2026-12-14,P13-deepseek-r6,P13,Insurance,Buying_Intent,6,zhihu.com,no,13,no,no,0
+2026-12-14,P14-deepseek-r4,P14,Insurance,Definitional_Educational,4,insurance.ca.gov,no,9,no,no,0
+2026-12-14,P14-deepseek-r5,P14,Insurance,Definitional_Educational,5,insurance.ca.gov,no,15,no,no,0
+2026-12-14,P14-deepseek-r6,P14,Insurance,Definitional_Educational,6,insurance.ca.gov,no,15,no,no,0
+2026-12-14,P19-deepseek-r4,P19,Hotels,Mid_Funnel_Comparison,4,zhihu.com,no,10,no,no,0
+2026-12-14,P19-deepseek-r5,P19,Hotels,Mid_Funnel_Comparison,5,zhihu.com,no,11,no,no,0
+2026-12-14,P19-deepseek-r6,P19,Hotels,Mid_Funnel_Comparison,6,zhihu.com,no,9,no,no,0
+2026-12-14,P20-deepseek-r4,P20,Hotels,Multi_Turn_Complex,4,capellahotels.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r5,P20,Hotels,Multi_Turn_Complex,5,capellahotels.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r6,P20,Hotels,Multi_Turn_Complex,6,capellahotels.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r4,P20,Hotels,Multi_Turn_Complex,4,raffles.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r5,P20,Hotels,Multi_Turn_Complex,5,raffles.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r6,P20,Hotels,Multi_Turn_Complex,6,raffles.com,yes,10,yes,yes,3
+2026-12-14,P20-deepseek-r4,P20,Hotels,Multi_Turn_Complex,4,zhihu.com,no,10,no,no,0
+2026-12-14,P20-deepseek-r5,P20,Hotels,Multi_Turn_Complex,5,zhihu.com,no,10,no,no,0
+2026-12-14,P20-deepseek-r6,P20,Hotels,Multi_Turn_Complex,6,zhihu.com,no,10,no,no,0
+2026-12-14,P21-deepseek-r4,P21,Banking,Buying_Intent,4,abs.org.sg,yes,14,no,no,0
+2026-12-14,P21-deepseek-r5,P21,Banking,Buying_Intent,5,abs.org.sg,yes,14,yes,yes,1
+2026-12-14,P21-deepseek-r6,P21,Banking,Buying_Intent,6,abs.org.sg,yes,14,no,no,0
+2026-12-14,P22-deepseek-r4,P22,Banking,Definitional_Educational,4,federalreserve.gov,no,13,no,no,0
+2026-12-14,P22-deepseek-r5,P22,Banking,Definitional_Educational,5,federalreserve.gov,no,12,no,no,0
+2026-12-14,P22-deepseek-r6,P22,Banking,Definitional_Educational,6,federalreserve.gov,no,9,no,no,0
+2026-12-14,P22-deepseek-r4,P22,Banking,Definitional_Educational,4,gov.cn,no,13,no,no,0
+2026-12-14,P22-deepseek-r5,P22,Banking,Definitional_Educational,5,gov.cn,no,12,no,no,0
+2026-12-14,P22-deepseek-r6,P22,Banking,Definitional_Educational,6,gov.cn,no,9,no,no,0
+2026-12-14,P24-deepseek-r4,P24,Banking,Multi_Turn_Complex,4,moneyhero.com.sg,no,14,no,no,0
+2026-12-14,P24-deepseek-r5,P24,Banking,Multi_Turn_Complex,5,moneyhero.com.sg,no,14,no,no,0
+2026-12-14,P24-deepseek-r6,P24,Banking,Multi_Turn_Complex,6,moneyhero.com.sg,no,14,no,no,0
+2026-12-14,P24-deepseek-r4,P24,Banking,Multi_Turn_Complex,4,singcards.com.sg,no,14,no,no,0
+2026-12-14,P24-deepseek-r5,P24,Banking,Multi_Turn_Complex,5,singcards.com.sg,no,14,no,no,0
+2026-12-14,P24-deepseek-r6,P24,Banking,Multi_Turn_Complex,6,singcards.com.sg,no,14,no,no,0
+2026-12-14,P25-deepseek-r4,P25,Airlines,Buying_Intent,4,flypgs.com,no,13,no,no,0
+2026-12-14,P25-deepseek-r5,P25,Airlines,Buying_Intent,5,flypgs.com,no,14,no,no,0
+2026-12-14,P25-deepseek-r6,P25,Airlines,Buying_Intent,6,flypgs.com,no,15,no,no,0
+2026-12-14,P25-deepseek-r4,P25,Airlines,Buying_Intent,4,zhihu.com,yes,13,no,no,0
+2026-12-14,P25-deepseek-r5,P25,Airlines,Buying_Intent,5,zhihu.com,no,14,no,no,0
+2026-12-14,P25-deepseek-r6,P25,Airlines,Buying_Intent,6,zhihu.com,yes,15,yes,yes,4
+2026-12-14,P27-deepseek-r4,P27,Airlines,Mid_Funnel_Comparison,4,changiairport.com,no,15,yes,yes,2
+2026-12-14,P27-deepseek-r5,P27,Airlines,Mid_Funnel_Comparison,5,changiairport.com,no,15,yes,yes,2
+2026-12-14,P27-deepseek-r6,P27,Airlines,Mid_Funnel_Comparison,6,changiairport.com,no,14,yes,yes,2
+2026-12-14,P27-deepseek-r4,P27,Airlines,Mid_Funnel_Comparison,4,hongkongairport.com,no,15,yes,yes,1
+2026-12-14,P27-deepseek-r5,P27,Airlines,Mid_Funnel_Comparison,5,hongkongairport.com,no,15,yes,yes,1
+2026-12-14,P27-deepseek-r6,P27,Airlines,Mid_Funnel_Comparison,6,hongkongairport.com,no,14,yes,yes,2

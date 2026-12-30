@@ -1,0 +1,169 @@
+run_id,prompt_id,engine,repeat,industry,intent,sent_at_hkt,searched,query_count,citation_count,social_citation_count,text_fragment_citation_count,doubao_header_keywords,doubao_header_references,text_card_count,video_card_count
+P01-deepseek-r1,P01,deepseek,1,Tech Software,Buying_Intent,2026-12-11 13:36:21 HKT,yes,3,15,0,0,,,,
+P01-deepseek-r2,P01,deepseek,2,Tech Software,Buying_Intent,2026-12-11 13:47:06 HKT,yes,3,14,0,0,,,,
+P01-deepseek-r3,P01,deepseek,3,Tech Software,Buying_Intent,2026-12-11 14:04:08 HKT,yes,3,14,0,0,,,,
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,2026-12-11 13:41:20 HKT,yes,3,17,0,0,3,17,17,0
+P01-doubao-r2,P01,doubao,2,Tech Software,Buying_Intent,2026-12-11 14:06:48 HKT,yes,3,18,0,0,3,18,18,0
+P01-doubao-r3,P01,doubao,3,Tech Software,Buying_Intent,2026-12-11 14:18:39 HKT,yes,3,17,6,0,3,17,11,6
+P02-deepseek-r1,P02,deepseek,1,Tech Software,Definitional_Educational,2026-12-11 13:50:59 HKT,yes,4,15,0,0,,,,
+P02-deepseek-r2,P02,deepseek,2,Tech Software,Definitional_Educational,2026-12-11 15:56:35 HKT,yes,3,15,0,0,,,,
+P02-deepseek-r3,P02,deepseek,3,Tech Software,Definitional_Educational,2026-12-11 18:26:52 HKT,yes,3,14,0,0,,,,
+P02-doubao-r1,P02,doubao,1,Tech Software,Definitional_Educational,2026-12-11 14:09:43 HKT,no,0,0,0,0,,,0,0
+P02-doubao-r2,P02,doubao,2,Tech Software,Definitional_Educational,2026-12-11 16:07:21 HKT,no,0,0,0,0,,,0,0
+P02-doubao-r3,P02,doubao,3,Tech Software,Definitional_Educational,2026-12-11 18:37:13 HKT,no,0,0,0,0,,,0,0
+P03-deepseek-r1,P03,deepseek,1,Tech Software,Mid_Funnel_Comparison,2026-12-11 13:52:42 HKT,yes,4,13,1,0,,,,
+P03-deepseek-r2,P03,deepseek,2,Tech Software,Mid_Funnel_Comparison,2026-12-11 15:58:20 HKT,yes,5,15,1,0,,,,
+P03-deepseek-r3,P03,deepseek,3,Tech Software,Mid_Funnel_Comparison,2026-12-11 18:28:42 HKT,yes,7,14,1,0,,,,
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,"2026-12-11 14:11 HKT (message footer ""今天 14:11""). Not taken from a live HAR.",yes,4,17,0,0,4,23,17,0
+P03-doubao-r2,P03,doubao,2,Tech Software,Mid_Funnel_Comparison,2026-12-11 16:08:46 HKT,yes,5,27,0,0,5,27,27,0
+P03-doubao-r3,P03,doubao,3,Tech Software,Mid_Funnel_Comparison,2026-12-11 18:38:50 HKT,yes,3,16,0,0,3,16,16,0
+P04-deepseek-r1,P04,deepseek,1,Tech Software,Multi_Turn_Complex,2026-12-11 13:54:05 HKT,yes,3,13,0,0,,,,
+P04-deepseek-r2,P04,deepseek,2,Tech Software,Multi_Turn_Complex,2026-12-11 15:59:36 HKT,yes,3,14,0,0,,,,
+P04-deepseek-r3,P04,deepseek,3,Tech Software,Multi_Turn_Complex,2026-12-11 18:30:10 HKT,yes,3,15,0,0,,,,
+P04-doubao-r1,P04,doubao,1,Tech Software,Multi_Turn_Complex,2026-12-11 14:15:52 HKT,no,0,0,0,0,,,0,0
+P04-doubao-r2,P04,doubao,2,Tech Software,Multi_Turn_Complex,2026-12-11 16:32:27 HKT,no,0,0,0,0,,,0,0
+P04-doubao-r3,P04,doubao,3,Tech Software,Multi_Turn_Complex,2026-12-11 18:40:33 HKT,no,0,0,0,0,,,0,0
+P05-deepseek-r1,P05,deepseek,1,Luxury,Buying_Intent,2026-12-11 14:22:14 HKT,yes,4,7,2,0,,,,
+P05-deepseek-r2,P05,deepseek,2,Luxury,Buying_Intent,2026-12-11 16:06:13 HKT,yes,3,15,3,0,,,,
+P05-deepseek-r3,P05,deepseek,3,Luxury,Buying_Intent,2026-12-11 18:31:06 HKT,yes,4,12,1,0,,,,
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,2026-12-11 14:31:50 HKT,yes,5,27,12,0,5,27,15,12
+P05-doubao-r2,P05,doubao,2,Luxury,Buying_Intent,2026-12-11 16:33:52 HKT,yes,4,21,6,0,4,21,15,6
+P05-doubao-r3,P05,doubao,3,Luxury,Buying_Intent,2026-12-11 18:41:54 HKT,yes,4,23,6,0,4,23,17,6
+P06-deepseek-r1,P06,deepseek,1,Luxury,Definitional_Educational,2026-12-11 14:24:01 HKT,yes,4,14,0,0,,,,
+P06-deepseek-r2,P06,deepseek,2,Luxury,Definitional_Educational,2026-12-11 16:49:45 HKT,yes,4,14,0,0,,,,
+P06-deepseek-r3,P06,deepseek,3,Luxury,Definitional_Educational,2026-12-11 18:31:59 HKT,yes,4,15,0,0,,,,
+P06-doubao-r1,P06,doubao,1,Luxury,Definitional_Educational,2026-12-11 14:34:20 HKT,no,0,0,0,0,,,0,0
+P06-doubao-r2,P06,doubao,2,Luxury,Definitional_Educational,2026-12-11 16:41:15 HKT,no,0,0,0,0,,,0,0
+P06-doubao-r3,P06,doubao,3,Luxury,Definitional_Educational,2026-12-11 18:43:28 HKT,no,0,0,0,0,,,0,0
+P07-deepseek-r1,P07,deepseek,1,Luxury,Mid_Funnel_Comparison,2026-12-11 14:25:08 HKT,yes,5,13,1,0,,,,
+P07-deepseek-r2,P07,deepseek,2,Luxury,Mid_Funnel_Comparison,2026-12-11 17:05:25 HKT,yes,3,13,0,0,,,,
+P07-deepseek-r3,P07,deepseek,3,Luxury,Mid_Funnel_Comparison,2026-12-11 18:33:02 HKT,yes,5,15,0,0,,,,
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,2026-12-11 14:35:46 HKT,yes,4,24,9,0,4,24,18,6
+P07-doubao-r2,P07,doubao,2,Luxury,Mid_Funnel_Comparison,2026-12-11 16:42:41 HKT,yes,4,24,14,0,4,24,18,6
+P07-doubao-r3,P07,doubao,3,Luxury,Mid_Funnel_Comparison,2026-12-11 19:01:57 HKT,yes,4,22,7,0,4,22,18,4
+P08-deepseek-r1,P08,deepseek,1,Luxury,Multi_Turn_Complex,2026-12-11 14:26:30 HKT,yes,6,13,0,0,,,,
+P08-deepseek-r2,P08,deepseek,2,Luxury,Multi_Turn_Complex,2026-12-11 17:07:06 HKT,yes,5,15,0,0,,,,
+P08-deepseek-r3,P08,deepseek,3,Luxury,Multi_Turn_Complex,2026-12-11 18:33:54 HKT,yes,4,15,0,0,,,,
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,2026-12-11 14:38:14 HKT,yes,5,28,3,0,5,28,28,0
+P08-doubao-r2,P08,doubao,2,Luxury,Multi_Turn_Complex,2026-12-11 16:44:18 HKT,yes,5,28,3,0,5,28,28,0
+P08-doubao-r3,P08,doubao,3,Luxury,Multi_Turn_Complex,2026-12-11 19:03:19 HKT,yes,5,29,0,0,5,29,29,0
+P09-deepseek-r1,P09,deepseek,1,Investment Brokerages,Buying_Intent,2026-12-11 14:41:01 HKT,yes,3,15,0,0,,,,
+P09-deepseek-r2,P09,deepseek,2,Investment Brokerages,Buying_Intent,2026-12-11 17:08:39 HKT,yes,4,14,0,0,,,,
+P09-deepseek-r3,P09,deepseek,3,Investment Brokerages,Buying_Intent,2026-12-11 18:34:46 HKT,yes,4,15,0,0,,,,
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,2026-12-11 14:45:44 HKT,yes,6,32,0,0,6,32,32,0
+P09-doubao-r2,P09,doubao,2,Investment Brokerages,Buying_Intent,2026-12-11 16:45:48 HKT,yes,6,32,6,0,6,32,26,6
+P09-doubao-r3,P09,doubao,3,Investment Brokerages,Buying_Intent,2026-12-11 19:04:53 HKT,yes,7,38,6,0,7,38,32,6
+P10-deepseek-r1,P10,deepseek,1,Investment Brokerages,Definitional_Educational,2026-12-11 14:42:06 HKT,yes,2,12,0,0,,,,
+P10-deepseek-r2,P10,deepseek,2,Investment Brokerages,Definitional_Educational,2026-12-11 17:27:50 HKT,yes,2,12,0,0,,,,
+P10-deepseek-r3,P10,deepseek,3,Investment Brokerages,Definitional_Educational,2026-12-11 18:35:34 HKT,yes,3,15,0,0,,,,
+P10-doubao-r1,P10,doubao,1,Investment Brokerages,Definitional_Educational,2026-12-11 14:47:46 HKT,no,0,0,0,0,,,0,0
+P10-doubao-r2,P10,doubao,2,Investment Brokerages,Definitional_Educational,2026-12-11 17:11:29 HKT,no,0,0,0,0,,,0,0
+P10-doubao-r3,P10,doubao,3,Investment Brokerages,Definitional_Educational,2026-12-11 19:06:26 HKT,no,0,0,0,0,,,0,0
+P11-deepseek-r1,P11,deepseek,1,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 14:43:10 HKT,yes,5,10,0,0,,,,
+P11-deepseek-r2,P11,deepseek,2,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 17:30:21 HKT,yes,4,11,0,0,,,,
+P11-deepseek-r3,P11,deepseek,3,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 19:10:23 HKT,yes,4,9,0,0,,,,
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 14:50:34 HKT,yes,4,21,0,0,4,21,21,0
+P11-doubao-r2,P11,doubao,2,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 17:12:56 HKT,yes,4,20,0,0,4,20,20,0
+P11-doubao-r3,P11,doubao,3,Investment Brokerages,Mid_Funnel_Comparison,2026-12-11 19:19:42 HKT,yes,4,22,0,0,4,22,22,0
+P12-deepseek-r1,P12,deepseek,1,Investment Brokerages,Multi_Turn_Complex,2026-12-11 14:44:20 HKT,yes,6,15,0,0,,,,
+P12-deepseek-r2,P12,deepseek,2,Investment Brokerages,Multi_Turn_Complex,2026-12-11 17:31:24 HKT,yes,6,14,0,0,,,,
+P12-deepseek-r3,P12,deepseek,3,Investment Brokerages,Multi_Turn_Complex,2026-12-11 19:11:53 HKT,yes,5,14,0,0,,,,
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,2026-12-11 14:53:30 HKT,yes,5,25,0,0,5,25,25,0
+P12-doubao-r2,P12,doubao,2,Investment Brokerages,Multi_Turn_Complex,2026-12-11 17:15:17 HKT,yes,5,23,0,0,5,23,23,0
+P12-doubao-r3,P12,doubao,3,Investment Brokerages,Multi_Turn_Complex,2026-12-11 19:21:37 HKT,yes,5,23,0,1,5,23,23,0
+P13-deepseek-r1,P13,deepseek,1,Insurance,Buying_Intent,2026-12-11 15:02:00 HKT,yes,3,13,0,0,,,,
+P13-deepseek-r2,P13,deepseek,2,Insurance,Buying_Intent,2026-12-11 17:32:50 HKT,yes,2,11,0,0,,,,
+P13-deepseek-r3,P13,deepseek,3,Insurance,Buying_Intent,2026-12-11 19:13:07 HKT,yes,3,14,2,0,,,,
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,2026-12-11 15:14:23 HKT,yes,4,18,0,0,4,18,18,0
+P13-doubao-r2,P13,doubao,2,Insurance,Buying_Intent,2026-12-11 17:17:06 HKT,yes,4,21,6,0,4,21,15,6
+P13-doubao-r3,P13,doubao,3,Insurance,Buying_Intent,2026-12-11 19:23:39 HKT,yes,4,18,3,0,4,18,18,0
+P14-deepseek-r1,P14,deepseek,1,Insurance,Definitional_Educational,2026-12-11 15:08:37 HKT,yes,4,15,0,0,,,,
+P14-deepseek-r2,P14,deepseek,2,Insurance,Definitional_Educational,2026-12-11 17:33:45 HKT,yes,3,15,0,0,,,,
+P14-deepseek-r3,P14,deepseek,3,Insurance,Definitional_Educational,2026-12-11 19:14:06 HKT,yes,3,12,0,0,,,,
+P14-doubao-r1,P14,doubao,1,Insurance,Definitional_Educational,2026-12-11 15:16:22 HKT,no,0,0,0,0,,,0,0
+P14-doubao-r2,P14,doubao,2,Insurance,Definitional_Educational,2026-12-11 17:19:11 HKT,no,0,0,0,0,,,0,0
+P14-doubao-r3,P14,doubao,3,Insurance,Definitional_Educational,2026-12-11 19:24:57 HKT,yes,3,12,0,2,3,12,12,0
+P15-deepseek-r1,P15,deepseek,1,Insurance,Mid_Funnel_Comparison,2026-12-11 15:10:58 HKT,yes,4,10,0,0,,,,
+P15-deepseek-r2,P15,deepseek,2,Insurance,Mid_Funnel_Comparison,2026-12-11 17:35:17 HKT,yes,4,15,0,0,,,,
+P15-deepseek-r3,P15,deepseek,3,Insurance,Mid_Funnel_Comparison,2026-12-11 19:14:56 HKT,yes,4,12,0,0,,,,
+P15-doubao-r1,P15,doubao,1,Insurance,Mid_Funnel_Comparison,2026-12-11 15:17:48 HKT,no,0,0,0,0,,,0,0
+P15-doubao-r2,P15,doubao,2,Insurance,Mid_Funnel_Comparison,2026-12-11 17:20:36 HKT,no,0,0,0,0,,,0,0
+P15-doubao-r3,P15,doubao,3,Insurance,Mid_Funnel_Comparison,2026-12-11 19:26:18 HKT,no,0,0,0,0,,,0,0
+P16-deepseek-r1,P16,deepseek,1,Insurance,Multi_Turn_Complex,2026-12-11 15:12:34 HKT,yes,4,15,0,0,,,,
+P16-deepseek-r2,P16,deepseek,2,Insurance,Multi_Turn_Complex,2026-12-11 17:36:45 HKT,yes,4,15,0,0,,,,
+P16-deepseek-r3,P16,deepseek,3,Insurance,Multi_Turn_Complex,2026-12-11 19:15:52 HKT,yes,4,15,0,0,,,,
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,2026-12-11 15:19:06 HKT,yes,5,21,3,0,5,21,21,0
+P16-doubao-r2,P16,doubao,2,Insurance,Multi_Turn_Complex,2026-12-11 17:22:14 HKT,yes,5,24,3,0,5,24,24,0
+P16-doubao-r3,P16,doubao,3,Insurance,Multi_Turn_Complex,2026-12-11 19:27:34 HKT,yes,5,24,3,0,5,24,24,0
+P17-deepseek-r1,P17,deepseek,1,Hotels,Buying_Intent,2026-12-11 15:21:48 HKT,yes,3,10,0,0,,,,
+P17-deepseek-r2,P17,deepseek,2,Hotels,Buying_Intent,2026-12-11 17:54:06 HKT,yes,4,9,0,0,,,,
+P17-deepseek-r3,P17,deepseek,3,Hotels,Buying_Intent,2026-12-11 19:16:44 HKT,yes,5,12,0,0,,,,
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,2026-12-11 15:26:23 HKT,yes,4,23,6,0,4,23,17,6
+P17-doubao-r2,P17,doubao,2,Hotels,Buying_Intent,2026-12-11 17:38:59 HKT,yes,4,23,8,0,4,23,17,6
+P17-doubao-r3,P17,doubao,3,Hotels,Buying_Intent,2026-12-11 19:28:57 HKT,yes,4,24,11,0,4,24,18,6
+P18-deepseek-r1,P18,deepseek,1,Hotels,Definitional_Educational,2026-12-11 15:23:06 HKT,yes,3,14,0,0,,,,
+P18-deepseek-r2,P18,deepseek,2,Hotels,Definitional_Educational,2026-12-11 17:56:33 HKT,yes,4,13,0,0,,,,
+P18-deepseek-r3,P18,deepseek,3,Hotels,Definitional_Educational,2026-12-11 19:17:26 HKT,yes,4,14,0,0,,,,
+P18-doubao-r1,P18,doubao,1,Hotels,Definitional_Educational,2026-12-11 15:28:12 HKT,no,0,0,0,0,,,0,0
+P18-doubao-r2,P18,doubao,2,Hotels,Definitional_Educational,2026-12-11 17:41:14 HKT,no,0,0,0,0,,,0,0
+P18-doubao-r3,P18,doubao,3,Hotels,Definitional_Educational,2026-12-11 19:30:20 HKT,no,0,0,0,0,,,0,0
+P19-deepseek-r1,P19,deepseek,1,Hotels,Mid_Funnel_Comparison,2026-12-11 15:24:12 HKT,yes,5,13,3,0,,,,
+P19-deepseek-r2,P19,deepseek,2,Hotels,Mid_Funnel_Comparison,2026-12-11 17:57:47 HKT,yes,3,12,0,0,,,,
+P19-deepseek-r3,P19,deepseek,3,Hotels,Mid_Funnel_Comparison,2026-12-11 19:18:16 HKT,yes,4,11,2,0,,,,
+P19-doubao-r1,P19,doubao,1,Hotels,Mid_Funnel_Comparison,2026-12-11 15:29:44 HKT,no,0,0,0,0,,,0,0
+P19-doubao-r2,P19,doubao,2,Hotels,Mid_Funnel_Comparison,2026-12-11 17:44:29 HKT,no,0,0,0,0,,,0,0
+P19-doubao-r3,P19,doubao,3,Hotels,Mid_Funnel_Comparison,2026-12-11 19:31:42 HKT,no,0,0,0,0,,,0,0
+P20-deepseek-r1,P20,deepseek,1,Hotels,Multi_Turn_Complex,2026-12-11 15:25:21 HKT,yes,9,9,1,0,,,,
+P20-deepseek-r2,P20,deepseek,2,Hotels,Multi_Turn_Complex,2026-12-11 17:58:44 HKT,yes,7,8,0,0,,,,
+P20-deepseek-r3,P20,deepseek,3,Hotels,Multi_Turn_Complex,2026-12-11 19:34:39 HKT,yes,7,13,0,1,,,,
+P20-doubao-r1,P20,doubao,1,Hotels,Multi_Turn_Complex,2026-12-11 15:31:12 HKT,yes,6,28,17,0,6,28,16,12
+P20-doubao-r2,P20,doubao,2,Hotels,Multi_Turn_Complex,2026-12-11 17:45:49 HKT,yes,6,29,18,0,6,29,16,13
+P20-doubao-r3,P20,doubao,3,Hotels,Multi_Turn_Complex,2026-12-11 19:51:29 HKT,yes,6,28,14,0,6,28,15,13
+P21-deepseek-r1,P21,deepseek,1,Banking,Buying_Intent,2026-12-11 15:33:47 HKT,yes,3,12,0,0,,,,
+P21-deepseek-r2,P21,deepseek,2,Banking,Buying_Intent,2026-12-11 17:59:57 HKT,yes,4,13,0,0,,,,
+P21-deepseek-r3,P21,deepseek,3,Banking,Buying_Intent,2026-12-11 19:36:12 HKT,yes,4,13,0,0,,,,
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,2026-12-11 15:37:34 HKT,yes,4,20,0,0,4,20,20,0
+P21-doubao-r2,P21,doubao,2,Banking,Buying_Intent,2026-12-11 17:47:16 HKT,yes,4,22,0,0,4,22,22,0
+P21-doubao-r3,P21,doubao,3,Banking,Buying_Intent,2026-12-11 19:53:38 HKT,yes,7,35,0,0,7,35,35,0
+P22-deepseek-r1,P22,deepseek,1,Banking,Definitional_Educational,2026-12-11 15:34:40 HKT,yes,4,15,0,0,,,,
+P22-deepseek-r2,P22,deepseek,2,Banking,Definitional_Educational,2026-12-11 18:02:53 HKT,yes,4,11,0,0,,,,
+P22-deepseek-r3,P22,deepseek,3,Banking,Definitional_Educational,2026-12-11 19:37:17 HKT,yes,3,12,0,0,,,,
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,2026-12-11 15:39:05 HKT,yes,3,13,0,0,3,13,13,0
+P22-doubao-r2,P22,doubao,2,Banking,Definitional_Educational,2026-12-11 17:48:32 HKT,yes,3,16,0,0,3,16,16,0
+P22-doubao-r3,P22,doubao,3,Banking,Definitional_Educational,2026-12-11 19:55:15 HKT,yes,3,15,0,0,3,15,15,0
+P23-deepseek-r1,P23,deepseek,1,Banking,Mid_Funnel_Comparison,2026-12-11 15:35:30 HKT,yes,5,12,0,0,,,,
+P23-deepseek-r2,P23,deepseek,2,Banking,Mid_Funnel_Comparison,2026-12-11 18:04:02 HKT,yes,3,12,0,0,,,,
+P23-deepseek-r3,P23,deepseek,3,Banking,Mid_Funnel_Comparison,2026-12-11 19:45:34 HKT,yes,3,12,0,0,,,,
+P23-doubao-r1,P23,doubao,1,Banking,Mid_Funnel_Comparison,2026-12-11 15:40:36 HKT,yes,4,23,0,2,4,23,23,0
+P23-doubao-r2,P23,doubao,2,Banking,Mid_Funnel_Comparison,2026-12-11 18:11:10 HKT,no,0,0,0,0,,,0,0
+P23-doubao-r3,P23,doubao,3,Banking,Mid_Funnel_Comparison,2026-12-11 19:56:51 HKT,no,0,0,0,0,,,0,0
+P24-deepseek-r1,P24,deepseek,1,Banking,Multi_Turn_Complex,2026-12-11 15:36:35 HKT,yes,3,13,0,0,,,,
+P24-deepseek-r2,P24,deepseek,2,Banking,Multi_Turn_Complex,2026-12-11 18:04:57 HKT,yes,4,15,0,0,,,,
+P24-deepseek-r3,P24,deepseek,3,Banking,Multi_Turn_Complex,2026-12-11 19:46:35 HKT,yes,3,15,0,0,,,,
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,2026-12-11 15:42:39 HKT,yes,3,11,0,0,3,11,11,0
+P24-doubao-r2,P24,doubao,2,Banking,Multi_Turn_Complex,2026-12-11 18:12:45 HKT,yes,3,12,0,0,3,12,12,0
+P24-doubao-r3,P24,doubao,3,Banking,Multi_Turn_Complex,2026-12-11 19:58:27 HKT,yes,4,18,0,0,4,18,18,0
+P25-deepseek-r1,P25,deepseek,1,Airlines,Buying_Intent,2026-12-11 15:44:55 HKT,yes,3,15,0,0,,,,
+P25-deepseek-r2,P25,deepseek,2,Airlines,Buying_Intent,2026-12-11 18:05:57 HKT,yes,4,14,0,1,,,,
+P25-deepseek-r3,P25,deepseek,3,Airlines,Buying_Intent,2026-12-11 19:47:26 HKT,yes,7,15,0,0,,,,
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,2026-12-11 15:49:22 HKT,yes,6,33,11,0,6,33,22,11
+P25-doubao-r2,P25,doubao,2,Airlines,Buying_Intent,2026-12-11 18:14:11 HKT,yes,5,25,4,0,5,25,21,4
+P25-doubao-r3,P25,doubao,3,Airlines,Buying_Intent,2026-12-11 19:59:55 HKT,yes,8,42,0,0,8,42,42,0
+P26-deepseek-r1,P26,deepseek,1,Airlines,Definitional_Educational,2026-12-11 15:45:55 HKT,yes,3,14,0,0,,,,
+P26-deepseek-r2,P26,deepseek,2,Airlines,Definitional_Educational,2026-12-11 18:06:52 HKT,yes,3,15,0,0,,,,
+P26-deepseek-r3,P26,deepseek,3,Airlines,Definitional_Educational,2026-12-11 19:48:11 HKT,yes,3,15,0,0,,,,
+P26-doubao-r1,P26,doubao,1,Airlines,Definitional_Educational,2026-12-11 15:50:53 HKT,no,0,0,0,0,,,0,0
+P26-doubao-r2,P26,doubao,2,Airlines,Definitional_Educational,2026-12-11 18:15:39 HKT,no,0,0,0,0,,,0,0
+P26-doubao-r3,P26,doubao,3,Airlines,Definitional_Educational,2026-12-11 20:01:30 HKT,no,0,0,0,0,,,0,0
+P27-deepseek-r1,P27,deepseek,1,Airlines,Mid_Funnel_Comparison,2026-12-11 15:47:00 HKT,yes,4,15,0,0,,,,
+P27-deepseek-r2,P27,deepseek,2,Airlines,Mid_Funnel_Comparison,2026-12-11 18:07:43 HKT,yes,5,15,0,0,,,,
+P27-deepseek-r3,P27,deepseek,3,Airlines,Mid_Funnel_Comparison,2026-12-11 19:49:04 HKT,yes,3,15,0,0,,,,
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,2026-12-11 15:52:20 HKT,yes,4,20,5,0,4,20,15,5
+P27-doubao-r2,P27,doubao,2,Airlines,Mid_Funnel_Comparison,2026-12-11 18:17:08 HKT,yes,4,24,7,0,4,24,18,6
+P27-doubao-r3,P27,doubao,3,Airlines,Mid_Funnel_Comparison,2026-12-11 20:02:55 HKT,yes,4,23,6,0,4,23,17,6
+P28-deepseek-r1,P28,deepseek,1,Airlines,Multi_Turn_Complex,2026-12-11 15:48:16 HKT,yes,4,14,0,0,,,,
+P28-deepseek-r2,P28,deepseek,2,Airlines,Multi_Turn_Complex,2026-12-11 18:08:37 HKT,yes,4,14,0,0,,,,
+P28-deepseek-r3,P28,deepseek,3,Airlines,Multi_Turn_Complex,2026-12-11 19:49:52 HKT,yes,4,14,0,0,,,,
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,2026-12-11 15:54:00 HKT,yes,6,32,0,0,6,32,32,0
+P28-doubao-r2,P28,doubao,2,Airlines,Multi_Turn_Complex,2026-12-11 18:18:39 HKT,yes,10,50,0,0,10,50,50,0
+P28-doubao-r3,P28,doubao,3,Airlines,Multi_Turn_Complex,2026-12-11 20:04:23 HKT,yes,13,71,0,1,13,71,71,0

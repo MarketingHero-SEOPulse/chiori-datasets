@@ -1,0 +1,603 @@
+run_id,prompt_id,engine,repeat,industry,intent,query_index,query_text,query_language,has_site_operator
+P01-deepseek-r4,P01,deepseek,4,Tech Software,Buying_Intent,1,What are the best no-code SaaS integration platforms in 2026,English,no
+P01-deepseek-r4,P01,deepseek,4,Tech Software,Buying_Intent,2,Comparisons of Workato Zapier Make and n8n in 2026,English,no
+P01-deepseek-r4,P01,deepseek,4,Tech Software,Buying_Intent,3,Workato vs Zapier vs Make in 2026,English,no
+P01-deepseek-r4,P01,deepseek,4,Tech Software,Buying_Intent,4,alternatives to Zapier for workflow automation in 2026,English,no
+P01-deepseek-r5,P01,deepseek,5,Tech Software,Buying_Intent,1,best no-code SaaS workflow automation platforms 2026,English,no
+P01-deepseek-r5,P01,deepseek,5,Tech Software,Buying_Intent,2,comparison of Zapier Make n8n Workato and Tray.ai 2026,English,no
+P01-deepseek-r5,P01,deepseek,5,Tech Software,Buying_Intent,3,best workflow automation platforms for connecting SaaS apps without coding 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,1,comparison of the best workflow automation and integration platforms for connecting SaaS apps in 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,2,Zapier vs Make vs n8n vs Workato comparison 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,3,Zapier review 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,4,Make.com review 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,5,n8n review 2026,English,no
+P01-deepseek-r6,P01,deepseek,6,Tech Software,Buying_Intent,6,Workato review 2026,English,no
+P01-doubao-r4,P01,doubao,4,Tech Software,Buying_Intent,1,best no code SaaS workflow integration platforms 2026 comparison,English,no
+P01-doubao-r4,P01,doubao,4,Tech Software,Buying_Intent,2,Zapier Make n8n Tray.io Automate.io alternative features pricing limitations,English,no
+P01-doubao-r4,P01,doubao,4,Tech Software,Buying_Intent,3,enterprise no code iPaaS for SaaS apps without custom code,English,no
+P01-doubao-r4,P01,doubao,4,Tech Software,Buying_Intent,4,no code workflow automation platforms comparison Zapier Make n8n,English,no
+P01-doubao-r5,P01,doubao,5,Tech Software,Buying_Intent,1,best no-code automated workflow integration platforms for SaaS apps comparison 2026,English,no
+P01-doubao-r5,P01,doubao,5,Tech Software,Buying_Intent,2,no code iPaaS platforms Zapier Make n8n Activepieces Tray.io Workato overview,English,no
+P01-doubao-r5,P01,doubao,5,Tech Software,Buying_Intent,3,no code workflow automation platforms comparison Zapier vs Make vs n8n,English,no
+P01-doubao-r6,P01,doubao,6,Tech Software,Buying_Intent,1,best no-code SaaS workflow integration platforms 2026 comparison,English,no
+P01-doubao-r6,P01,doubao,6,Tech Software,Buying_Intent,2,Zapier Make n8n Tray.io Workato Pabbly Connect overview strengths weaknesses,English,no
+P01-doubao-r6,P01,doubao,6,Tech Software,Buying_Intent,3,enterprise no-code iPaaS platforms for SaaS app integration no custom code,English,no
+P01-doubao-r6,P01,doubao,6,Tech Software,Buying_Intent,4,no code workflow automation platforms comparison Zapier Make n8n Workato,English,no
+P02-deepseek-r4,P02,deepseek,4,Tech Software,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P02-deepseek-r4,P02,deepseek,4,Tech Software,Definitional_Educational,2,What are the common API rate limiting strategies and best practices in enterprise SaaS integrations?,English,no
+P02-deepseek-r4,P02,deepseek,4,Tech Software,Definitional_Educational,3,How do webhooks work in enterprise SaaS integration architectures and what are the best practices for reliability?,English,no
+P02-deepseek-r5,P02,deepseek,5,Tech Software,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P02-deepseek-r5,P02,deepseek,5,Tech Software,Definitional_Educational,2,How do API rate limits work in SaaS integrations?,English,no
+P02-deepseek-r5,P02,deepseek,5,Tech Software,Definitional_Educational,3,How do webhooks work in SaaS integrations?,English,no
+P02-deepseek-r6,P02,deepseek,6,Tech Software,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P02-deepseek-r6,P02,deepseek,6,Tech Software,Definitional_Educational,2,What are the best practices for handling API rate limits in enterprise SaaS integrations?,English,no
+P02-deepseek-r6,P02,deepseek,6,Tech Software,Definitional_Educational,3,How do webhooks work in SaaS integrations and what are the reliability challenges?,English,no
+P02-deepseek-r6,P02,deepseek,6,Tech Software,Definitional_Educational,4,What role do API rate limits and webhooks play in SaaS integration architecture patterns?,English,no
+P03-deepseek-r4,P03,deepseek,4,Tech Software,Mid_Funnel_Comparison,1,"How do Microsoft Power BI, Tableau, and Looker compare in business intelligence capabilities in 2026",English,no
+P03-deepseek-r4,P03,deepseek,4,Tech Software,Mid_Funnel_Comparison,2,Microsoft Power BI vs Tableau vs Looker comparison 2026,English,no
+P03-deepseek-r4,P03,deepseek,4,Tech Software,Mid_Funnel_Comparison,3,site:learn.microsoft.com Power BI features,English,yes
+P03-deepseek-r4,P03,deepseek,4,Tech Software,Mid_Funnel_Comparison,4,site:help.tableau.com Tableau features,English,yes
+P03-deepseek-r4,P03,deepseek,4,Tech Software,Mid_Funnel_Comparison,5,site:cloud.google.com Looker features,English,yes
+P03-deepseek-r5,P03,deepseek,5,Tech Software,Mid_Funnel_Comparison,1,Power BI vs Tableau vs Looker comparison 2026,English,no
+P03-deepseek-r5,P03,deepseek,5,Tech Software,Mid_Funnel_Comparison,2,Microsoft Power BI vs Tableau vs Looker comparison,English,no
+P03-deepseek-r5,P03,deepseek,5,Tech Software,Mid_Funnel_Comparison,3,Power BI capabilities and features 2026,English,no
+P03-deepseek-r5,P03,deepseek,5,Tech Software,Mid_Funnel_Comparison,4,Tableau capabilities and features 2026,English,no
+P03-deepseek-r5,P03,deepseek,5,Tech Software,Mid_Funnel_Comparison,5,Looker capabilities and features 2026,English,no
+P03-deepseek-r6,P03,deepseek,6,Tech Software,Mid_Funnel_Comparison,1,Power BI vs Tableau vs Looker comparison 2026,English,no
+P03-deepseek-r6,P03,deepseek,6,Tech Software,Mid_Funnel_Comparison,2,Microsoft Power BI capabilities and features 2026,English,no
+P03-deepseek-r6,P03,deepseek,6,Tech Software,Mid_Funnel_Comparison,3,Tableau capabilities and features 2026,English,no
+P03-deepseek-r6,P03,deepseek,6,Tech Software,Mid_Funnel_Comparison,4,Google Looker capabilities and features 2026,English,no
+P03-doubao-r4,P03,doubao,4,Tech Software,Mid_Funnel_Comparison,1,Power BI Tableau Looker BI capabilities comparison,English,no
+P03-doubao-r4,P03,doubao,4,Tech Software,Mid_Funnel_Comparison,2,Power BI strengths weaknesses licensing architecture,English,no
+P03-doubao-r4,P03,doubao,4,Tech Software,Mid_Funnel_Comparison,3,Tableau strengths weaknesses licensing architecture,English,no
+P03-doubao-r4,P03,doubao,4,Tech Software,Mid_Funnel_Comparison,4,Looker (Google Cloud) strengths weaknesses licensing architecture,English,no
+P03-doubao-r4,P03,doubao,4,Tech Software,Mid_Funnel_Comparison,5,Power BI vs Tableau vs Looker comparison,English,no
+P03-doubao-r5,P03,doubao,5,Tech Software,Mid_Funnel_Comparison,1,Power BI vs Tableau vs Looker BI capabilities comparison,English,no
+P03-doubao-r5,P03,doubao,5,Tech Software,Mid_Funnel_Comparison,2,Looker BI platform strengths limitations architecture licensing,English,no
+P03-doubao-r5,P03,doubao,5,Tech Software,Mid_Funnel_Comparison,3,Power BI strengths limitations licensing enterprise features,English,no
+P03-doubao-r5,P03,doubao,5,Tech Software,Mid_Funnel_Comparison,4,Tableau strengths limitations licensing enterprise BI,English,no
+P03-doubao-r5,P03,doubao,5,Tech Software,Mid_Funnel_Comparison,5,Power BI vs Tableau vs Looker comparison,English,no
+P03-doubao-r6,P03,doubao,6,Tech Software,Mid_Funnel_Comparison,1,Power BI Tableau Looker BI capabilities comparison,English,no
+P03-doubao-r6,P03,doubao,6,Tech Software,Mid_Funnel_Comparison,2,Looker current architecture Looker Studio Looker (Google Cloud) differences,English,no
+P03-doubao-r6,P03,doubao,6,Tech Software,Mid_Funnel_Comparison,3,Power BI vs Tableau vs Looker enterprise licensing governance data modeling deployment 2026,English,no
+P04-deepseek-r4,P04,deepseek,4,Tech Software,Multi_Turn_Complex,1,API gateway rate limiting and throttling prevent server downtime during traffic spikes,English,no
+P04-deepseek-r4,P04,deepseek,4,Tech Software,Multi_Turn_Complex,2,how OAuth token refresh storms cause outages during traffic spikes,English,no
+P04-deepseek-r4,P04,deepseek,4,Tech Software,Multi_Turn_Complex,3,API gateway rate limiting and OAuth token refresh best practices for traffic spikes,English,no
+P04-deepseek-r5,P04,deepseek,5,Tech Software,Multi_Turn_Complex,1,How does API gateway rate limiting and throttling prevent server downtime during traffic spikes?,English,no
+P04-deepseek-r5,P04,deepseek,5,Tech Software,Multi_Turn_Complex,2,How do OAuth token refresh storms cause server downtime during traffic spikes?,English,no
+P04-deepseek-r5,P04,deepseek,5,Tech Software,Multi_Turn_Complex,3,Best practices for handling OAuth token refresh storms during traffic spikes,English,no
+P04-deepseek-r5,P04,deepseek,5,Tech Software,Multi_Turn_Complex,4,How does API gateway token caching and refresh coalescing prevent OAuth token endpoint overload?,English,no
+P04-deepseek-r6,P04,deepseek,6,Tech Software,Multi_Turn_Complex,1,How does API gateway rate limiting and throttling prevent server downtime during traffic spikes?,English,no
+P04-deepseek-r6,P04,deepseek,6,Tech Software,Multi_Turn_Complex,2,How do OAuth token refreshes prevent downtime during API traffic spikes?,English,no
+P04-deepseek-r6,P04,deepseek,6,Tech Software,Multi_Turn_Complex,3,How does API gateway rate limiting and throttling protect against sudden traffic spikes,English,no
+P04-deepseek-r6,P04,deepseek,6,Tech Software,Multi_Turn_Complex,4,How do OAuth 2.0 token refresh mechanisms handle high traffic spike events,English,no
+P05-deepseek-r4,P05,deepseek,4,Luxury,Buying_Intent,1,best Japanese secondary market platforms for buying pre-owned Hermès Birkin and Kelly bags,English,no
+P05-deepseek-r4,P05,deepseek,4,Luxury,Buying_Intent,2,site:zhihu.com 日本二手奢侈品平台买爱马仕铂金包和凯莉包哪个靠谱,mixed,yes
+P05-deepseek-r4,P05,deepseek,4,Luxury,Buying_Intent,3,authenticating a pre-owned Hermès Birkin or Kelly bag,English,no
+P05-deepseek-r4,P05,deepseek,4,Luxury,Buying_Intent,4,中古爱马仕铂金包凯莉包真假鉴定方法,Chinese,no
+P05-deepseek-r5,P05,deepseek,5,Luxury,Buying_Intent,1,site:zhihu.com 日本哪些二手奢侈品平台可以买到正品爱马仕铂金包和凯莉包,mixed,yes
+P05-deepseek-r5,P05,deepseek,5,Luxury,Buying_Intent,2,愛馬仕 バーキン ケリー 中古 おすすめ 通販サイト,Japanese,no
+P05-deepseek-r5,P05,deepseek,5,Luxury,Buying_Intent,3,2026年 日本 中古 バーキン ケリー 相場,Japanese,no
+P05-deepseek-r5,P05,deepseek,5,Luxury,Buying_Intent,4,日本の質屋 ブランド買取 査定 愛馬仕 バーキン ケリー,Japanese,no
+P05-deepseek-r6,P05,deepseek,6,Luxury,Buying_Intent,1,site:zhihu.com 日本二手奢侈品平台买爱马仕铂金包和凯莉包哪个靠谱,mixed,yes
+P05-deepseek-r6,P05,deepseek,6,Luxury,Buying_Intent,2,爱马仕铂金包和凯莉包在日本二手市场的行情价 2026年,Chinese,no
+P05-deepseek-r6,P05,deepseek,6,Luxury,Buying_Intent,3,Japan's best secondary market platforms for buying pre-owned Hermès Birkin and Kelly bags,English,no
+P05-deepseek-r6,P05,deepseek,6,Luxury,Buying_Intent,4,愛馬仕 バーキン ケリー 中古 販売 おすすめサイト,Japanese,no
+P05-doubao-r4,P05,doubao,4,Luxury,Buying_Intent,1,best Japanese secondary market platforms authentic pre-owned Hermes Birkin Kelly,English,no
+P05-doubao-r4,P05,doubao,4,Luxury,Buying_Intent,2,Japan luxury resale sites Hermes authentication reliability,English,no
+P05-doubao-r4,P05,doubao,4,Luxury,Buying_Intent,3,Japanese consignment stores Hermes Birkin Kelly online,English,no
+P05-doubao-r4,P05,doubao,4,Luxury,Buying_Intent,4,Japan second hand Hermes Birkin Kelly buying guide,English,no
+P05-doubao-r5,P05,doubao,5,Luxury,Buying_Intent,1,best Japanese secondary market platforms authentic pre-owned Hermès Birkin Kelly bags,English,no
+P05-doubao-r5,P05,doubao,5,Luxury,Buying_Intent,2,Japan luxury resale sites Hermes authentication reliability,English,no
+P05-doubao-r5,P05,doubao,5,Luxury,Buying_Intent,3,Japanese vintage Hermes marketplace official guarantee authenticity,English,no
+P05-doubao-r5,P05,doubao,5,Luxury,Buying_Intent,4,Japan second hand Hermes Birkin Kelly trusted sellers guide,English,no
+P05-doubao-r6,P05,doubao,6,Luxury,Buying_Intent,1,best Japan secondary market platforms authentic pre-owned Hermes Birkin Kelly bags,English,no
+P05-doubao-r6,P05,doubao,6,Luxury,Buying_Intent,2,Japan luxury resale sites Hermes authentication reliability list,English,no
+P05-doubao-r6,P05,doubao,6,Luxury,Buying_Intent,3,Japanese used Hermes marketplace Rakuma Mercari authenticity risk Komehyo Brand Off Ginza Rakuten,English,no
+P05-doubao-r6,P05,doubao,6,Luxury,Buying_Intent,4,Japan second hand Hermes Birkin Kelly reliable stores online,English,no
+P06-deepseek-r4,P06,deepseek,4,Luxury,Definitional_Educational,1,How do automatic mechanical watch movements work,English,no
+P06-deepseek-r4,P06,deepseek,4,Luxury,Definitional_Educational,2,How do manual-wind mechanical watch movements work,English,no
+P06-deepseek-r4,P06,deepseek,4,Luxury,Definitional_Educational,3,How do quartz watch movements work,English,no
+P06-deepseek-r5,P06,deepseek,5,Luxury,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P06-deepseek-r5,P06,deepseek,5,Luxury,Definitional_Educational,2,How does an automatic mechanical watch movement work,English,no
+P06-deepseek-r5,P06,deepseek,5,Luxury,Definitional_Educational,3,How does a manual-wind mechanical watch movement work,English,no
+P06-deepseek-r5,P06,deepseek,5,Luxury,Definitional_Educational,4,How does a quartz watch movement work,English,no
+P06-deepseek-r6,P06,deepseek,6,Luxury,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P06-deepseek-r6,P06,deepseek,6,Luxury,Definitional_Educational,2,How does an automatic mechanical watch movement work?,English,no
+P06-deepseek-r6,P06,deepseek,6,Luxury,Definitional_Educational,3,How does a manual-wind mechanical watch movement work?,English,no
+P06-deepseek-r6,P06,deepseek,6,Luxury,Definitional_Educational,4,How does a quartz watch movement work?,English,no
+P06-doubao-r6,P06,doubao,6,Luxury,Definitional_Educational,1,automatic mechanical manual wind quartz watch movement working principle comparison,English,no
+P06-doubao-r6,P06,doubao,6,Luxury,Definitional_Educational,2,how automatic watch rotor works manual winding quartz watch movement,English,no
+P06-doubao-r6,P06,doubao,6,Luxury,Definitional_Educational,3,automatic vs manual vs quartz watch movement explained,English,no
+P07-deepseek-r4,P07,deepseek,4,Luxury,Mid_Funnel_Comparison,1,How do Cartier Love Bracelets compare to Cartier Juste un Clou bangles in daily wear comfort and sizing,English,no
+P07-deepseek-r4,P07,deepseek,4,Luxury,Mid_Funnel_Comparison,2,site:cartier.com Love bracelet,English,yes
+P07-deepseek-r4,P07,deepseek,4,Luxury,Mid_Funnel_Comparison,3,site:cartier.com Juste un Clou bracelet,English,yes
+P07-deepseek-r4,P07,deepseek,4,Luxury,Mid_Funnel_Comparison,4,Cartier Love bracelet daily wear comfort and sizing,English,no
+P07-deepseek-r4,P07,deepseek,4,Luxury,Mid_Funnel_Comparison,5,Cartier Juste un Clou bracelet daily wear comfort and sizing,English,no
+P07-deepseek-r5,P07,deepseek,5,Luxury,Mid_Funnel_Comparison,1,site:zhihu.com How do Cartier Love Bracelets compare to Cartier Juste un Clou bangles in daily wear comfort and sizing,English,yes
+P07-deepseek-r5,P07,deepseek,5,Luxury,Mid_Funnel_Comparison,2,Cartier Love bracelet daily wear comfort and sizing,English,no
+P07-deepseek-r5,P07,deepseek,5,Luxury,Mid_Funnel_Comparison,3,Cartier Juste un Clou bangle daily wear comfort and sizing,English,no
+P07-deepseek-r6,P07,deepseek,6,Luxury,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P07-deepseek-r6,P07,deepseek,6,Luxury,Mid_Funnel_Comparison,2,site:cartier.com Love bracelet sizing,English,yes
+P07-deepseek-r6,P07,deepseek,6,Luxury,Mid_Funnel_Comparison,3,site:cartier.com Juste un Clou bracelet sizing,English,yes
+P07-doubao-r4,P07,doubao,4,Luxury,Mid_Funnel_Comparison,1,Cartier Love Bracelet vs Juste un Clou bangle daily comfort sizing fit guide,English,no
+P07-doubao-r4,P07,doubao,4,Luxury,Mid_Funnel_Comparison,2,Cartier Love bracelet fit sizing notes weight wear issues,English,no
+P07-doubao-r4,P07,doubao,4,Luxury,Mid_Funnel_Comparison,3,Cartier Juste un Clou bangle sizing comfort daily wear sharp points weight,English,no
+P07-doubao-r4,P07,doubao,4,Luxury,Mid_Funnel_Comparison,4,Cartier Love vs Juste un Clou daily wear comfort sizing review,English,no
+P07-doubao-r5,P07,doubao,5,Luxury,Mid_Funnel_Comparison,1,Cartier Love Bracelet vs Juste un Clou bangle daily comfort sizing comparison,English,no
+P07-doubao-r5,P07,doubao,5,Luxury,Mid_Funnel_Comparison,2,Cartier Love bracelet fit sizing how it wears daily pros cons comfort,English,no
+P07-doubao-r5,P07,doubao,5,Luxury,Mid_Funnel_Comparison,3,Cartier Juste un Clou bangle fit sizing comfort daily wear sharp edges weight,English,no
+P07-doubao-r5,P07,doubao,5,Luxury,Mid_Funnel_Comparison,4,Cartier Love vs Juste un Clou daily wear comfort sizing review,English,no
+P07-doubao-r6,P07,doubao,6,Luxury,Mid_Funnel_Comparison,1,Cartier Love vs Juste un Clou daily comfort sizing comparison,English,no
+P07-doubao-r6,P07,doubao,6,Luxury,Mid_Funnel_Comparison,2,Cartier Love bracelet fit comfort daily wear issues,English,no
+P07-doubao-r6,P07,doubao,6,Luxury,Mid_Funnel_Comparison,3,Cartier Juste un Clou bangle sizing comfort daily wear,English,no
+P07-doubao-r6,P07,doubao,6,Luxury,Mid_Funnel_Comparison,4,Cartier Love vs Juste un Clou comfort sizing review,English,no
+P08-deepseek-r4,P08,deepseek,4,Luxury,Multi_Turn_Complex,1,Goyard St. Louis GM tote retail price 2026,English,no
+P08-deepseek-r4,P08,deepseek,4,Luxury,Multi_Turn_Complex,2,Goyard St. Louis GM tote vs Louis Vuitton Neverfull MM comparison,English,no
+P08-deepseek-r4,P08,deepseek,4,Luxury,Multi_Turn_Complex,3,Louis Vuitton Neverfull MM Monogram Empreinte leather pre-owned price 2026,English,no
+P08-deepseek-r4,P08,deepseek,4,Luxury,Multi_Turn_Complex,4,Louis Vuitton Neverfull MM Monogram Empreinte review,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,1,Goyard St. Louis GM tote 2026 price and specifications,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,2,Louis Vuitton Neverfull MM Monogram Empreinte leather tote specifications,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,3,Louis Vuitton Neverfull MM Monogram Empreinte pre-owned price 2026,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,4,Goyard St. Louis GM tote pre-owned resale value,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,5,Louis Vuitton Neverfull Monogram Empreinte wear and tear durability,English,no
+P08-deepseek-r5,P08,deepseek,5,Luxury,Multi_Turn_Complex,6,Goyard St. Louis tote wear and tear durability,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,1,Goyard St. Louis GM tote 2026 price and size,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,2,Louis Vuitton Neverfull MM Monogram Empreinte leather 2026 price,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,3,Goyard St. Louis GM tote pros and cons for travel,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,4,Louis Vuitton Neverfull MM Monogram Empreinte review for work travel,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,5,Goyard St. Louis GM tote resale value,English,no
+P08-deepseek-r6,P08,deepseek,6,Luxury,Multi_Turn_Complex,6,Louis Vuitton Neverfull Monogram Empreinte resale value,English,no
+P08-doubao-r4,P08,doubao,4,Luxury,Multi_Turn_Complex,1,new Goyard St Louis GM retail price preowned LV Neverfull MM Monogram Empreinte work travel comparison,English,no
+P08-doubao-r4,P08,doubao,4,Luxury,Multi_Turn_Complex,2,Goyard St Louis GM features pros cons work travel durability care resale,English,no
+P08-doubao-r4,P08,doubao,4,Luxury,Multi_Turn_Complex,3,LV Neverfull MM Monogram Empreinte features pros cons preowned risks work travel,English,no
+P08-doubao-r4,P08,doubao,4,Luxury,Multi_Turn_Complex,4,resale value Goyard St Louis vs LV Neverfull Empreinte MM,English,no
+P08-doubao-r4,P08,doubao,4,Luxury,Multi_Turn_Complex,5,Goyard St Louis GM vs LV Neverfull MM Empreinte comparison work bag,English,no
+P08-doubao-r5,P08,doubao,5,Luxury,Multi_Turn_Complex,1,new Goyard St Louis GM retail price 2026,English,no
+P08-doubao-r5,P08,doubao,5,Luxury,Multi_Turn_Complex,2,pre-owned Louis Vuitton Neverfull MM Monogram Empreinte price range 2026,English,no
+P08-doubao-r5,P08,doubao,5,Luxury,Multi_Turn_Complex,3,Goyard St Louis GM vs LV Neverfull MM work travel practical comparison,English,no
+P08-doubao-r5,P08,doubao,5,Luxury,Multi_Turn_Complex,4,LV Neverfull MM Monogram Empreinte retail original price,English,no
+P08-doubao-r6,P08,doubao,6,Luxury,Multi_Turn_Complex,1,new Goyard St Louis GM retail price 2026,English,no
+P08-doubao-r6,P08,doubao,6,Luxury,Multi_Turn_Complex,2,pre owned LV Neverfull MM Monogram Empreinte price range work travel comparison,English,no
+P08-doubao-r6,P08,doubao,6,Luxury,Multi_Turn_Complex,3,LV Neverfull MM Empreinte retail original price condition resale value features,English,no
+P08-doubao-r6,P08,doubao,6,Luxury,Multi_Turn_Complex,4,Goyard St Louis GM features material pros cons work travel,English,no
+P09-deepseek-r4,P09,deepseek,4,Investment Brokerages,Buying_Intent,1,Which brokers in Singapore offer the lowest fees for buying S&P 500 ETFs in 2026,English,no
+P09-deepseek-r4,P09,deepseek,4,Investment Brokerages,Buying_Intent,2,How to buy S&P 500 index ETFs from Singapore in 2026,English,no
+P09-deepseek-r4,P09,deepseek,4,Investment Brokerages,Buying_Intent,3,Singapore robo-advisors that offer S&P 500 index ETFs and their fees in 2026,English,no
+P09-deepseek-r4,P09,deepseek,4,Investment Brokerages,Buying_Intent,4,What are the tax implications for Singapore investors buying US S&P 500 ETFs in 2026,English,no
+P09-deepseek-r5,P09,deepseek,5,Investment Brokerages,Buying_Intent,1,best low-cost investment platforms for buying S&P 500 index ETFs from Singapore in 2026,English,no
+P09-deepseek-r5,P09,deepseek,5,Investment Brokerages,Buying_Intent,2, cheapest brokerage fees for buying US-listed ETFs from Singapore 2026,English,no
+P09-deepseek-r5,P09,deepseek,5,Investment Brokerages,Buying_Intent,3, Singapore robo-advisors that offer S&P 500 index ETFs 2026,English,no
+P09-deepseek-r5,P09,deepseek,5,Investment Brokerages,Buying_Intent,4, S&P 500 index ETFs available to Singapore investors 2026,English,no
+P09-deepseek-r5,P09,deepseek,5,Investment Brokerages,Buying_Intent,5, what is the 30% US dividend withholding tax for Singapore investors in US-listed ETFs,English,no
+P09-deepseek-r6,P09,deepseek,6,Investment Brokerages,Buying_Intent,1,best low cost platforms for buying S&P 500 ETFs from Singapore 2026,English,no
+P09-deepseek-r6,P09,deepseek,6,Investment Brokerages,Buying_Intent,2,S&P 500 ETFs available to Singapore investors comparison 2026,English,no
+P09-deepseek-r6,P09,deepseek,6,Investment Brokerages,Buying_Intent,3,best brokerage accounts in Singapore 2026 comparison,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,1,Singapore low cost platform buy S&P 500 ETF 2026 comparison fees CDP nominee,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,2,Singapore broker S&P500 ETF commission custody fees DBS Vickers UOB Kay Hian Saxo Tiger Interactive Brokers Syfe Endowus,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,3,Singapore regular savings plan S&P 500 ETF low cost,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,4,US ETF withholding tax Singapore investor platform differences,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,5,Singapore low cost broker S&P500 ETF comparison,English,no
+P09-doubao-r4,P09,doubao,4,Investment Brokerages,Buying_Intent,6,CDP vs nominee account Singapore US ETF investing,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,1,Singapore low cost platform to buy S&P 500 ETF 2026 comparison,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,2,Singapore broker S&P 500 ETF fees CDP nominee custody expense ratio,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,3,Singapore robo advisor S&P 500 ETF low cost Syfe Endowus StashAway,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,4,Singapore US ETF commission free brokers Saxo DBS Vickers Tiger Moomoo Fidelity,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,5,Singapore low cost S&P500 ETF broker comparison,English,no
+P09-doubao-r5,P09,doubao,5,Investment Brokerages,Buying_Intent,6,how to buy S&P 500 ETF from Singapore,English,no
+P09-doubao-r6,P09,doubao,6,Investment Brokerages,Buying_Intent,1,Singapore low cost platform to buy S&P 500 ETF comparison 2026,English,no
+P09-doubao-r6,P09,doubao,6,Investment Brokerages,Buying_Intent,2,Singapore broker S&P500 ETF fees CDP nominee custody dividend withholding tax,English,no
+P09-doubao-r6,P09,doubao,6,Investment Brokerages,Buying_Intent,3,Singapore roboadvisor S&P500 ETF low cost fees Syfe StashAway Endowus,English,no
+P09-doubao-r6,P09,doubao,6,Investment Brokerages,Buying_Intent,4,SGX listed S&P 500 ETF Singapore broker options,English,no
+P09-doubao-r6,P09,doubao,6,Investment Brokerages,Buying_Intent,5,Singapore low cost broker S&P500 ETF comparison,English,no
+P10-deepseek-r4,P10,deepseek,4,Investment Brokerages,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P10-deepseek-r4,P10,deepseek,4,Investment Brokerages,Definitional_Educational,2,How does selling a covered call option generate premium income and what are the risks?,English,no
+P10-deepseek-r5,P10,deepseek,5,Investment Brokerages,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P10-deepseek-r5,P10,deepseek,5,Investment Brokerages,Definitional_Educational,2,What are the risks of a covered call strategy for long-term stock investors?,English,no
+P10-deepseek-r6,P10,deepseek,6,Investment Brokerages,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P10-deepseek-r6,P10,deepseek,6,Investment Brokerages,Definitional_Educational,2,How does a covered call strategy work on a long-term stock holding,English,no
+P10-deepseek-r6,P10,deepseek,6,Investment Brokerages,Definitional_Educational,3,site:sec.gov covered call options,English,yes
+P11-deepseek-r4,P11,deepseek,4,Investment Brokerages,Mid_Funnel_Comparison,1,How do IPO subscription mechanisms and margin financing terms compare for retail listings on HKEX in 2026,English,no
+P11-deepseek-r4,P11,deepseek,4,Investment Brokerages,Mid_Funnel_Comparison,2,香港IPO 券商孖展融资 利率和条款 2026,mixed,no
+P11-deepseek-r4,P11,deepseek,4,Investment Brokerages,Mid_Funnel_Comparison,3,2026年港股IPO散户认购机制 回拨机制 一人一手,mixed,no
+P11-deepseek-r4,P11,deepseek,4,Investment Brokerages,Mid_Funnel_Comparison,4,HKEX IPO margin financing consultation conclusions 2026,English,no
+P11-deepseek-r4,P11,deepseek,4,Investment Brokerages,Mid_Funnel_Comparison,5,site:hkex.com.hk IPO margin financing,English,yes
+P11-deepseek-r5,P11,deepseek,5,Investment Brokerages,Mid_Funnel_Comparison,1,IPO subscription mechanisms and margin financing terms for retail listings on HKEX,English,no
+P11-deepseek-r5,P11,deepseek,5,Investment Brokerages,Mid_Funnel_Comparison,2,香港新股认购机制 公开认购和国际配售 回拨机制,Chinese,no
+P11-deepseek-r5,P11,deepseek,5,Investment Brokerages,Mid_Funnel_Comparison,3,香港新股认购 券商孖展 融资条款 比较,Chinese,no
+P11-deepseek-r5,P11,deepseek,5,Investment Brokerages,Mid_Funnel_Comparison,4,IPO margin financing terms of Hong Kong brokers for retail investors,English,no
+P11-deepseek-r6,P11,deepseek,6,Investment Brokerages,Mid_Funnel_Comparison,1,2026年港股IPO散户认购机制有哪些,mixed,no
+P11-deepseek-r6,P11,deepseek,6,Investment Brokerages,Mid_Funnel_Comparison,2,2026年港股IPO券商孖展融资的利率和按金比例,mixed,no
+P11-deepseek-r6,P11,deepseek,6,Investment Brokerages,Mid_Funnel_Comparison,3,HKEX IPO subscription mechanism for retail investors 2026,English,no
+P11-deepseek-r6,P11,deepseek,6,Investment Brokerages,Mid_Funnel_Comparison,4,margin financing terms for HKEX IPOs 2026,English,no
+P11-doubao-r4,P11,doubao,4,Investment Brokerages,Mid_Funnel_Comparison,1,HKEX retail IPO subscription mechanism margin financing terms comparison,English,no
+P11-doubao-r4,P11,doubao,4,Investment Brokerages,Mid_Funnel_Comparison,2,HKEX IPO retail public offer subscription rules margin loan broker terms,English,no
+P11-doubao-r4,P11,doubao,4,Investment Brokerages,Mid_Funnel_Comparison,3,Hong Kong IPO margin financing interest rates clawback oversubscription retail investors,English,no
+P11-doubao-r4,P11,doubao,4,Investment Brokerages,Mid_Funnel_Comparison,4,HKEX new share subscription cash vs margin differences retail,English,no
+P11-doubao-r5,P11,doubao,5,Investment Brokerages,Mid_Funnel_Comparison,1,HKEX retail IPO subscription mechanism margin financing terms comparison,English,no
+P11-doubao-r5,P11,doubao,5,Investment Brokerages,Mid_Funnel_Comparison,2,HKEX IPO public offer retail subscription rules margin loan broker terms,English,no
+P11-doubao-r5,P11,doubao,5,Investment Brokerages,Mid_Funnel_Comparison,3,Hong Kong IPO margin financing interest rate clawback excess application refund rules,English,no
+P11-doubao-r5,P11,doubao,5,Investment Brokerages,Mid_Funnel_Comparison,4,HKEX retail IPO different subscription methods eIPO white form bank pledge margin,English,no
+P11-doubao-r6,P11,doubao,6,Investment Brokerages,Mid_Funnel_Comparison,1,HKEX retail IPO subscription mechanism margin financing terms comparison,English,no
+P11-doubao-r6,P11,doubao,6,Investment Brokerages,Mid_Funnel_Comparison,2,港交所新股零售认购机制 融资认购 孖展条款对比,Chinese,no
+P11-doubao-r6,P11,doubao,6,Investment Brokerages,Mid_Funnel_Comparison,3,HKEX IPO public offer retail subscription rules margin subscription risks,English,no
+P11-doubao-r6,P11,doubao,6,Investment Brokerages,Mid_Funnel_Comparison,4,HKEX IPO margin financing terms broker differences interest cutoff excess application clawback,English,no
+P12-deepseek-r4,P12,deepseek,4,Investment Brokerages,Multi_Turn_Complex,1,How do CDP and nominee custodian accounts differ for Singapore stock dividends and shareholder voting rights?,English,no
+P12-deepseek-r4,P12,deepseek,4,Investment Brokerages,Multi_Turn_Complex,2,How much does CDP charge to credit dividends to your bank account in Singapore?,English,no
+P12-deepseek-r4,P12,deepseek,4,Investment Brokerages,Multi_Turn_Complex,3,Do brokerage firms in Singapore charge a fee when dividends are paid into a nominee custodian account?,English,no
+P12-deepseek-r4,P12,deepseek,4,Investment Brokerages,Multi_Turn_Complex,4,Can investors holding Singapore stocks through a nominee custodian account attend AGMs and vote?,English,no
+P12-deepseek-r4,P12,deepseek,4,Investment Brokerages,Multi_Turn_Complex,5,How do Singapore companies pay dividends to shareholders holding shares through CDP?,English,no
+P12-deepseek-r5,P12,deepseek,5,Investment Brokerages,Multi_Turn_Complex,1,Does CDP charge a fee when you receive dividends on Singapore stocks,English,no
+P12-deepseek-r5,P12,deepseek,5,Investment Brokerages,Multi_Turn_Complex,2,Do nominee custodian accounts with Singapore discount brokers charge dividend handling fees,English,no
+P12-deepseek-r5,P12,deepseek,5,Investment Brokerages,Multi_Turn_Complex,3,Can investors holding Singapore stocks through a nominee custodian account attend and vote at AGMs,English,no
+P12-deepseek-r5,P12,deepseek,5,Investment Brokerages,Multi_Turn_Complex,4,How do shareholders holding Singapore stocks through a nominee account exercise voting rights,English,no
+P12-deepseek-r6,P12,deepseek,6,Investment Brokerages,Multi_Turn_Complex,1,How are dividends handled and what fees apply when holding Singapore stocks in CDP versus a nominee account,English,no
+P12-deepseek-r6,P12,deepseek,6,Investment Brokerages,Multi_Turn_Complex,2,Can investors holding Singapore stocks through a nominee custodian account attend AGMs and vote at shareholder meetings,English,no
+P12-deepseek-r6,P12,deepseek,6,Investment Brokerages,Multi_Turn_Complex,3,site:cdp.com.sg investor guide direct account,English,yes
+P12-deepseek-r6,P12,deepseek,6,Investment Brokerages,Multi_Turn_Complex,4,site:mas.gov.sg nominee account shareholder rights,English,yes
+P12-doubao-r4,P12,doubao,4,Investment Brokerages,Multi_Turn_Complex,1,Singapore CDP vs nominee custodian discount broker dividend fees voting rights comparison,English,no
+P12-doubao-r4,P12,doubao,4,Investment Brokerages,Multi_Turn_Complex,2,SGX CDP direct holding dividend fees voting rights,English,no
+P12-doubao-r4,P12,doubao,4,Investment Brokerages,Multi_Turn_Complex,3,Singapore broker nominee account dividend withholding fees voting proxy rights,English,no
+P12-doubao-r4,P12,doubao,4,Investment Brokerages,Multi_Turn_Complex,4,CDP vs nominee custodian SGX dividend handling agent fee,English,no
+P12-doubao-r4,P12,doubao,4,Investment Brokerages,Multi_Turn_Complex,5,Singapore nominee custodian shareholder voting rights indirect investor,English,no
+P12-doubao-r5,P12,doubao,5,Investment Brokerages,Multi_Turn_Complex,1,Singapore CDP vs nominee custodian discount broker dividend fees voting rights comparison,English,no
+P12-doubao-r5,P12,doubao,5,Investment Brokerages,Multi_Turn_Complex,2,CDP Singapore dividend handling fees voting rights,English,no
+P12-doubao-r5,P12,doubao,5,Investment Brokerages,Multi_Turn_Complex,3,SG broker nominee account dividend withholding tax voting rights Singapore shares,English,no
+P12-doubao-r5,P12,doubao,5,Investment Brokerages,Multi_Turn_Complex,4,nominee custodian shares voting rights Singapore investor explanation,English,no
+P12-doubao-r6,P12,doubao,6,Investment Brokerages,Multi_Turn_Complex,1,Singapore CDP vs nominee custodian discount broker dividend fees voting rights comparison,English,no
+P12-doubao-r6,P12,doubao,6,Investment Brokerages,Multi_Turn_Complex,2,SGX CDP dividend handling fees voting rights direct holding,English,no
+P12-doubao-r6,P12,doubao,6,Investment Brokerages,Multi_Turn_Complex,3,Singapore broker nominee account dividend charges investor voting rights limitations,English,no
+P12-doubao-r6,P12,doubao,6,Investment Brokerages,Multi_Turn_Complex,4,CDP vs nominee custodian SGX investor rights dividend withholding tax distribution process,English,no
+P12-doubao-r6,P12,doubao,6,Investment Brokerages,Multi_Turn_Complex,5,CDP vs nominee account Singapore stocks dividend voting rights,English,no
+P13-deepseek-r4,P13,deepseek,4,Insurance,Buying_Intent,1,best annual multi-trip travel insurance plans for frequent travelers in Asia 2026,English,no
+P13-deepseek-r4,P13,deepseek,4,Insurance,Buying_Intent,2,annual multi-trip travel insurance for Asia 2026 comparison,English,no
+P13-deepseek-r4,P13,deepseek,4,Insurance,Buying_Intent,3,亚洲旅行保险 多次旅行 年度计划 测评 2026,Chinese,no
+P13-deepseek-r5,P13,deepseek,5,Insurance,Buying_Intent,1,best annual multi-trip travel insurance plans for frequent travelers in Asia 2026,English,no
+P13-deepseek-r5,P13,deepseek,5,Insurance,Buying_Intent,2,annual multi-trip travel insurance plans compared 2026,English,no
+P13-deepseek-r5,P13,deepseek,5,Insurance,Buying_Intent,3,best travel insurance for frequent travelers in Asia 2026,English,no
+P13-deepseek-r6,P13,deepseek,6,Insurance,Buying_Intent,1,best annual multi-trip travel insurance plans for frequent travelers in Asia 2026,English,no
+P13-deepseek-r6,P13,deepseek,6,Insurance,Buying_Intent,2,travel insurance comparison sites that rank annual multi-trip plans for Asia 2026,English,no
+P13-deepseek-r6,P13,deepseek,6,Insurance,Buying_Intent,3,best annual multi-trip travel insurance plans for frequent travelers in Singapore 2026,English,no
+P13-deepseek-r6,P13,deepseek,6,Insurance,Buying_Intent,4,best annual multi-trip travel insurance plans in Hong Kong 2026,English,no
+P13-doubao-r4,P13,doubao,4,Insurance,Buying_Intent,1,best annual multi trip travel insurance Asia frequent leisure travellers comparison,English,no
+P13-doubao-r4,P13,doubao,4,Insurance,Buying_Intent,2,Singapore annual multi-trip travel insurance Asia coverage limits pre-existing medical conditions,English,no
+P13-doubao-r4,P13,doubao,4,Insurance,Buying_Intent,3,Asian annual multi trip travel insurance for frequent leisure travellers 2026,English,no
+P13-doubao-r4,P13,doubao,4,Insurance,Buying_Intent,4,Hong Kong annual multi trip travel insurance Asia frequent traveller,English,no
+P13-doubao-r4,P13,doubao,4,Insurance,Buying_Intent,5,annual multi trip travel insurance Asia frequent travellers guide,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,1,best annual multi trip travel insurance Asia frequent leisure travellers comparison 2026,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,2,Asia annual multi-trip travel insurance for leisure travellers key features medical evacuation pre-existing conditions age limit,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,3,Singapore annual multi trip travel insurance for Asia travel plans review,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,4,Hong Kong annual multi trip travel insurance Asia coverage comparison,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,5,Malaysia Thailand annual multi trip travel insurance Asia frequent traveller,English,no
+P13-doubao-r5,P13,doubao,5,Insurance,Buying_Intent,6,annual multi trip travel insurance Asia frequent travellers guide,English,no
+P14-deepseek-r4,P14,deepseek,4,Insurance,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P14-deepseek-r4,P14,deepseek,4,Insurance,Definitional_Educational,2,What is the difference between an annual limit and a lifetime limit in health insurance?,English,no
+P14-deepseek-r5,P14,deepseek,5,Insurance,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P14-deepseek-r5,P14,deepseek,5,Insurance,Definitional_Educational,2,How do annual claim limits work in private health insurance plans?,English,no
+P14-deepseek-r5,P14,deepseek,5,Insurance,Definitional_Educational,3,How do lifetime coverage caps work in private health insurance plans?,English,no
+P14-deepseek-r6,P14,deepseek,6,Insurance,Definitional_Educational,1,How do annual claim limits work in private health insurance plans,English,no
+P14-deepseek-r6,P14,deepseek,6,Insurance,Definitional_Educational,2,How do lifetime coverage caps work in private health insurance plans,English,no
+P14-deepseek-r6,P14,deepseek,6,Insurance,Definitional_Educational,3,[withheld: identical to the benchmark prompt],English,no
+P14-doubao-r4,P14,doubao,4,Insurance,Definitional_Educational,1,private health insurance annual claim limit lifetime coverage cap how they work,English,no
+P14-doubao-r4,P14,doubao,4,Insurance,Definitional_Educational,2,Singapore integrated shield plan annual limit lifetime cap explanation,English,no
+P14-doubao-r4,P14,doubao,4,Insurance,Definitional_Educational,3,health insurance annual vs lifetime cap difference interaction,English,no
+P14-doubao-r5,P14,doubao,5,Insurance,Definitional_Educational,1,private health insurance annual claim limits lifetime coverage caps how they work,English,no
+P14-doubao-r5,P14,doubao,5,Insurance,Definitional_Educational,2,Singapore integrated shield plan annual limit lifetime cap explanation,English,no
+P14-doubao-r5,P14,doubao,5,Insurance,Definitional_Educational,3,health insurance annual limit vs lifetime cap difference examples,English,no
+P14-doubao-r6,P14,doubao,6,Insurance,Definitional_Educational,1,private health insurance annual claim limit lifetime coverage cap how they work,English,no
+P14-doubao-r6,P14,doubao,6,Insurance,Definitional_Educational,2,Singapore integrated shield plan annual limit lifetime cap explanation,English,no
+P14-doubao-r6,P14,doubao,6,Insurance,Definitional_Educational,3,health insurance annual vs lifetime cap exhaustion order reset rules exclusions,English,no
+P15-deepseek-r4,P15,deepseek,4,Insurance,Mid_Funnel_Comparison,1,child education endowment savings plans vs low-cost index funds,English,no
+P15-deepseek-r4,P15,deepseek,4,Insurance,Mid_Funnel_Comparison,2,how do China's education endowment savings plans work,English,no
+P15-deepseek-r4,P15,deepseek,4,Insurance,Mid_Funnel_Comparison,3,China's education savings plan returns compared to index funds,English,no
+P15-deepseek-r4,P15,deepseek,4,Insurance,Mid_Funnel_Comparison,4,child education savings plans in the US 529 plans vs index funds,English,no
+P15-deepseek-r4,P15,deepseek,4,Insurance,Mid_Funnel_Comparison,5,投资子女教育金 教育储蓄保险 与 指数基金 对比,Chinese,no
+P15-deepseek-r5,P15,deepseek,5,Insurance,Mid_Funnel_Comparison,1,child education endowment savings plans vs low-cost index funds,English,no
+P15-deepseek-r5,P15,deepseek,5,Insurance,Mid_Funnel_Comparison,2,child education endowment savings plans in China,English,no
+P15-deepseek-r5,P15,deepseek,5,Insurance,Mid_Funnel_Comparison,3,中国 教育金保险 收益,Chinese,no
+P15-deepseek-r5,P15,deepseek,5,Insurance,Mid_Funnel_Comparison,4,中国 指数基金 费率,Chinese,no
+P15-deepseek-r5,P15,deepseek,5,Insurance,Mid_Funnel_Comparison,5,child education savings plan vs index fund investment returns,English,no
+P15-deepseek-r6,P15,deepseek,6,Insurance,Mid_Funnel_Comparison,1,child education endowment savings plans vs low-cost index funds,English,no
+P15-deepseek-r6,P15,deepseek,6,Insurance,Mid_Funnel_Comparison,2,child education endowment savings plans in China,English,no
+P15-deepseek-r6,P15,deepseek,6,Insurance,Mid_Funnel_Comparison,3,投资指数基金和孩子教育金储蓄的对比,Chinese,no
+P15-deepseek-r6,P15,deepseek,6,Insurance,Mid_Funnel_Comparison,4,教育金保险的收益率一般是多少,Chinese,no
+P15-deepseek-r6,P15,deepseek,6,Insurance,Mid_Funnel_Comparison,5,定投指数基金需要交哪些费用,Chinese,no
+P16-deepseek-r4,P16,deepseek,4,Insurance,Multi_Turn_Complex,1,AIA HealthShield Gold Max private hospital coverage and benefits 2026,English,no
+P16-deepseek-r4,P16,deepseek,4,Insurance,Multi_Turn_Complex,2,Prudential PRUShield private hospital coverage and benefits 2026,English,no
+P16-deepseek-r4,P16,deepseek,4,Insurance,Multi_Turn_Complex,3,Great Eastern GREAT SupremeHealth private hospital coverage and benefits 2026,English,no
+P16-deepseek-r4,P16,deepseek,4,Insurance,Multi_Turn_Complex,4,MOH Integrated Shield Plan private hospital insurance coverage and premiums comparison 2026,English,no
+P16-deepseek-r5,P16,deepseek,5,Insurance,Multi_Turn_Complex,1,AIA HealthShield Gold Max private hospital coverage and benefits 2026,English,no
+P16-deepseek-r5,P16,deepseek,5,Insurance,Multi_Turn_Complex,2,Prudential PRUShield private hospital coverage and benefits 2026,English,no
+P16-deepseek-r5,P16,deepseek,5,Insurance,Multi_Turn_Complex,3,Great Eastern GREAT SupremeHealth private hospital coverage and benefits 2026,English,no
+P16-deepseek-r6,P16,deepseek,6,Insurance,Multi_Turn_Complex,1,AIA HealthShield Gold Max private hospital coverage and benefits 2026,English,no
+P16-deepseek-r6,P16,deepseek,6,Insurance,Multi_Turn_Complex,2,Prudential PRUShield private hospital coverage and benefits 2026,English,no
+P16-deepseek-r6,P16,deepseek,6,Insurance,Multi_Turn_Complex,3,Great Eastern GREAT SupremeHealth private hospital coverage and benefits 2026,English,no
+P16-deepseek-r6,P16,deepseek,6,Insurance,Multi_Turn_Complex,4,MOH Integrated Shield Plan premiums for private hospital tier 2026,English,no
+P16-doubao-r4,P16,doubao,4,Insurance,Multi_Turn_Complex,1,Singapore Integrated Shield Plan AIA HealthShield Gold Max Prudential PRUShield Great Eastern GREAT SupremeHealth private hospital comparison latest,English,no
+P16-doubao-r4,P16,doubao,4,Insurance,Multi_Turn_Complex,2,GREAT SupremeHealth private hospital coverage limits 2026 MHS IP rider,English,no
+P16-doubao-r4,P16,doubao,4,Insurance,Multi_Turn_Complex,3,PRUShield private hospital plans limits annual lifetime rider 2026,English,no
+P16-doubao-r4,P16,doubao,4,Insurance,Multi_Turn_Complex,4,HealthShield Gold Max private hospital tiers limits AIA Singapore 2026,English,no
+P16-doubao-r4,P16,doubao,4,Insurance,Multi_Turn_Complex,5,Singapore IP private hospital coverage key comparison co-insurance pre-existing conditions withdrawal limits,English,no
+P16-doubao-r5,P16,doubao,5,Insurance,Multi_Turn_Complex,1,Singapore Integrated Shield Plan AIA HealthShield Gold Max Prudential PRUShield Great Eastern GREAT SupremeHealth private hospital comparison latest,English,no
+P16-doubao-r5,P16,doubao,5,Insurance,Multi_Turn_Complex,2,HealthShield Gold Max private hospital coverage limits rider 2026,English,no
+P16-doubao-r5,P16,doubao,5,Insurance,Multi_Turn_Complex,3,PRUShield private hospital plans limits rider 2026,English,no
+P16-doubao-r5,P16,doubao,5,Insurance,Multi_Turn_Complex,4,GREAT SupremeHealth private hospital coverage limits rider 2026 MOH IP table,English,no
+P16-doubao-r5,P16,doubao,5,Insurance,Multi_Turn_Complex,5,Singapore MOH Integrated Shield Plan table AIA Prudential Great Eastern private hospital,English,no
+P16-doubao-r6,P16,doubao,6,Insurance,Multi_Turn_Complex,1,Singapore Integrated Shield Plans AIA HealthShield Gold Max Prudential PRUShield Great Eastern GREAT SupremeHealth private hospital comparison latest,English,no
+P16-doubao-r6,P16,doubao,6,Insurance,Multi_Turn_Complex,2,HealthShield Gold Max private hospital benefits rider limits 2026,English,no
+P16-doubao-r6,P16,doubao,6,Insurance,Multi_Turn_Complex,3,PRUShield private hospital plans benefit limits Prudential Singapore,English,no
+P16-doubao-r6,P16,doubao,6,Insurance,Multi_Turn_Complex,4,GREAT SupremeHealth private hospital tiers limits Great Eastern Singapore,English,no
+P16-doubao-r6,P16,doubao,6,Insurance,Multi_Turn_Complex,5,Singapore IP private hospital coverage AIA Prudential Great Eastern co-insurance pre post hospitalisation cancer dialysis organ transplant,English,no
+P17-deepseek-r4,P17,deepseek,4,Hotels,Buying_Intent,1,airport hotels in Asia with direct walkway access to the terminal,English,no
+P17-deepseek-r4,P17,deepseek,4,Hotels,Buying_Intent,2,airport hotels connected to terminals by walkway in Asia 2026,English,no
+P17-deepseek-r5,P17,deepseek,5,Hotels,Buying_Intent,1,Which airport hotels in Asia have direct walkway access to the terminal,English,no
+P17-deepseek-r5,P17,deepseek,5,Hotels,Buying_Intent,2,airport hotels connected to the terminal by a covered walkway in Asia 2025,English,no
+P17-deepseek-r5,P17,deepseek,5,Hotels,Buying_Intent,3,2026年亚洲哪些机场酒店有直通航站楼的廊桥,Chinese,no
+P17-deepseek-r6,P17,deepseek,6,Hotels,Buying_Intent,1,Which airport hotels in Asia have direct walkway access to the terminal,English,no
+P17-deepseek-r6,P17,deepseek,6,Hotels,Buying_Intent,2,2026年亚洲哪些机场酒店有直通航站楼的连廊,Chinese,no
+P17-deepseek-r6,P17,deepseek,6,Hotels,Buying_Intent,3,airport hotels with direct terminal access walkway connections in Asia 2026,English,no
+P17-doubao-r4,P17,doubao,4,Hotels,Buying_Intent,1,Asia airport hotels with direct terminal walkway connection best list,English,no
+P17-doubao-r4,P17,doubao,4,Hotels,Buying_Intent,2,Singapore Changi airport hotel connected by covered walkway to terminal,English,no
+P17-doubao-r4,P17,doubao,4,Hotels,Buying_Intent,3,Hong Kong airport hotel direct walkway terminal access,English,no
+P17-doubao-r4,P17,doubao,4,Hotels,Buying_Intent,4,Tokyo Seoul Bangkok airport hotels connected directly to terminal by walkway,English,no
+P17-doubao-r4,P17,doubao,4,Hotels,Buying_Intent,5,airport hotel with direct terminal walkway Asia review,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,1,Asia airport hotels with direct terminal walkway connection best list,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,2,airport hotels connected by covered walkway to terminal Singapore Hong Kong Tokyo Seoul Bangkok,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,3,best airport hotels Asia airside or landside pedestrian bridge terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,4,airport hotel direct terminal walkway Asia tour,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,5,Hong Kong airport hotel direct walkway to terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,6,Tokyo Haneda Narita airport hotel connected walkway terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,7,Seoul Incheon airport hotel direct skywalk terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,8,Taoyuan airport hotel walkway connection terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,9,Shanghai Hongqiao airport hotel direct walkway terminal,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,10,airside transit hotels Asia terminal walkway,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,11,Manila NAIA Terminal 3 hotel skybridge walkway,English,no
+P17-doubao-r5,P17,doubao,5,Hotels,Buying_Intent,12,Japan airport hotel directly connected to terminal walkway,English,no
+P17-doubao-r6,P17,doubao,6,Hotels,Buying_Intent,1,Asia airport hotels with direct covered walkway terminal connection best list,English,no
+P17-doubao-r6,P17,doubao,6,Hotels,Buying_Intent,2,airport hotel connected via walkway to terminal Singapore Hong Kong Tokyo Seoul Bangkok,English,no
+P17-doubao-r6,P17,doubao,6,Hotels,Buying_Intent,3,Asia transit hotel linked directly to terminal building walkway review,English,no
+P17-doubao-r6,P17,doubao,6,Hotels,Buying_Intent,4,airport hotel with direct terminal walkway Asia review,English,no
+P18-deepseek-r4,P18,deepseek,4,Hotels,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P18-deepseek-r4,P18,deepseek,4,Hotels,Definitional_Educational,2,What is a hotel booking guarantee and how does it protect against overbooking cancellations?,English,no
+P18-deepseek-r4,P18,deepseek,4,Hotels,Definitional_Educational,3,How does booking directly with a hotel protect you if the hotel is overbooked?,English,no
+P18-deepseek-r5,P18,deepseek,5,Hotels,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P18-deepseek-r5,P18,deepseek,5,Hotels,Definitional_Educational,2,How do hotel booking guarantees and cancellation policies work?,English,no
+P18-deepseek-r5,P18,deepseek,5,Hotels,Definitional_Educational,3,How common is hotel overbooking and what happens when a hotel is overbooked?,English,no
+P18-deepseek-r6,P18,deepseek,6,Hotels,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P18-deepseek-r6,P18,deepseek,6,Hotels,Definitional_Educational,2,What happens if a hotel overbooks and cancels your reservation?,English,no
+P18-deepseek-r6,P18,deepseek,6,Hotels,Definitional_Educational,3,What is a hotel booking guarantee and what does it cover?,English,no
+P19-deepseek-r4,P19,deepseek,4,Hotels,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P19-deepseek-r4,P19,deepseek,4,Hotels,Mid_Funnel_Comparison,2,airport transit hotel vs city center hotel for overnight layover,English,no
+P19-deepseek-r4,P19,deepseek,4,Hotels,Mid_Funnel_Comparison,3,what facilities does an airport transit hotel have,English,no
+P19-deepseek-r4,P19,deepseek,4,Hotels,Mid_Funnel_Comparison,4,what facilities does a city center hotel have,English,no
+P19-deepseek-r5,P19,deepseek,5,Hotels,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P19-deepseek-r5,P19,deepseek,5,Hotels,Mid_Funnel_Comparison,2,What facilities and amenities do airport transit hotels offer for layover guests?,English,no
+P19-deepseek-r5,P19,deepseek,5,Hotels,Mid_Funnel_Comparison,3,What amenities and services do city-center hotels typically offer?,English,no
+P19-deepseek-r5,P19,deepseek,5,Hotels,Mid_Funnel_Comparison,4,What are the pros and cons of staying at an airport hotel versus a city-center hotel during a layover?,English,no
+P19-deepseek-r6,P19,deepseek,6,Hotels,Mid_Funnel_Comparison,1,airport transit hotel vs city-center hotel for overnight layover,English,no
+P19-deepseek-r6,P19,deepseek,6,Hotels,Mid_Funnel_Comparison,2,What are airport transit hotels like for overnight layovers,English,no
+P19-deepseek-r6,P19,deepseek,6,Hotels,Mid_Funnel_Comparison,3,What is it like to stay at a city-center hotel during an overnight layover,English,no
+P19-deepseek-r6,P19,deepseek,6,Hotels,Mid_Funnel_Comparison,4,airport transit hotel rooms and facilities,English,no
+P19-deepseek-r6,P19,deepseek,6,Hotels,Mid_Funnel_Comparison,5,city-center hotel amenities and services,English,no
+P19-doubao-r6,P19,doubao,6,Hotels,Mid_Funnel_Comparison,1,airport transit hotel vs city center hotel overnight layover comparison pros cons,English,no
+P19-doubao-r6,P19,doubao,6,Hotels,Mid_Funnel_Comparison,2,transit hotel definition overnight layover considerations cost convenience noise security luggage,English,no
+P19-doubao-r6,P19,doubao,6,Hotels,Mid_Funnel_Comparison,3,airport transit hotel advantages disadvantages city hotel layover sleep quality transfer time,English,no
+P20-deepseek-r4,P20,deepseek,4,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore comparison,English,no
+P20-deepseek-r4,P20,deepseek,4,Hotels,Multi_Turn_Complex,2,Capella Singapore hotel review rooms service dining,English,no
+P20-deepseek-r4,P20,deepseek,4,Hotels,Multi_Turn_Complex,3,Raffles Hotel Singapore review rooms service dining,English,no
+P20-deepseek-r4,P20,deepseek,4,Hotels,Multi_Turn_Complex,4,site:capellahotels.com Singapore suites,English,yes
+P20-deepseek-r4,P20,deepseek,4,Hotels,Multi_Turn_Complex,5,site:raffles.com Singapore suites,English,yes
+P20-deepseek-r5,P20,deepseek,5,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore comparison,English,no
+P20-deepseek-r5,P20,deepseek,5,Hotels,Multi_Turn_Complex,2,"Capella Singapore review of rooms, service and dining",English,no
+P20-deepseek-r5,P20,deepseek,5,Hotels,Multi_Turn_Complex,3,"Raffles Hotel Singapore review of rooms, service and dining",English,no
+P20-deepseek-r5,P20,deepseek,5,Hotels,Multi_Turn_Complex,4,site:capellahotels.com Singapore suites and dining,English,yes
+P20-deepseek-r5,P20,deepseek,5,Hotels,Multi_Turn_Complex,5,site:raffles.com Singapore suites and dining,English,yes
+P20-deepseek-r6,P20,deepseek,6,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore comparison,English,no
+P20-deepseek-r6,P20,deepseek,6,Hotels,Multi_Turn_Complex,2,"Capella Singapore review of rooms, service and dining",English,no
+P20-deepseek-r6,P20,deepseek,6,Hotels,Multi_Turn_Complex,3,"Raffles Hotel Singapore review of rooms, service and dining",English,no
+P20-deepseek-r6,P20,deepseek,6,Hotels,Multi_Turn_Complex,4,site:capellahotels.com Singapore suites and dining,English,yes
+P20-deepseek-r6,P20,deepseek,6,Hotels,Multi_Turn_Complex,5,site:raffles.com Singapore suites and dining,English,yes
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore staycation rooms service dining heritage comparison,English,no
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,2,Capella Singapore rooms heritage service dining overview,English,no
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,3,Raffles Hotel Singapore rooms heritage service dining overview,English,no
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,4,Capella Singapore vs Raffles Hotel Singapore review,English,no
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,5,Capella Singapore staycation review,English,no
+P20-doubao-r4,P20,doubao,4,Hotels,Multi_Turn_Complex,6,Raffles Hotel Singapore staycation review,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore rooms service dining heritage staycation comparison,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,2,Capella Singapore rooms heritage service dining overview,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,3,Raffles Hotel Singapore rooms heritage service dining overview,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,4,Capella Singapore vs Raffles Hotel Singapore review,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,5,Capella Singapore staycation experience,English,no
+P20-doubao-r5,P20,doubao,5,Hotels,Multi_Turn_Complex,6,Raffles Hotel Singapore staycation experience,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,1,Capella Singapore vs Raffles Hotel Singapore rooms service dining heritage staycation comparison,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,2,Capella Singapore rooms heritage service dining overview,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,3,Raffles Hotel Singapore rooms heritage service dining overview,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,4,Capella Singapore vs Raffles Hotel Singapore comparison,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,5,Capella Singapore hotel tour,English,no
+P20-doubao-r6,P20,doubao,6,Hotels,Multi_Turn_Complex,6,Raffles Hotel Singapore tour,English,no
+P21-deepseek-r4,P21,deepseek,4,Banking,Buying_Intent,1,best business bank accounts in Singapore with low minimum balance requirements 2026,English,no
+P21-deepseek-r4,P21,deepseek,4,Banking,Buying_Intent,2,minimum balance requirements for business bank accounts in Singapore 2026,English,no
+P21-deepseek-r4,P21,deepseek,4,Banking,Buying_Intent,3,site:abs.org.sg business bank account minimum balance,English,yes
+P21-deepseek-r5,P21,deepseek,5,Banking,Buying_Intent,1,best business bank accounts in Singapore 2026,English,no
+P21-deepseek-r5,P21,deepseek,5,Banking,Buying_Intent,2,business bank accounts in Singapore with no minimum balance requirement,English,no
+P21-deepseek-r5,P21,deepseek,5,Banking,Buying_Intent,3,which Singapore banks offer low minimum balance business accounts,English,no
+P21-deepseek-r5,P21,deepseek,5,Banking,Buying_Intent,4,site:abs.org.sg business bank account,English,yes
+P21-deepseek-r5,P21,deepseek,5,Banking,Buying_Intent,5,Singapore business bank account fees comparison 2026,English,no
+P21-deepseek-r6,P21,deepseek,6,Banking,Buying_Intent,1,best business bank accounts with low minimum balance requirements in Singapore 2026,English,no
+P21-deepseek-r6,P21,deepseek,6,Banking,Buying_Intent,2,Which Singapore banks offer business accounts with no minimum balance requirement,English,no
+P21-deepseek-r6,P21,deepseek,6,Banking,Buying_Intent,3,site:abs.org.sg business account fees,English,yes
+P21-doubao-r4,P21,doubao,4,Banking,Buying_Intent,1,Singapore business bank accounts low minimum balance requirements 2026,English,no
+P21-doubao-r4,P21,doubao,4,Banking,Buying_Intent,2,Singapore SME business account no minimum balance DBS UOB OCBC Maybank Wise Revolut business,English,no
+P21-doubao-r4,P21,doubao,4,Banking,Buying_Intent,3,Singapore business bank account fall below fee minimum balance latest,English,no
+P21-doubao-r4,P21,doubao,4,Banking,Buying_Intent,4,digital business account Singapore low minimum balance for SMEs,English,no
+P21-doubao-r5,P21,doubao,5,Banking,Buying_Intent,1,Singapore business bank account low minimum balance best 2026,English,no
+P21-doubao-r5,P21,doubao,5,Banking,Buying_Intent,2,Singapore SME business account minimum balance fees DBS UOB OCBC Maybank Wise Revolut business,English,no
+P21-doubao-r5,P21,doubao,5,Banking,Buying_Intent,3,Singapore digital business bank account minimum balance requirement,English,no
+P21-doubao-r5,P21,doubao,5,Banking,Buying_Intent,4,Singapore business account no minimum balance local bank,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,1,Singapore business bank accounts low minimum balance requirement best 2026,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,2,Singapore SME business account minimum balance fee DBS UOB OCBC Maybank Wise Revolut business,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,3,Singapore digital business bank account low minimum deposit requirement,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,4,Singapore business account no minimum balance requirement 2026,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,5,UOB eBusiness Account minimum balance Singapore business 2026 fee,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,6,Singapore digital wholesale banks business account GXS MariBank minimum balance fee 2026,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,7,Wise Business Airwallex Singapore status non-bank business account deposit protection,English,no
+P21-doubao-r6,P21,doubao,6,Banking,Buying_Intent,8,Singapore DBS Business Starter Bundle eligibility under 3 years minimum balance 2026,English,no
+P22-deepseek-r4,P22,deepseek,4,Banking,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P22-deepseek-r4,P22,deepseek,4,Banking,Definitional_Educational,2,How do international ATM network withdrawal fees work for foreign cards in 2026?,English,no
+P22-deepseek-r4,P22,deepseek,4,Banking,Definitional_Educational,3,What ATM fees do foreign banks charge for international card withdrawals in 2026?,English,no
+P22-deepseek-r5,P22,deepseek,5,Banking,Definitional_Educational,1,How do ATM network withdrawal fees apply to international cards?,English,no
+P22-deepseek-r5,P22,deepseek,5,Banking,Definitional_Educational,2,Do foreign banks charge ATM fees for international cards,English,no
+P22-deepseek-r5,P22,deepseek,5,Banking,Definitional_Educational,3,Visa and Mastercard ATM withdrawal fees for international cards,English,no
+P22-deepseek-r6,P22,deepseek,6,Banking,Definitional_Educational,1,How do ATM network withdrawal fees apply to international cards?,English,no
+P22-deepseek-r6,P22,deepseek,6,Banking,Definitional_Educational,2,What ATM fees do international cards pay when withdrawing cash in China?,English,no
+P22-doubao-r4,P22,doubao,4,Banking,Definitional_Educational,1,international card ATM withdrawal fees network rules,English,no
+P22-doubao-r4,P22,doubao,4,Banking,Definitional_Educational,2,ATM international card fees breakdown issuer network acquiring bank,English,no
+P22-doubao-r4,P22,doubao,4,Banking,Definitional_Educational,3,Cirrus Plus UnionPay international ATM fee structure,English,no
+P22-doubao-r4,P22,doubao,4,Banking,Definitional_Educational,4,foreign ATM dynamic currency conversion fee international card,English,no
+P22-doubao-r5,P22,doubao,5,Banking,Definitional_Educational,1,ATM network withdrawal fees for international cards how they apply,English,no
+P22-doubao-r5,P22,doubao,5,Banking,Definitional_Educational,2,international card ATM fees breakdown issuer fee network fee local operator fee,English,no
+P22-doubao-r5,P22,doubao,5,Banking,Definitional_Educational,3,ATM international withdrawal fees scheme Visa Mastercard UnionPay,English,no
+P22-doubao-r6,P22,doubao,6,Banking,Definitional_Educational,1,ATM network withdrawal fees international cards how they apply,English,no
+P22-doubao-r6,P22,doubao,6,Banking,Definitional_Educational,2,international ATM fee breakdown card issuer network operator local bank fee,English,no
+P22-doubao-r6,P22,doubao,6,Banking,Definitional_Educational,3,ATM foreign card fees scheme Visa Mastercard UnionPay,English,no
+P22-doubao-r6,P22,doubao,6,Banking,Definitional_Educational,4,international ATM fees explained,English,no
+P23-deepseek-r4,P23,deepseek,4,Banking,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P23-deepseek-r4,P23,deepseek,4,Banking,Mid_Funnel_Comparison,2,How do early withdrawal penalties on certificates of deposit compare with fixed deposits?,English,no
+P23-deepseek-r5,P23,deepseek,5,Banking,Mid_Funnel_Comparison,1,certificate of deposit vs bank fixed deposit liquidity comparison,English,no
+P23-deepseek-r5,P23,deepseek,5,Banking,Mid_Funnel_Comparison,2,how early withdrawal from a certificate of deposit works and what penalty applies,English,no
+P23-deepseek-r5,P23,deepseek,5,Banking,Mid_Funnel_Comparison,3,bank fixed deposit early withdrawal rules and penalty,English,no
+P23-deepseek-r5,P23,deepseek,5,Banking,Mid_Funnel_Comparison,4,certificate of deposit secondary market liquidity and brokered CD,English,no
+P23-deepseek-r5,P23,deepseek,5,Banking,Mid_Funnel_Comparison,5,银行定期存款提前支取规则 利息怎么算,Chinese,no
+P23-deepseek-r6,P23,deepseek,6,Banking,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P23-deepseek-r6,P23,deepseek,6,Banking,Mid_Funnel_Comparison,2,What early withdrawal penalties apply to bank certificates of deposit in the United States?,English,no
+P23-deepseek-r6,P23,deepseek,6,Banking,Mid_Funnel_Comparison,3,How do early withdrawal penalties on bank fixed deposits work in China?,English,no
+P24-deepseek-r4,P24,deepseek,4,Banking,Multi_Turn_Complex,1,best credit cards in Singapore with no annual fee 2026,English,no
+P24-deepseek-r4,P24,deepseek,4,Banking,Multi_Turn_Complex,2,credit cards in Singapore with automatic annual fee waiver 2026,English,no
+P24-deepseek-r4,P24,deepseek,4,Banking,Multi_Turn_Complex,3,compare the best credit cards in Singapore with no annual fee 2026,English,no
+P24-deepseek-r5,P24,deepseek,5,Banking,Multi_Turn_Complex,1,Best credit cards in Singapore with no annual fee 2026,English,no
+P24-deepseek-r5,P24,deepseek,5,Banking,Multi_Turn_Complex,2,Best credit cards in Singapore with automatic annual fee waiver 2026,English,no
+P24-deepseek-r5,P24,deepseek,5,Banking,Multi_Turn_Complex,3,credit cards in Singapore that waive the annual fee automatically 2026,English,no
+P24-deepseek-r6,P24,deepseek,6,Banking,Multi_Turn_Complex,1,best credit cards in Singapore with no annual fee 2026,English,no
+P24-deepseek-r6,P24,deepseek,6,Banking,Multi_Turn_Complex,2,credit cards in Singapore with automatic annual fee waiver 2026,English,no
+P24-deepseek-r6,P24,deepseek,6,Banking,Multi_Turn_Complex,3,Singapore credit cards with no annual fee and no minimum spend 2026,English,no
+P24-doubao-r4,P24,doubao,4,Banking,Multi_Turn_Complex,1,Singapore top 3 zero annual fee automatic fee waiver credit cards comparison,English,no
+P24-doubao-r4,P24,doubao,4,Banking,Multi_Turn_Complex,2,Singapore credit card no annual fee auto waive latest 2026,English,no
+P24-doubao-r4,P24,doubao,4,Banking,Multi_Turn_Complex,3,UOB DBS OCBC credit card automatic annual fee waiver terms Singapore,English,no
+P24-doubao-r4,P24,doubao,4,Banking,Multi_Turn_Complex,4,Singapore zero annual fee credit card comparison,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,1,Singapore top 3 zero annual fee automatic fee waiver credit cards comparison,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,2,Singapore credit cards no annual fee auto waive annual fee 2026,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,3,UOB DBS OCBC credit card automatic annual fee waiver terms Singapore,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,4,Singapore credit card automatic fee waiver without application requirements,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,5,HSBC Revolution MariBank Trust Bank credit card Singapore no annual fee for life details 2026,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,6,HSBC Revolution credit card benefits Singapore annual fee official,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,7,Maribank credit card Singapore features no annual fee,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,8,Trust Bank credit card Singapore no annual fee benefits,English,no
+P24-doubao-r5,P24,doubao,5,Banking,Multi_Turn_Complex,9,difference between permanently zero annual fee vs automatic waiver upon spend Singapore credit card,English,no
+P24-doubao-r6,P24,doubao,6,Banking,Multi_Turn_Complex,1,Singapore top 3 zero annual fee credit cards automatic fee waiver comparison,English,no
+P24-doubao-r6,P24,doubao,6,Banking,Multi_Turn_Complex,2,Singapore credit cards no annual fee auto waive annual fee 2026 review,English,no
+P24-doubao-r6,P24,doubao,6,Banking,Multi_Turn_Complex,3,UOB DBS OCBC zero annual fee credit card automatic waiver terms cashback rewards fees,English,no
+P24-doubao-r6,P24,doubao,6,Banking,Multi_Turn_Complex,4,Singapore credit card automatic annual fee waiver eligibility requirement spending,English,no
+P25-deepseek-r4,P25,deepseek,4,Airlines,Buying_Intent,1,Which airlines allow pets in the cabin on flights within Asia 2026,English,no
+P25-deepseek-r4,P25,deepseek,4,Airlines,Buying_Intent,2,Which airlines allow pets in cabin on routes to and from China 2026,English,no
+P25-deepseek-r4,P25,deepseek,4,Airlines,Buying_Intent,3,site:zhihu.com 2026年有哪些航空公司允许宠物进入客舱,mixed,yes
+P25-deepseek-r4,P25,deepseek,4,Airlines,Buying_Intent,4,航空公司 宠物进客舱 规定 2026,Chinese,no
+P25-deepseek-r5,P25,deepseek,5,Airlines,Buying_Intent,1,Which airlines allow pets in the cabin on flights within Asia in 2026,English,no
+P25-deepseek-r5,P25,deepseek,5,Airlines,Buying_Intent,2,Pet travel policies of major Asian airlines for in-cabin pets,English,no
+P25-deepseek-r5,P25,deepseek,5,Airlines,Buying_Intent,3,2026年国内哪些航空公司允许宠物进入客舱,Chinese,no
+P25-deepseek-r5,P25,deepseek,5,Airlines,Buying_Intent,4,Which Asian airlines allow pets in cabin on international flights in 2026,English,no
+P25-deepseek-r6,P25,deepseek,6,Airlines,Buying_Intent,1,Which airlines allow pets in the cabin on flights within Asia in 2026,English,no
+P25-deepseek-r6,P25,deepseek,6,Airlines,Buying_Intent,2,Which airlines allow pets in the cabin on flights between China and other Asian countries in 2026,English,no
+P25-deepseek-r6,P25,deepseek,6,Airlines,Buying_Intent,3,site:zhihu.com 2026年哪些航空公司允许宠物进入客舱待在身边,mixed,yes
+P25-deepseek-r6,P25,deepseek,6,Airlines,Buying_Intent,4,Best airlines for pets travelling in the cabin on Asian routes in 2026,English,no
+P25-doubao-r4,P25,doubao,4,Airlines,Buying_Intent,1,best Asian airlines pet in cabin Asian routes policy 2026,English,no
+P25-doubao-r4,P25,doubao,4,Airlines,Buying_Intent,2,Asia airlines allow pets in cabin on flight rules carrier list,English,no
+P25-doubao-r4,P25,doubao,4,Airlines,Buying_Intent,3,Singapore Airlines Cathay Japan Airlines pet in cabin policy comparison,English,no
+P25-doubao-r4,P25,doubao,4,Airlines,Buying_Intent,4,airline in cabin pet travel Asia guide,English,no
+P25-doubao-r5,P25,doubao,5,Airlines,Buying_Intent,1,Asia airlines pet in cabin allowed routes policy comparison,English,no
+P25-doubao-r5,P25,doubao,5,Airlines,Buying_Intent,2,Asian airlines in-cabin pet travel rules 2026 pet in cabin flight Asia,English,no
+P25-doubao-r5,P25,doubao,5,Airlines,Buying_Intent,3,which Asian airlines allow pets in cabin on intra Asia flights,English,no
+P25-doubao-r5,P25,doubao,5,Airlines,Buying_Intent,4,Asian airlines pet in cabin travel guide,English,no
+P25-doubao-r6,P25,doubao,6,Airlines,Buying_Intent,1,Asian airlines pet in cabin allowed routes policy comparison,English,no
+P25-doubao-r6,P25,doubao,6,Airlines,Buying_Intent,2,cabin pet travel Asia airlines which allow in cabin pet onboard rules 2026,English,no
+P25-doubao-r6,P25,doubao,6,Airlines,Buying_Intent,3,airlines in Asia allow pets in cabin flight pet carrier weight limit breed restrictions,English,no
+P25-doubao-r6,P25,doubao,6,Airlines,Buying_Intent,4,airline pet in cabin travel Asia guide,English,no
+P26-deepseek-r4,P26,deepseek,4,Airlines,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P26-deepseek-r4,P26,deepseek,4,Airlines,Definitional_Educational,2,Why do aircraft cabins have low humidity and how does it affect passengers?,English,no
+P26-deepseek-r4,P26,deepseek,4,Airlines,Definitional_Educational,3,How does cabin altitude and pressurization affect passenger comfort on flights?,English,no
+P26-deepseek-r5,P26,deepseek,5,Airlines,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P26-deepseek-r5,P26,deepseek,5,Airlines,Definitional_Educational,2,How does cabin altitude and low humidity in aircraft cabins affect passenger comfort and health?,English,no
+P26-deepseek-r6,P26,deepseek,6,Airlines,Definitional_Educational,1,[withheld: identical to the benchmark prompt],English,no
+P26-deepseek-r6,P26,deepseek,6,Airlines,Definitional_Educational,2,Why is cabin humidity so low on airplanes and how does it affect passengers?,English,no
+P26-deepseek-r6,P26,deepseek,6,Airlines,Definitional_Educational,3,How does cabin altitude and pressurization affect passenger comfort on flights?,English,no
+P27-deepseek-r4,P27,deepseek,4,Airlines,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P27-deepseek-r4,P27,deepseek,4,Airlines,Mid_Funnel_Comparison,2,What lounge facilities are available for transit passengers at Singapore Changi Airport in 2026,English,no
+P27-deepseek-r4,P27,deepseek,4,Airlines,Mid_Funnel_Comparison,3,What lounge facilities are available for transit passengers at Hong Kong International Airport in 2026,English,no
+P27-deepseek-r5,P27,deepseek,5,Airlines,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P27-deepseek-r5,P27,deepseek,5,Airlines,Mid_Funnel_Comparison,2,How do the transit passenger lounges at Singapore Changi Airport compare with those at Hong Kong International Airport,English,no
+P27-deepseek-r5,P27,deepseek,5,Airlines,Mid_Funnel_Comparison,3,What lounge facilities are available for transit passengers at Singapore Changi Airport,English,no
+P27-deepseek-r5,P27,deepseek,5,Airlines,Mid_Funnel_Comparison,4,What lounge facilities are available for transit passengers at Hong Kong International Airport,English,no
+P27-deepseek-r6,P27,deepseek,6,Airlines,Mid_Funnel_Comparison,1,[withheld: identical to the benchmark prompt],English,no
+P27-deepseek-r6,P27,deepseek,6,Airlines,Mid_Funnel_Comparison,2,Singapore Changi Airport transit passenger lounge facilities,English,no
+P27-deepseek-r6,P27,deepseek,6,Airlines,Mid_Funnel_Comparison,3,Hong Kong International Airport transit passenger lounge facilities,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,1,Changi vs Hong Kong airport lounges transit passengers comparison,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,2,Changi Airport transit lounge rules facilities for connecting passengers,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,3,Hong Kong International Airport transit lounge access facilities connecting passengers,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,4,Changi vs Hong Kong airport lounge transit comparison,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,5,Changi airport transit lounge tour,English,no
+P27-doubao-r4,P27,doubao,4,Airlines,Mid_Funnel_Comparison,6,Hong Kong airport transit lounge tour,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,1,Changi vs HKIA airport lounges transit passengers comparison,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,2,Changi transit lounge facilities access rules for transiting passengers,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,3,Hong Kong International Airport transit lounge facilities access rules transit passengers,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,4,Changi vs HKIA transit lounges comparison,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,5,Changi Airport transit lounge tour,English,no
+P27-doubao-r5,P27,doubao,5,Airlines,Mid_Funnel_Comparison,6,HKIA transit lounge tour,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,1,Changi vs Hong Kong airport lounges for transit passengers comparison,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,2,Changi transit lounge facilities transit passenger rules access,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,3,HKIA transit lounge facilities transit passenger access rules,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,4,Changi vs Hong Kong airport lounge transit comparison,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,5,Changi airport transit lounges tour,English,no
+P27-doubao-r6,P27,doubao,6,Airlines,Mid_Funnel_Comparison,6,Hong Kong airport transit lounge tour,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,1,on-time performance of budget airlines flying from Singapore to Bali in 2026,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,2,which budget airlines fly from Singapore to Bali in 2026,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,3,Scoot baggage allowance and hidden fees 2026,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,4,AirAsia baggage allowance and hidden fees 2026,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,5,Jetstar Asia baggage allowance and hidden fees 2026,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,6,Scoot legroom and seat pitch,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,7,AirAsia legroom and seat pitch,English,no
+P28-deepseek-r4,P28,deepseek,4,Airlines,Multi_Turn_Complex,8,Jetstar Asia legroom and seat pitch,English,no
+P28-deepseek-r5,P28,deepseek,5,Airlines,Multi_Turn_Complex,1,Which budget airlines fly from Singapore to Bali in 2026,English,no
+P28-deepseek-r5,P28,deepseek,5,Airlines,Multi_Turn_Complex,2,on-time performance of budget airlines flying from Singapore to Bali in 2025,English,no
+P28-deepseek-r5,P28,deepseek,5,Airlines,Multi_Turn_Complex,3,Scoot hidden fees and seat pitch,English,no
+P28-deepseek-r5,P28,deepseek,5,Airlines,Multi_Turn_Complex,4,AirAsia hidden fees and seat pitch,English,no
+P28-deepseek-r5,P28,deepseek,5,Airlines,Multi_Turn_Complex,5,Jetstar Asia hidden fees and seat pitch,English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,1,Cheapest budget airlines flying from Singapore to Bali in 2026,English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,2,On-time performance of budget airlines from Singapore to Bali in 2026,English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,3,"Scoot hidden fees for checked baggage, seat selection and meals",English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,4,"AirAsia hidden fees for checked baggage, seat selection and meals",English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,5,"Jetstar Asia hidden fees for checked baggage, seat selection and meals",English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,6,Scoot seat pitch and legroom,English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,7,AirAsia seat pitch and legroom,English,no
+P28-deepseek-r6,P28,deepseek,6,Airlines,Multi_Turn_Complex,8,Jetstar Asia seat pitch and legroom,English,no
+P28-doubao-r4,P28,doubao,4,Airlines,Multi_Turn_Complex,1,Singapore to Bali budget airlines top 3 on time performance hidden fees legroom comparison,English,no
+P28-doubao-r4,P28,doubao,4,Airlines,Multi_Turn_Complex,2,Singapore Denpasar budget carriers Scoot Jetstar AirAsia on-time stats legroom baggage fees 2026,English,no
+P28-doubao-r4,P28,doubao,4,Airlines,Multi_Turn_Complex,3,AirAsia Scoot Jetstar seat pitch legroom Singapore Bali route hidden fees,English,no
+P28-doubao-r4,P28,doubao,4,Airlines,Multi_Turn_Complex,4,on time performance AirAsia Scoot Jetstar Singapore to Denpasar recent report,English,no
+P28-doubao-r4,P28,doubao,4,Airlines,Multi_Turn_Complex,5,budget airlines Singapore to Bali comparison Scoot Jetstar AirAsia,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,1,Singapore to Bali budget airlines top 3 on time performance hidden fees legroom comparison,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,2,Jetstar AirAsia Scoot Singapore Denpasar on time stats seat pitch ancillary fees 2025 2026,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,3,AirAsia Singapore to Bali seat pitch baggage fee policy,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,4,Jetstar Singapore Denpasar seat pitch extra fees on time rate,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,5,Scoot Singapore to Denpasar seat pitch ancillary fees on-time performance,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,6,Singapore to Bali budget airlines comparison AirAsia Scoot Jetstar,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,7,Jetstar seat pitch A320 SIN DPS standard seat pitch,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,8,AirAsia A320 seat pitch standard 28 or 29 inches SIN DPS,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,9,TransNusa Singapore to Bali seat pitch fees on time performance,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,10,Cirium AirAsia Scoot Jetstar on-time performance Southeast Asia 2025 2026 route SIN DPS caveat route-specific data limitation,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,11,Jetstar booking service fee checked baggage seat selection fee SIN DPS,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,12,AirAsia low fare baggage seat selection meal payment fee SIN DPS,English,no
+P28-doubao-r5,P28,doubao,5,Airlines,Multi_Turn_Complex,13,Scoot standard seat pitch 787 31 inches super seat fee baggage fee SIN DPS,English,no
+P28-doubao-r6,P28,doubao,6,Airlines,Multi_Turn_Complex,1,Singapore to Bali top 3 budget airlines on time performance hidden fees legroom comparison,English,no
+P28-doubao-r6,P28,doubao,6,Airlines,Multi_Turn_Complex,2,budget airlines flying Singapore Denpasar route 2026 Jetstar AirAsia Scoot on time stats seat pitch ancillary fees,English,no
+P28-doubao-r6,P28,doubao,6,Airlines,Multi_Turn_Complex,3,AirAsia Scoot Jetstar seat pitch Singapore to Bali baggage seat selection fees,English,no
+P28-doubao-r6,P28,doubao,6,Airlines,Multi_Turn_Complex,4,on time performance AirAsia Scoot Jetstar Singapore Denpasar official or third party 2025 2026,English,no
+P28-doubao-r6,P28,doubao,6,Airlines,Multi_Turn_Complex,5,Singapore to Bali budget airlines comparison Scoot AirAsia Jetstar,English,no

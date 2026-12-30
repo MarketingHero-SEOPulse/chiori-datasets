@@ -1,0 +1,29 @@
+industry,group,citations,cn,cn_pct,any_cc,any_cc_pct,hk_sg
+Airlines,deepseek,175,9,5.14,43,24.57,10
+Airlines,doubao,320,12,3.75,46,14.38,5
+Airlines,doubao_excl_video_cards,288,12,4.17,46,15.97,5
+Airlines,benchmark_all5_pooled,345,1,0.29,56,16.23,25
+Banking,deepseek,155,10,6.45,68,43.87,55
+Banking,doubao,185,11,5.95,76,41.08,51
+Banking,doubao_excl_video_cards,185,11,5.95,76,41.08,51
+Banking,benchmark_all5_pooled,265,0,0.0,125,47.17,101
+Hotels,deepseek,138,7,5.07,25,18.12,0
+Hotels,doubao,155,2,1.29,2,1.29,0
+Hotels,doubao_excl_video_cards,99,2,2.02,2,2.02,0
+Hotels,benchmark_all5_pooled,282,0,0.0,43,15.25,8
+Insurance,deepseek,162,11,6.79,95,58.64,83
+Insurance,doubao,138,0,0.0,70,50.72,62
+Insurance,doubao_excl_video_cards,132,0,0.0,70,53.03,62
+Insurance,benchmark_all5_pooled,294,0,0.0,173,58.84,152
+Investment Brokerages,deepseek,156,2,1.28,88,56.41,78
+Investment Brokerages,doubao,236,9,3.81,114,48.31,102
+Investment Brokerages,doubao_excl_video_cards,224,9,4.02,114,50.89,102
+Investment Brokerages,benchmark_all5_pooled,276,0,0.0,105,38.04,100
+Luxury,deepseek,161,16,9.94,31,19.25,0
+Luxury,doubao,226,12,5.31,29,12.83,7
+Luxury,doubao_excl_video_cards,186,12,6.45,29,15.59,7
+Luxury,benchmark_all5_pooled,321,0,0.0,50,15.58,12
+Tech Software,deepseek,171,0,0.0,18,10.53,0
+Tech Software,doubao,112,3,2.68,30,26.79,0
+Tech Software,doubao_excl_video_cards,106,3,2.83,30,28.3,0
+Tech Software,benchmark_all5_pooled,270,0,0.0,40,14.81,0

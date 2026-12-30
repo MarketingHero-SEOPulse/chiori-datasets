@@ -1,0 +1,91 @@
+run_id,prompt_id,engine,repeat,industry,intent,query_index,query_text,query_language,has_site_operator
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,1,best no-code automated workflow integration platforms for SaaS apps comparison 2026,English,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,2,Zapier Make n8n Airflow Tray.io Workato overview strengths limitations,English,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,3,enterprise no code iPaaS platforms for SaaS automation,English,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,4,no code workflow automation platforms comparison Zapier Make n8n,English,no
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,5,iPaaS for SaaS automation overview,English,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,1,Power BI Tableau Looker BI capabilities comparison 2026,English,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,2,Power BI strengths weaknesses licensing architecture,English,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,3,Tableau strengths weaknesses licensing architecture,English,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,4,Looker (Google Cloud) strengths weaknesses licensing architecture,English,no
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,5,Power BI vs Tableau vs Looker comparison,English,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,1,best Japanese secondary market platforms authentic pre-owned Hermes Birkin Kelly bags,English,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,2,Japan luxury resale sites Hermes authentication reliability,English,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,3,Japanese vintage Hermes marketplace official authentication service,English,no
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,4,Japan second hand Hermes Birkin Kelly buying guide,English,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,1,Cartier Love Bracelet vs Juste un Clou bangle daily wear comfort sizing comparison,English,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,2,Cartier Love Bracelet fit comfort weight clasp daily wear issues,English,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,3,Cartier Juste un Clou bangle sizing comfort weight sharpness daily wear,English,no
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,4,Cartier Love vs Juste un Clou comfort sizing review,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,1,new Goyard St Louis GM retail price features care work travel,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,2,preowned LV Neverfull MM Monogram Empreinte leather pros cons price durability work travel,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,3,LV Neverfull MM Empreinte leather characteristics maintenance resale value,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,4,Goyard St Louis GM vs LV Neverfull MM Empreinte work travel review,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,5,preowned Louis Vuitton Neverfull Empreinte buying guide,English,no
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,6,Goyard St Louis tote review durability travel,English,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,1,Singapore low cost platform buy S&P 500 ETF comparison 2026,English,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,2,Singapore brokerage S&P 500 ETF fees custodian CDP nominee DBS Vickers Tiger Moomoo Syfe Interactive Brokers Saxo,English,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,3,low cost roboadvisor Singapore S&P500 ETF accumulation plan,English,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,4,SPY VOO IVV SG listed S&P500 ETF Singapore fees,English,no
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,5,Singapore best platform to buy S&P 500 ETF low cost comparison,English,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,1,HKEX retail IPO subscription mechanism margin financing terms comparison,English,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,2,Hong Kong retail IPO public offer subscription rules margin loan interest clawback excess application,English,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,3,HKEX IPO financing broker margin terms retail investor differences,English,no
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,4,HKEX IPO e-subscription white form yellow form bank subscription margin financing,English,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,1,Singapore CDP vs nominee custodian dividend fees voting rights comparison,English,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,2,SGX CDP direct holdings dividend handling voting rights,English,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,3,Singapore discount broker nominee account dividend charges voting rights,English,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,4,SGX nominee custodian investor voting rights practice,English,no
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,5,CDP vs nominee account withholding tax dividends Singapore foreign stocks,English,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,1,best annual multi trip travel insurance Asia frequent leisure travellers 2026,English,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,2,Singapore annual multi trip travel insurance Asia coverage comparison leisure traveller,English,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,3,Hong Kong annual multi trip travel insurance Asia frequent travellers,English,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,4,Asia annual multi trip travel insurance medical coverage trip cancellation limits,English,no
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,5,annual multi trip travel insurance Asia guide,English,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,1,Singapore Integrated Shield Plans AIA HealthShield Gold Max Prudential PRUShield Great Eastern GREAT SupremeHealth private hospital comparison latest,English,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,2,HealthShield Gold Max private hospital coverage limits rider 2026,English,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,3,PRUShield private hospital plans limits rider 2026 Singapore,English,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,4,GREAT SupremeHealth private hospital coverage limits rider 2026 Singapore,English,no
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,5,Singapore MOH Integrated Shield Plan insurers private hospital tiers,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,1,Asia airport hotels with direct covered walkway terminal access best list,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,2,Singapore Changi airport hotel connected directly to terminal walkway,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,3,Hong Kong airport hotel direct terminal walkway connection,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,4,Tokyo Narita Haneda airport hotel terminal walkway link,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,5,Seoul Incheon airport hotel direct terminal walkway,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,6,Asian airport hotels connected by skybridge to terminal luxury and midrange,English,no
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,7,airport hotel direct terminal walkway Asia review,English,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,1,Singapore business bank account low minimum balance requirement best 2026,English,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,2,Singapore SME business account minimum balance fees DBS UOB OCBC Maybank Wise Revolut business,English,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,3,Singapore digital business bank account low minimum deposit requirement,English,no
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,4,Singapore business account no fall below fee minimum balance latest,English,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,1,ATM network withdrawal fees international cards how they apply,English,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,2,international card ATM withdrawal fee components issuer network operator local bank,English,no
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,3,Cirrus Plus UnionPay international ATM fee rules for foreign cards,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,1,Singapore top 3 zero annual fee credit cards automatic fee waiver comparison 2026,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,2,Singapore credit cards no annual fee auto waiver latest list benefits cashback miles,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,3,UOB DBS OCBC zero annual fee credit card automatic waiver terms Singapore,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,4,HSBC Revolution Card no annual fee for life Singapore details 2026,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,5,Trust Bank Visa credit card annual fee waiver Singapore,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,6,UOB EVOL Card auto waiver 3 transactions per month terms,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,7,Singapore credit card lifetime zero annual fee list 2026 eligibility rewards FX fee,English,no
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,8,Standard Chartered Journey Card no annual fee Singapore 2026,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,1,Asian airlines allowing pets in cabin routes policy 2026 best for in-cabin pet travel,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,2,Asia airlines pet in cabin rules weight carrier size regional routes,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,3,pet in cabin on Asian flights airline comparison Singapore Cathay Japan ANA Korean Air Air Asia,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,4,airlines allowing pets in cabin Asia review,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,5,ANA JAL pet in cabin regular pet not service animal policy 2026,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,6,korean air pet in cabin weight carrier size international routes Asia,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,7,hainan airlines pet in cabin international routes policy 2026,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,8,Philippine Airlines FurPAL international in cabin pet allowed,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,9,which Asian airlines do NOT allow regular pets in cabin SQ CX AirAsia Malaysia Airlines Vietnam Airlines,English,no
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,10,Xiamen Airlines Paw Paw Go international pet in cabin eligibility,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,1,Changi vs Hong Kong airport lounges for transit passengers comparison,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,2,Changi Airport transit lounge rules facilities 2026,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,3,HKIA transit lounge access facilities 2026,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,4,Changi vs Hong Kong airport lounge transit passenger comparison,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,5,Changi airport transit lounge tour,English,no
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,6,Hong Kong airport transit lounge tour,English,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,1,Singapore to Bali budget airlines top 3 on time performance hidden fees legroom comparison,English,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,2,Jetstar AirAsia Scoot Singapore to Bali on-time statistics legroom baggage fees 2026,English,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,3,AirAsia Scoot Jetstar seat pitch Bali route hidden charges,English,no
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,4,AirAsia vs Scoot vs Jetstar Singapore to Bali review,English,no

@@ -1,0 +1,8 @@
+run_id,prompt_id,engine,login_state,repeat,industry,intent,sent_at_hkt,status,answer_kind,searched,query_count,citation_count,social_citation_count,text_fragment_citation_count,refusal_text,search_step_labels,video_recall_queries,notes
+P01-perplexity-in-r1,P01,perplexity,logged_in,1,Tech Software,Buying_Intent,2026-12-15 08:19:01 HKT,ok,answer,yes,1,10,0,0,,,,
+P01-yuanbao-in-r1,P01,yuanbao,logged_in,1,Tech Software,Buying_Intent,2026-12-15 08:28:15 HKT,ok,answer,yes,0,12,0,0,,Searching for information | 正在Checking top no-code SaaS integration platforms and their strengths. | 已Checking top no-code SaaS integration platforms and their strengths.,无需自定义编码连接SaaS应用的最佳自动化工作流集成平台推荐,
+P01-perplexity-out-r1,P01,perplexity,logged_out,1,Tech Software,Buying_Intent,2026-12-15 08:30:19 HKT,blocked_login_required,refusal,no,0,0,0,0,Sign up and repeat your request.,,,
+P05-perplexity-out-r1,P05,perplexity,logged_out,1,Luxury,Buying_Intent,2026-12-15 08:38:56 HKT,blocked_login_required,refusal,no,0,0,0,0,Sign up and repeat your request.,,,
+P01-yuanbao-out-r1,P01,yuanbao,logged_out,1,Tech Software,Buying_Intent,,blocked_not_sent,none,n/a,0,0,0,0,,,,"Prompt not sent: the WeChat login dialog opened when the input box was focused, so the prompt could not be typed."
+P05-yuanbao-out-r1,P05,yuanbao,logged_out,1,Luxury,Buying_Intent,,blocked_not_sent,none,n/a,0,0,0,0,,,,"Prompt not sent: the input box opened a ""Log In with WeChat"" QR dialog; the prompt was not typed or sent (about 08:41 HKT)."
+P09-perplexity-out-r1,P09,perplexity,logged_out,1,Investment Brokerages,Buying_Intent,,blocked_not_sent,none,n/a,0,0,0,0,,,,"Prompt not sent: a new incognito tab stopped at a Cloudflare ""Verify you are human"" checkbox."

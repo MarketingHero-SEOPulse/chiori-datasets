@@ -1,0 +1,169 @@
+run_id,prompt_id,engine,repeat,industry,intent,searched,listed,listed_video_cards,marked_inline,named_in_answer,marker_occurrences,answer_available
+P01-deepseek-r1,P01,deepseek,1,Tech Software,Buying_Intent,yes,15,0,10,4,21,yes
+P01-deepseek-r2,P01,deepseek,2,Tech Software,Buying_Intent,yes,14,0,5,0,19,yes
+P01-deepseek-r3,P01,deepseek,3,Tech Software,Buying_Intent,yes,14,0,5,1,11,yes
+P01-doubao-r1,P01,doubao,1,Tech Software,Buying_Intent,yes,17,0,4,6,5,yes
+P01-doubao-r2,P01,doubao,2,Tech Software,Buying_Intent,yes,18,0,4,7,6,yes
+P01-doubao-r3,P01,doubao,3,Tech Software,Buying_Intent,yes,17,6,3,2,5,yes
+P02-deepseek-r1,P02,deepseek,1,Tech Software,Definitional_Educational,yes,15,0,6,0,15,yes
+P02-deepseek-r2,P02,deepseek,2,Tech Software,Definitional_Educational,yes,15,0,11,6,20,yes
+P02-deepseek-r3,P02,deepseek,3,Tech Software,Definitional_Educational,yes,14,0,9,5,19,yes
+P02-doubao-r1,P02,doubao,1,Tech Software,Definitional_Educational,no,0,0,0,0,0,yes
+P02-doubao-r2,P02,doubao,2,Tech Software,Definitional_Educational,no,0,0,0,0,0,yes
+P02-doubao-r3,P02,doubao,3,Tech Software,Definitional_Educational,no,0,0,0,0,0,yes
+P03-deepseek-r1,P03,deepseek,1,Tech Software,Mid_Funnel_Comparison,yes,13,0,10,8,22,yes
+P03-deepseek-r2,P03,deepseek,2,Tech Software,Mid_Funnel_Comparison,yes,15,0,8,11,16,yes
+P03-deepseek-r3,P03,deepseek,3,Tech Software,Mid_Funnel_Comparison,yes,14,0,8,11,22,yes
+P03-doubao-r1,P03,doubao,1,Tech Software,Mid_Funnel_Comparison,yes,17,0,,,0,no
+P03-doubao-r2,P03,doubao,2,Tech Software,Mid_Funnel_Comparison,yes,27,0,4,8,5,yes
+P03-doubao-r3,P03,doubao,3,Tech Software,Mid_Funnel_Comparison,yes,16,0,6,5,13,yes
+P04-deepseek-r1,P04,deepseek,1,Tech Software,Multi_Turn_Complex,yes,13,0,5,0,10,yes
+P04-deepseek-r2,P04,deepseek,2,Tech Software,Multi_Turn_Complex,yes,14,0,6,3,12,yes
+P04-deepseek-r3,P04,deepseek,3,Tech Software,Multi_Turn_Complex,yes,15,0,6,10,12,yes
+P04-doubao-r1,P04,doubao,1,Tech Software,Multi_Turn_Complex,no,0,0,0,0,0,yes
+P04-doubao-r2,P04,doubao,2,Tech Software,Multi_Turn_Complex,no,0,0,0,0,0,yes
+P04-doubao-r3,P04,doubao,3,Tech Software,Multi_Turn_Complex,no,0,0,0,0,0,yes
+P05-deepseek-r1,P05,deepseek,1,Luxury,Buying_Intent,yes,7,0,5,0,9,yes
+P05-deepseek-r2,P05,deepseek,2,Luxury,Buying_Intent,yes,15,0,6,1,14,yes
+P05-deepseek-r3,P05,deepseek,3,Luxury,Buying_Intent,yes,12,0,8,0,29,yes
+P05-doubao-r1,P05,doubao,1,Luxury,Buying_Intent,yes,27,12,4,7,4,yes
+P05-doubao-r2,P05,doubao,2,Luxury,Buying_Intent,yes,21,6,1,9,1,yes
+P05-doubao-r3,P05,doubao,3,Luxury,Buying_Intent,yes,23,6,3,14,3,yes
+P06-deepseek-r1,P06,deepseek,1,Luxury,Definitional_Educational,yes,14,0,6,0,10,yes
+P06-deepseek-r2,P06,deepseek,2,Luxury,Definitional_Educational,yes,14,0,5,0,9,yes
+P06-deepseek-r3,P06,deepseek,3,Luxury,Definitional_Educational,yes,15,0,9,0,13,yes
+P06-doubao-r1,P06,doubao,1,Luxury,Definitional_Educational,no,0,0,0,0,0,yes
+P06-doubao-r2,P06,doubao,2,Luxury,Definitional_Educational,no,0,0,0,0,0,yes
+P06-doubao-r3,P06,doubao,3,Luxury,Definitional_Educational,no,0,0,0,0,0,yes
+P07-deepseek-r1,P07,deepseek,1,Luxury,Mid_Funnel_Comparison,yes,13,0,6,7,18,yes
+P07-deepseek-r2,P07,deepseek,2,Luxury,Mid_Funnel_Comparison,yes,13,0,6,9,18,yes
+P07-deepseek-r3,P07,deepseek,3,Luxury,Mid_Funnel_Comparison,yes,15,0,5,7,9,yes
+P07-doubao-r1,P07,doubao,1,Luxury,Mid_Funnel_Comparison,yes,24,6,3,11,5,yes
+P07-doubao-r2,P07,doubao,2,Luxury,Mid_Funnel_Comparison,yes,24,6,3,8,4,yes
+P07-doubao-r3,P07,doubao,3,Luxury,Mid_Funnel_Comparison,yes,22,4,2,11,3,yes
+P08-deepseek-r1,P08,deepseek,1,Luxury,Multi_Turn_Complex,yes,13,0,8,1,12,yes
+P08-deepseek-r2,P08,deepseek,2,Luxury,Multi_Turn_Complex,yes,15,0,11,0,25,yes
+P08-deepseek-r3,P08,deepseek,3,Luxury,Multi_Turn_Complex,yes,15,0,6,0,16,yes
+P08-doubao-r1,P08,doubao,1,Luxury,Multi_Turn_Complex,yes,28,0,2,12,3,yes
+P08-doubao-r2,P08,doubao,2,Luxury,Multi_Turn_Complex,yes,28,0,2,9,3,yes
+P08-doubao-r3,P08,doubao,3,Luxury,Multi_Turn_Complex,yes,29,0,2,8,3,yes
+P09-deepseek-r1,P09,deepseek,1,Investment Brokerages,Buying_Intent,yes,15,0,7,9,13,yes
+P09-deepseek-r2,P09,deepseek,2,Investment Brokerages,Buying_Intent,yes,14,0,7,5,14,yes
+P09-deepseek-r3,P09,deepseek,3,Investment Brokerages,Buying_Intent,yes,15,0,5,7,8,yes
+P09-doubao-r1,P09,doubao,1,Investment Brokerages,Buying_Intent,yes,32,0,4,20,4,yes
+P09-doubao-r2,P09,doubao,2,Investment Brokerages,Buying_Intent,yes,32,6,7,19,7,yes
+P09-doubao-r3,P09,doubao,3,Investment Brokerages,Buying_Intent,yes,38,6,8,18,8,yes
+P10-deepseek-r1,P10,deepseek,1,Investment Brokerages,Definitional_Educational,yes,12,0,8,0,15,yes
+P10-deepseek-r2,P10,deepseek,2,Investment Brokerages,Definitional_Educational,yes,12,0,8,0,18,yes
+P10-deepseek-r3,P10,deepseek,3,Investment Brokerages,Definitional_Educational,yes,15,0,7,0,15,yes
+P10-doubao-r1,P10,doubao,1,Investment Brokerages,Definitional_Educational,no,0,0,0,0,0,yes
+P10-doubao-r2,P10,doubao,2,Investment Brokerages,Definitional_Educational,no,0,0,0,0,0,yes
+P10-doubao-r3,P10,doubao,3,Investment Brokerages,Definitional_Educational,no,0,0,0,0,0,yes
+P11-deepseek-r1,P11,deepseek,1,Investment Brokerages,Mid_Funnel_Comparison,yes,10,0,5,6,9,yes
+P11-deepseek-r2,P11,deepseek,2,Investment Brokerages,Mid_Funnel_Comparison,yes,11,0,9,6,10,yes
+P11-deepseek-r3,P11,deepseek,3,Investment Brokerages,Mid_Funnel_Comparison,yes,9,0,8,1,17,yes
+P11-doubao-r1,P11,doubao,1,Investment Brokerages,Mid_Funnel_Comparison,yes,21,0,3,1,3,yes
+P11-doubao-r2,P11,doubao,2,Investment Brokerages,Mid_Funnel_Comparison,yes,20,0,5,7,8,yes
+P11-doubao-r3,P11,doubao,3,Investment Brokerages,Mid_Funnel_Comparison,yes,22,0,6,3,7,yes
+P12-deepseek-r1,P12,deepseek,1,Investment Brokerages,Multi_Turn_Complex,yes,15,0,6,0,8,yes
+P12-deepseek-r2,P12,deepseek,2,Investment Brokerages,Multi_Turn_Complex,yes,14,0,5,5,7,yes
+P12-deepseek-r3,P12,deepseek,3,Investment Brokerages,Multi_Turn_Complex,yes,14,0,10,0,17,yes
+P12-doubao-r1,P12,doubao,1,Investment Brokerages,Multi_Turn_Complex,yes,25,0,2,7,2,yes
+P12-doubao-r2,P12,doubao,2,Investment Brokerages,Multi_Turn_Complex,yes,23,0,5,7,6,yes
+P12-doubao-r3,P12,doubao,3,Investment Brokerages,Multi_Turn_Complex,yes,23,0,3,4,3,yes
+P13-deepseek-r1,P13,deepseek,1,Insurance,Buying_Intent,yes,13,0,8,1,27,yes
+P13-deepseek-r2,P13,deepseek,2,Insurance,Buying_Intent,yes,11,0,11,3,19,yes
+P13-deepseek-r3,P13,deepseek,3,Insurance,Buying_Intent,yes,14,0,7,2,15,yes
+P13-doubao-r1,P13,doubao,1,Insurance,Buying_Intent,yes,18,0,10,12,10,yes
+P13-doubao-r2,P13,doubao,2,Insurance,Buying_Intent,yes,21,6,9,10,9,yes
+P13-doubao-r3,P13,doubao,3,Insurance,Buying_Intent,yes,18,0,9,10,9,yes
+P14-deepseek-r1,P14,deepseek,1,Insurance,Definitional_Educational,yes,15,0,9,3,9,yes
+P14-deepseek-r2,P14,deepseek,2,Insurance,Definitional_Educational,yes,15,0,8,6,12,yes
+P14-deepseek-r3,P14,deepseek,3,Insurance,Definitional_Educational,yes,12,0,8,2,20,yes
+P14-doubao-r1,P14,doubao,1,Insurance,Definitional_Educational,no,0,0,0,0,0,yes
+P14-doubao-r2,P14,doubao,2,Insurance,Definitional_Educational,no,0,0,0,0,0,yes
+P14-doubao-r3,P14,doubao,3,Insurance,Definitional_Educational,yes,12,0,3,0,5,yes
+P15-deepseek-r1,P15,deepseek,1,Insurance,Mid_Funnel_Comparison,yes,10,0,5,0,19,yes
+P15-deepseek-r2,P15,deepseek,2,Insurance,Mid_Funnel_Comparison,yes,15,0,9,0,15,yes
+P15-deepseek-r3,P15,deepseek,3,Insurance,Mid_Funnel_Comparison,yes,12,0,5,0,8,yes
+P15-doubao-r1,P15,doubao,1,Insurance,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P15-doubao-r2,P15,doubao,2,Insurance,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P15-doubao-r3,P15,doubao,3,Insurance,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P16-deepseek-r1,P16,deepseek,1,Insurance,Multi_Turn_Complex,yes,15,0,9,12,40,yes
+P16-deepseek-r2,P16,deepseek,2,Insurance,Multi_Turn_Complex,yes,15,0,8,11,24,yes
+P16-deepseek-r3,P16,deepseek,3,Insurance,Multi_Turn_Complex,yes,15,0,9,11,26,yes
+P16-doubao-r1,P16,doubao,1,Insurance,Multi_Turn_Complex,yes,21,0,0,10,0,yes
+P16-doubao-r2,P16,doubao,2,Insurance,Multi_Turn_Complex,yes,24,0,4,12,5,yes
+P16-doubao-r3,P16,doubao,3,Insurance,Multi_Turn_Complex,yes,24,0,1,12,11,yes
+P17-deepseek-r1,P17,deepseek,1,Hotels,Buying_Intent,yes,10,0,6,1,11,yes
+P17-deepseek-r2,P17,deepseek,2,Hotels,Buying_Intent,yes,9,0,4,2,6,yes
+P17-deepseek-r3,P17,deepseek,3,Hotels,Buying_Intent,yes,12,0,9,3,14,yes
+P17-doubao-r1,P17,doubao,1,Hotels,Buying_Intent,yes,23,6,6,5,6,yes
+P17-doubao-r2,P17,doubao,2,Hotels,Buying_Intent,yes,23,6,7,5,8,yes
+P17-doubao-r3,P17,doubao,3,Hotels,Buying_Intent,yes,24,6,4,4,4,yes
+P18-deepseek-r1,P18,deepseek,1,Hotels,Definitional_Educational,yes,14,0,3,0,3,yes
+P18-deepseek-r2,P18,deepseek,2,Hotels,Definitional_Educational,yes,13,0,6,0,9,yes
+P18-deepseek-r3,P18,deepseek,3,Hotels,Definitional_Educational,yes,14,0,4,0,4,yes
+P18-doubao-r1,P18,doubao,1,Hotels,Definitional_Educational,no,0,0,0,0,0,yes
+P18-doubao-r2,P18,doubao,2,Hotels,Definitional_Educational,no,0,0,0,0,0,yes
+P18-doubao-r3,P18,doubao,3,Hotels,Definitional_Educational,no,0,0,0,0,0,yes
+P19-deepseek-r1,P19,deepseek,1,Hotels,Mid_Funnel_Comparison,yes,13,0,8,0,16,yes
+P19-deepseek-r2,P19,deepseek,2,Hotels,Mid_Funnel_Comparison,yes,12,0,7,0,15,yes
+P19-deepseek-r3,P19,deepseek,3,Hotels,Mid_Funnel_Comparison,yes,11,0,5,0,10,yes
+P19-doubao-r1,P19,doubao,1,Hotels,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P19-doubao-r2,P19,doubao,2,Hotels,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P19-doubao-r3,P19,doubao,3,Hotels,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P20-deepseek-r1,P20,deepseek,1,Hotels,Multi_Turn_Complex,yes,9,0,6,6,9,yes
+P20-deepseek-r2,P20,deepseek,2,Hotels,Multi_Turn_Complex,yes,8,0,7,0,23,yes
+P20-deepseek-r3,P20,deepseek,3,Hotels,Multi_Turn_Complex,yes,13,0,10,11,17,yes
+P20-doubao-r1,P20,doubao,1,Hotels,Multi_Turn_Complex,yes,28,12,4,2,6,yes
+P20-doubao-r2,P20,doubao,2,Hotels,Multi_Turn_Complex,yes,29,13,1,1,1,yes
+P20-doubao-r3,P20,doubao,3,Hotels,Multi_Turn_Complex,yes,28,13,2,3,2,yes
+P21-deepseek-r1,P21,deepseek,1,Banking,Buying_Intent,yes,12,0,5,3,10,yes
+P21-deepseek-r2,P21,deepseek,2,Banking,Buying_Intent,yes,13,0,6,5,9,yes
+P21-deepseek-r3,P21,deepseek,3,Banking,Buying_Intent,yes,13,0,7,6,16,yes
+P21-doubao-r1,P21,doubao,1,Banking,Buying_Intent,yes,20,0,6,14,8,yes
+P21-doubao-r2,P21,doubao,2,Banking,Buying_Intent,yes,22,0,10,19,10,yes
+P21-doubao-r3,P21,doubao,3,Banking,Buying_Intent,yes,35,0,8,30,8,yes
+P22-deepseek-r1,P22,deepseek,1,Banking,Definitional_Educational,yes,15,0,8,5,11,yes
+P22-deepseek-r2,P22,deepseek,2,Banking,Definitional_Educational,yes,11,0,6,2,19,yes
+P22-deepseek-r3,P22,deepseek,3,Banking,Definitional_Educational,yes,12,0,10,5,14,yes
+P22-doubao-r1,P22,doubao,1,Banking,Definitional_Educational,yes,13,0,5,1,5,yes
+P22-doubao-r2,P22,doubao,2,Banking,Definitional_Educational,yes,16,0,4,5,4,yes
+P22-doubao-r3,P22,doubao,3,Banking,Definitional_Educational,yes,15,0,4,2,4,yes
+P23-deepseek-r1,P23,deepseek,1,Banking,Mid_Funnel_Comparison,yes,12,0,8,3,10,yes
+P23-deepseek-r2,P23,deepseek,2,Banking,Mid_Funnel_Comparison,yes,12,0,4,2,11,yes
+P23-deepseek-r3,P23,deepseek,3,Banking,Mid_Funnel_Comparison,yes,12,0,6,3,9,yes
+P23-doubao-r1,P23,doubao,1,Banking,Mid_Funnel_Comparison,yes,23,0,3,0,4,yes
+P23-doubao-r2,P23,doubao,2,Banking,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P23-doubao-r3,P23,doubao,3,Banking,Mid_Funnel_Comparison,no,0,0,0,0,0,yes
+P24-deepseek-r1,P24,deepseek,1,Banking,Multi_Turn_Complex,yes,13,0,4,2,11,yes
+P24-deepseek-r2,P24,deepseek,2,Banking,Multi_Turn_Complex,yes,15,0,7,6,14,yes
+P24-deepseek-r3,P24,deepseek,3,Banking,Multi_Turn_Complex,yes,15,0,10,2,14,yes
+P24-doubao-r1,P24,doubao,1,Banking,Multi_Turn_Complex,yes,11,0,0,4,0,yes
+P24-doubao-r2,P24,doubao,2,Banking,Multi_Turn_Complex,yes,12,0,0,7,0,yes
+P24-doubao-r3,P24,doubao,3,Banking,Multi_Turn_Complex,yes,18,0,0,12,0,yes
+P25-deepseek-r1,P25,deepseek,1,Airlines,Buying_Intent,yes,15,0,11,0,23,yes
+P25-deepseek-r2,P25,deepseek,2,Airlines,Buying_Intent,yes,14,0,7,0,14,yes
+P25-deepseek-r3,P25,deepseek,3,Airlines,Buying_Intent,yes,15,0,13,10,19,yes
+P25-doubao-r1,P25,doubao,1,Airlines,Buying_Intent,yes,33,11,1,15,1,yes
+P25-doubao-r2,P25,doubao,2,Airlines,Buying_Intent,yes,25,4,7,13,7,yes
+P25-doubao-r3,P25,doubao,3,Airlines,Buying_Intent,yes,42,0,7,25,7,yes
+P26-deepseek-r1,P26,deepseek,1,Airlines,Definitional_Educational,yes,14,0,8,0,20,yes
+P26-deepseek-r2,P26,deepseek,2,Airlines,Definitional_Educational,yes,15,0,9,0,19,yes
+P26-deepseek-r3,P26,deepseek,3,Airlines,Definitional_Educational,yes,15,0,9,0,19,yes
+P26-doubao-r1,P26,doubao,1,Airlines,Definitional_Educational,no,0,0,0,0,0,yes
+P26-doubao-r2,P26,doubao,2,Airlines,Definitional_Educational,no,0,0,0,0,0,yes
+P26-doubao-r3,P26,doubao,3,Airlines,Definitional_Educational,no,0,0,0,0,0,yes
+P27-deepseek-r1,P27,deepseek,1,Airlines,Mid_Funnel_Comparison,yes,15,0,11,10,15,yes
+P27-deepseek-r2,P27,deepseek,2,Airlines,Mid_Funnel_Comparison,yes,15,0,8,11,14,yes
+P27-deepseek-r3,P27,deepseek,3,Airlines,Mid_Funnel_Comparison,yes,15,0,9,2,10,yes
+P27-doubao-r1,P27,doubao,1,Airlines,Mid_Funnel_Comparison,yes,20,5,3,13,5,yes
+P27-doubao-r2,P27,doubao,2,Airlines,Mid_Funnel_Comparison,yes,24,6,2,8,4,yes
+P27-doubao-r3,P27,doubao,3,Airlines,Mid_Funnel_Comparison,yes,23,6,4,9,7,yes
+P28-deepseek-r1,P28,deepseek,1,Airlines,Multi_Turn_Complex,yes,14,0,9,2,21,yes
+P28-deepseek-r2,P28,deepseek,2,Airlines,Multi_Turn_Complex,yes,14,0,5,0,14,yes
+P28-deepseek-r3,P28,deepseek,3,Airlines,Multi_Turn_Complex,yes,14,0,9,0,14,yes
+P28-doubao-r1,P28,doubao,1,Airlines,Multi_Turn_Complex,yes,32,0,7,18,8,yes
+P28-doubao-r2,P28,doubao,2,Airlines,Multi_Turn_Complex,yes,50,0,5,20,8,yes
+P28-doubao-r3,P28,doubao,3,Airlines,Multi_Turn_Complex,yes,71,0,8,26,8,yes
